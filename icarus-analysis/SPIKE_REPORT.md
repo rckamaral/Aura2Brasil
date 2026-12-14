@@ -101,7 +101,7 @@ Estes pontos vêm dos dados, mas valem só para o modelo simplificado do spike.
 
 | # | Pendência | Quem pode fazer | Observação |
 |---|---|---|---|
-| 1 | Portar e executar o mesmo cenário no Unreal Engine 5 | assistente escreve o código inicial; o responsável executa | RAM de 7,9 GB é um risco; precisa de outra máquina ou aceitar o risco |
+| 1 | Portar e executar o mesmo cenário no Unreal Engine 5 | assistente escreveu o código inicial (`icarus-spike/unreal/`, núcleo C++ verificado: 52/52 campos iguais ao build Unity); o responsável compila e executa | **Módulo Unreal nunca compilado.** RAM de 7,9 GB é um risco para o Editor; o responsável decidiu tentar assim mesmo (D-015) |
 | 2 | Avaliar ao menos uma biblioteca de rede por engine (por exemplo Netcode for GameObjects ou Fish-Net no Unity; replicação nativa no Unreal) | desenvolvedor, com o código do spike como base | É o que de fato informa sobre previsão, reconciliação e rebobinamento prontos ou a escrever |
 | 3 | Preencher esforço e build (`esforco`, `build`): horas por etapa, tempo de iteração, tamanho de build (tamanho da pasta `IcarusBuild`) | responsável | Dado que só quem executa conhece |
 | 4 | Verificar termos de licença e preços de cada engine **na data** e preencher `licenca_*` | responsável | O Unity Hub avisou mudança de termos em 30 de junho de 2026 |
@@ -136,7 +136,8 @@ Os pesos de cada dimensão são **decisão do responsável**. Nenhuma engine é 
 
 ## 12. Perguntas ao responsável (não bloqueiam o relatório)
 
-1. Qual a equipe (pessoas, linguagens, engines já usadas) e o orçamento?
-2. Há outra máquina, com mais memória, para tentar o Unreal?
-3. Quer avaliar uma biblioteca de rede do Unity, e qual?
-4. O Unreal continua candidato, ou a decisão pode considerar só o Unity?
+Respondidas pelo responsável (D-015): equipe = o responsável e o assistente de IA; vai tentar o Unreal na mesma máquina; sem preferência de biblioteca de rede; o Unreal continua candidato.
+Ainda em aberto:
+1. Orçamento (servidores, licenças, anticheat).
+2. Linguagens e engines que o responsável já domina.
+3. Qual biblioteca de rede avaliar no Unity e no Unreal.

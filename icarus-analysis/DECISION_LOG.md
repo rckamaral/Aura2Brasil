@@ -92,3 +92,10 @@ As quatro pendências listadas aqui antes (C-03, C-04, C-02 e autorização do P
 - **RR11:** se o relógio pós-instalação zera com a desativação em andamento, **a detonação prevalece**.
 - **RR15:** qualquer atacante vivo pode pegar o dispositivo caído; defensores não.
 - **Também registrado:** o responsável executará o spike de engines em máquina própria (P1), seguindo `icarus-spike/RUNBOOK.md`.
+
+## D-015 — Equipe, candidatas e próximo passo do spike
+- **Data:** 2026-12-14 | **Estado:** INFORMAÇÃO / APROVADA pelo responsável
+- **Informado pelo responsável:** a equipe é **uma pessoa (o responsável) e o assistente de IA**. Unreal Engine 5 **continua candidato** (junto com o Unity). Não há preferência por biblioteca de rede ("não sei"). O responsável considera que a RAM da máquina (7,9 GB) basta porque o jogo será leve.
+- **Observação do assistente (não é decisão):** o requisito de RAM do **Editor** do Unreal não é o mesmo do jogo. Se o Editor travar ou a compilação falhar por memória, isso entra no spike como dado de esforço e tempo de iteração.
+- **Aprovado pelo responsável:** escrever o código inicial do spike para Unreal C++ (`icarus-spike/unreal/`).
+- **Impacto:** equipe de uma pessoa pesa nos critérios de esforço e tempo de iteração do comparativo (`SPIKE_REPORT.md`, seção 9). Nenhuma engine foi escolhida.
