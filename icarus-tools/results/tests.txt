@@ -1,0 +1,50 @@
+test_AB01_invalid_position_does_not_consume_charge (test_rules.AbilityRules.test_AB01_invalid_position_does_not_consume_charge) ... ok
+test_AB02_charge_consumed_at_server_confirmation (test_rules.AbilityRules.test_AB02_charge_consumed_at_server_confirmation) ... ok
+test_AB03_interruption_after_consumption_no_refund (test_rules.AbilityRules.test_AB03_interruption_after_consumption_no_refund) ... ok
+test_AB04_blocked_before_start_preserves_charge (test_rules.AbilityRules.test_AB04_blocked_before_start_preserves_charge) ... ok
+test_AB05_simultaneous_suppression_wins (test_rules.AbilityRules.test_AB05_simultaneous_suppression_wins) ... ok
+test_AB06_duplicate_command_discarded (test_rules.AbilityRules.test_AB06_duplicate_command_discarded) ... ok
+test_AB07_ultimate_completes_after_preparation (test_rules.AbilityRules.test_AB07_ultimate_completes_after_preparation) ... ok
+test_AB08_ultimate_not_startable_in_prep_or_round_end (test_rules.AbilityRules.test_AB08_ultimate_not_startable_in_prep_or_round_end) ... ok
+test_DT01_weapons_valid_and_count (test_rules.DataContracts.test_DT01_weapons_valid_and_count) ... ok
+test_DT02_utilities_and_abilities_valid (test_rules.DataContracts.test_DT02_utilities_and_abilities_valid) ... ok
+test_DT03_map_valid_and_plant_zones_inside_sites (test_rules.DataContracts.test_DT03_map_valid_and_plant_zones_inside_sites) ... ok
+test_DT04_plant_zones_match_reference_sites (test_rules.DataContracts.test_DT04_plant_zones_match_reference_sites) ... ok
+test_DT05_content_check_passes (test_rules.DataContracts.test_DT05_content_check_passes) ... ok
+test_DT06_economy_params_match_sim_defaults (test_rules.DataContracts.test_DT06_economy_params_match_sim_defaults) ... ok
+test_EC01_buy_only_in_prep (test_rules.EconomyRules.test_EC01_buy_only_in_prep) ... ok
+test_EC02_insufficient_credits_rejected (test_rules.EconomyRules.test_EC02_insufficient_credits_rejected) ... ok
+test_EC03_cap_respected (test_rules.EconomyRules.test_EC03_cap_respected) ... ok
+test_EC04_loss_streak_bonus_caps (test_rules.EconomyRules.test_EC04_loss_streak_bonus_caps) ... ok
+test_EC05_weapon_request_donor_pays_requester_credits_unchanged (test_rules.EconomyRules.test_EC05_weapon_request_donor_pays_requester_credits_unchanged) ... ok
+test_EC06_one_active_request_per_player (test_rules.EconomyRules.test_EC06_one_active_request_per_player) ... ok
+test_EC07_utility_limit_two (test_rules.EconomyRules.test_EC07_utility_limit_two) ... ok
+test_EC08_survivors_keep_gear (test_rules.EconomyRules.test_EC08_survivors_keep_gear) ... ok
+test_EC09_duplicate_purchase_idempotent (test_rules.EconomyRules.test_EC09_duplicate_purchase_idempotent) ... ok
+test_EC10_no_credit_transfer_between_players (test_rules.EconomyRules.test_EC10_no_credit_transfer_between_players) ... ok
+test_EC11_plant_and_defuse_rewards (test_rules.EconomyRules.test_EC11_plant_and_defuse_rewards) ... ok
+test_MT01_first_to_13_wins (test_rules.MatchRules.test_MT01_first_to_13_wins) ... ok
+test_MT02_side_swap_after_12_rounds (test_rules.MatchRules.test_MT02_side_swap_after_12_rounds) ... ok
+test_MT03_overtime_starts_at_12_12_and_alternates_sides_each_round (test_rules.MatchRules.test_MT03_overtime_starts_at_12_12_and_alternates_sides_each_round) ... ok
+test_MT04_overtime_win_requires_plus_two_after_pair (test_rules.MatchRules.test_MT04_overtime_win_requires_plus_two_after_pair) ... ok
+test_MT05_overtime_pair_split_continues (test_rules.MatchRules.test_MT05_overtime_pair_split_continues) ... ok
+test_RR01_plant_at_last_second_freezes_clock (test_rules.RoundRules.test_RR01_plant_at_last_second_freezes_clock) ... ok
+test_RR02_carrier_dies_during_plant (test_rules.RoundRules.test_RR02_carrier_dies_during_plant) ... ok
+test_RR03_all_attackers_dead_after_plant_round_continues (test_rules.RoundRules.test_RR03_all_attackers_dead_after_plant_round_continues) ... ok
+test_RR04_last_defender_dies_after_plant_attack_wins (test_rules.RoundRules.test_RR04_last_defender_dies_after_plant_attack_wins) ... ok
+test_RR05_simultaneous_elimination_pre_plant_defense_wins (test_rules.RoundRules.test_RR05_simultaneous_elimination_pre_plant_defense_wins) ... ok
+test_RR06_defuser_disconnect_resets_progress (test_rules.RoundRules.test_RR06_defuser_disconnect_resets_progress) ... ok
+test_RR07_duplicate_plant_command_ignored (test_rules.RoundRules.test_RR07_duplicate_plant_command_ignored) ... ok
+test_RR08_time_expires_without_plant_defense_wins (test_rules.RoundRules.test_RR08_time_expires_without_plant_defense_wins) ... ok
+test_RR09_defenders_eliminated_pre_plant_attack_wins (test_rules.RoundRules.test_RR09_defenders_eliminated_pre_plant_attack_wins) ... ok
+test_RR10_defuse_completes_defense_wins (test_rules.RoundRules.test_RR10_defuse_completes_defense_wins) ... ok
+test_RR11_defuse_in_progress_when_clock_ends_detonates (test_rules.RoundRules.test_RR11_defuse_in_progress_when_clock_ends_detonates) ... ok
+test_RR12_end_of_round_cleans_state_and_cancels_ults_without_refund (test_rules.RoundRules.test_RR12_end_of_round_cleans_state_and_cancels_ults_without_refund) ... ok
+test_RR13_plant_outside_site_rejected (test_rules.RoundRules.test_RR13_plant_outside_site_rejected) ... ok
+test_RR14_only_carrier_may_plant (test_rules.RoundRules.test_RR14_only_carrier_may_plant) ... ok
+test_RR15_dropped_device_can_be_picked_up_by_any_attacker_not_defender (test_rules.RoundRules.test_RR15_dropped_device_can_be_picked_up_by_any_attacker_not_defender) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 0.029s
+
+OK

@@ -1,0 +1,6 @@
+{"type":"object","required":["id","name","maker","cls","price","body","head","limb","pellets","rpm","mag","reserve","reload_s","spread_deg","kick_v","kick_h","falloff","pen","speed_mult"],
+ "properties":{"id":{"type":"string"},"name":{"type":"string"},"maker":{"type":"string"},"cls":{"type":"string","enum":["pistola","submetralhadora","rifle","precisao","escopeta","metralhadora"]},
+ "price":{"type":"number","minimum":0},"body":{"type":"number","minimum":1},"head":{"type":"number","minimum":1},"limb":{"type":"number","minimum":1},"pellets":{"type":"number","minimum":1},
+ "rpm":{"type":"number","minimum":1},"mag":{"type":"number","minimum":1},"reserve":{"type":"number","minimum":0},"reload_s":{"type":"number","minimum":0.1},
+ "spread_deg":{"type":"number","minimum":0},"kick_v":{"type":"number","minimum":0},"kick_h":{"type":"number","minimum":0},
+ "falloff":{"type":"array","minItems":1,"items":{"type":"array","minItems":2}},"pen":{"type":"number","minimum":0,"maximum":3},"speed_mult":{"type":"number","minimum":0.5,"maximum":1.2}}}

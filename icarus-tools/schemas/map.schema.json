@@ -1,0 +1,2 @@
+{"type":"object","required":["name","size","zones","solids","plant_zones"],
+ "properties":{"size":{"type":"array","minItems":2},"zones":{"type":"array","minItems":4,"items":{"type":"object","required":["id","name","rect","kind"]}},"plant_zones":{"type":"object","required":["A","B"]}}}

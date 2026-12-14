@@ -81,3 +81,7 @@ As quatro pendências listadas aqui antes (C-03, C-04, C-02 e autorização do P
 ## D-012 — Próximo bloco: interface e matchmaking
 - **Data:** 2026-12-14 | **Estado:** APROVADA (ordem de trabalho)
 - **Decisão do responsável:** "siga para interface e matchmaking". Entregue como `UI_SPEC.md` e `MATCHMAKING_AND_PROGRESSION.md` (PROPOSTA, valores EXEMPLO).
+
+## D-013 — Próximo bloco: especificações e testes
+- **Data:** 2026-12-14 | **Estado:** APROVADA (ordem de trabalho)
+- **Decisão do responsável:** "siga para especificações e testes". Entregue como `IMPLEMENTATION_SPEC.md`, `TEST_PLAN.md` e a referência executável em `icarus-tools/rules_ref` com 45 testes.
