@@ -1,0 +1,14 @@
+{
+  "name": "IcarusSpike.Editor",
+  "rootNamespace": "Icarus.Spike.Editor",
+  "references": ["IcarusSpike.Core", "IcarusSpike.Runtime"],
+  "includePlatforms": ["Editor"],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
