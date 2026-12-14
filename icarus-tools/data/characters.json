@@ -1,0 +1,453 @@
+{
+ "prefixo_nota": "Nomes funcionais provisórios. Valores EXEMPLO. D1, D2 e C1 só trazem identidade e tags, pois seus kits já estão no V2.",
+ "personagens": [
+  {
+   "id": "D1",
+   "funcao": "Duelista",
+   "nome": "Duelista 1 — Mobilidade",
+   "habilidades": [
+    {
+     "slot": "Q",
+     "nome": "Distorção visual",
+     "aquisicao": "compra",
+     "tags": [
+      "desorientacao"
+     ]
+    },
+    {
+     "slot": "E",
+     "nome": "Dash",
+     "aquisicao": "compra",
+     "tags": [
+      "mobilidade"
+     ]
+    },
+    {
+     "slot": "C",
+     "nome": "Slide",
+     "aquisicao": "compra",
+     "tags": [
+      "mobilidade"
+     ]
+    },
+    {
+     "slot": "X",
+     "nome": "Sequência de impulsos",
+     "aquisicao": "carga",
+     "tags": [
+      "mobilidade"
+     ],
+     "prep_s": 2,
+     "prep_nota": "PROPOSTA de mudança: preparação universal (D-006) adicionada ao kit existente"
+    }
+   ]
+  },
+  {
+   "id": "D2",
+   "funcao": "Duelista",
+   "nome": "Duelista 2 — Precisão",
+   "habilidades": [
+    {
+     "slot": "Q",
+     "nome": "Drone manual",
+     "aquisicao": "compra",
+     "tags": [
+      "info_recon"
+     ]
+    },
+    {
+     "slot": "E",
+     "nome": "Foco óptico",
+     "aquisicao": "compra",
+     "tags": [
+      "buff_visual"
+     ]
+    },
+    {
+     "slot": "C",
+     "nome": "Marcador de ameaça",
+     "aquisicao": "compra",
+     "tags": [
+      "alerta_presenca"
+     ]
+    },
+    {
+     "slot": "X",
+     "nome": "Visão de precisão",
+     "aquisicao": "carga",
+     "tags": [
+      "info_recon"
+     ],
+     "prep_s": 3,
+     "prep_nota": "PROPOSTA de mudança: preparação universal (D-006) adicionada ao kit existente"
+    }
+   ]
+  },
+  {
+   "id": "C1",
+   "funcao": "Controlador",
+   "nome": "Controlador 1 — Fumaça",
+   "habilidades": [
+    {
+     "slot": "Q",
+     "nome": "Cápsula de fumaça",
+     "aquisicao": "compra",
+     "faixa": "alto",
+     "tags": [
+      "bloqueio_visao"
+     ]
+    },
+    {
+     "slot": "E",
+     "nome": "Fumaça remota",
+     "aquisicao": "gratuita",
+     "cargas": 2,
+     "tags": [
+      "bloqueio_visao"
+     ]
+    },
+    {
+     "slot": "C",
+     "nome": "Cortina de fumaça",
+     "aquisicao": "compra",
+     "faixa": "alto",
+     "tags": [
+      "bloqueio_visao"
+     ]
+    },
+    {
+     "slot": "X",
+     "nome": "Zona de Neblina",
+     "aquisicao": "carga",
+     "prep_s": 3,
+     "tags": [
+      "bloqueio_visao"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "I1",
+   "funcao": "Iniciador",
+   "nome": "Iniciador 1 — Informação (rastro e eco)",
+   "identidade": "Informação aproximada por som e rastro, sem revelar posição exata, com contrajogo de furtividade.",
+   "habilidades": [
+    {
+     "slot": "Q",
+     "nome": "Eco Gravado",
+     "aquisicao": "compra",
+     "faixa": "medio",
+     "cargas": 1,
+     "tags": [
+      "info_recon"
+     ],
+     "entrada": "Instalação manual no chão ou parede; ativação instantânea",
+     "estados": "instalado → gravando (8 s) → reprodução (4 s) → fim",
+     "forma": "Esfera de captação com raio de 10 m; ignora paredes finas e é limitada por paredes espessas (EXEMPLO)",
+     "duracao": "12 s no total",
+     "efeitos": {
+      "aliados": "Veem marcadores aproximados (células de 3 m) dos passos gravados na reprodução.",
+      "inimigos": "Ouvem um clique no início e no fim da gravação.",
+      "proprietario": "Igual aos aliados."
+     },
+     "interacoes": "Grava só passos de quem anda ou corre; agachado e parado não geram ruído. Fumaça não afeta. Paredes espessas limitam.",
+     "destruicao": "HP 40; sofre Interferência (pausa a gravação).",
+     "cancelamento": "Posição inválida devolve a carga.",
+     "feedback": "Luz verde pulsante; marcadores em contorno tracejado na reprodução.",
+     "servidor": "Servidor registra passos e só envia as células aproximadas durante a reprodução.",
+     "contrajogo": "Andar agachado; destruir; sair do raio; Pulso Interferente."
+    },
+    {
+     "slot": "E",
+     "nome": "Lanterna de Rastro",
+     "aquisicao": "gratuita",
+     "cargas": 1,
+     "tags": [
+      "info_recon"
+     ],
+     "entrada": "Lançamento manual; marca o chão ao impacto",
+     "estados": "em voo → marca ativa (10 s) → fim",
+     "forma": "Disco de 5 m no chão",
+     "duracao": "10 s",
+     "efeitos": {
+      "aliados": "Veem as pegadas luminosas (vida de 4 s) de inimigos que andam ou correm sobre a marca, só com linha de visão para a superfície.",
+      "inimigos": "Veem a marca no chão.",
+      "proprietario": "Igual aos aliados."
+     },
+     "interacoes": "Fumaça oculta as pegadas; paredes bloqueiam a visão; agachado ou andando devagar não deixa pegadas.",
+     "destruicao": "Sem HP; a Interferência encerra a marca (uma vez).",
+     "cancelamento": "Posição inválida devolve a carga.",
+     "feedback": "Brilho âmbar no chão; pegadas com contorno suave.",
+     "servidor": "Servidor decide quem pisa e envia pegadas só a quem tem linha de visão para a superfície.",
+     "contrajogo": "Andar devagar; fumaça; Pulso Interferente; evitar a área."
+    },
+    {
+     "slot": "C",
+     "nome": "Sonar Direcional",
+     "aquisicao": "compra",
+     "faixa": "medio",
+     "cargas": 2,
+     "tags": [
+      "info_recon"
+     ],
+     "entrada": "Segurar 0,8 s apontando (canalização, arma abaixada)",
+     "estados": "canalização → pulso → fim",
+     "forma": "Cone de 40°, alcance de 25 m",
+     "duracao": "Pulso instantâneo",
+     "efeitos": {
+      "aliados": "Recebem, por inimigo no cone, apenas uma faixa de distância (perto <8 m, médio 8–18 m, longe 18–25 m) e a direção aproximada.",
+      "inimigos": "Ouvem um estalo a 15 m do usuário.",
+      "proprietario": "Igual aos aliados."
+     },
+     "interacoes": "Paredes sólidas bloqueiam; fumaça não bloqueia; detecta qualquer postura; não detecta dispositivos.",
+     "destruicao": "Não é dispositivo; sem HP.",
+     "cancelamento": "Cancelar antes do pulso devolve a carga; após o pulso, consumida.",
+     "feedback": "Anel direcional na HUD; estalo curto.",
+     "servidor": "Servidor envia só a faixa e a direção por alvo, nunca a posição.",
+     "contrajogo": "Ouvir o estalo; ficar fora do cone; quebrar a linha de visão."
+    },
+    {
+     "slot": "X",
+     "nome": "Mapa de Ecos",
+     "aquisicao": "carga",
+     "cargas": 1,
+     "prep_s": 3,
+     "tags": [
+      "info_recon"
+     ],
+     "entrada": "Ultimate: preparação universal de 3 s (EXEMPLO)",
+     "estados": "preparação → pulso global → desvanecimento",
+     "forma": "Mapa inteiro, alertas por setor (células de 12 m)",
+     "duracao": "Pulso de 2 s; alertas por 4 s com desvanecimento",
+     "efeitos": {
+      "aliados": "Veem no mapa tático um alerta de setor para cada inimigo vivo.",
+      "inimigos": "Recebem aviso sonoro e visual global no início do pulso; quem está parado e agachado há 1,5 s ou mais não é marcado.",
+      "proprietario": "Igual aos aliados."
+     },
+     "interacoes": "Fumaça não bloqueia; paredes não bloqueiam; não detecta dispositivos.",
+     "destruicao": "Não aplicável; a preparação pode ser interrompida (doc 05 do V2).",
+     "cancelamento": "Carga consumida na confirmação do servidor; interrupção depois não devolve.",
+     "feedback": "Anel branco/ciano no pulso e ondas no mapa.",
+     "servidor": "Servidor envia só setores, nunca posições exatas.",
+     "contrajogo": "Ficar parado e agachado; ouvir o aviso; matar o usuário durante a preparação."
+    }
+   ]
+  },
+  {
+   "id": "I2",
+   "funcao": "Iniciador",
+   "nome": "Iniciador 2 — Abertura (choque e avanço)",
+   "identidade": "Facilita a entrada abalando defensores e acelerando a equipe; contra dispositivos adversários.",
+   "habilidades": [
+    {
+     "slot": "Q",
+     "nome": "Detonador Magnético",
+     "aquisicao": "compra",
+     "faixa": "medio",
+     "cargas": 2,
+     "tags": [
+      "abalo"
+     ],
+     "entrada": "Lançamento manual; fixa-se em superfície",
+     "estados": "em voo → fixa → fusível 1,0 s → pulso",
+     "forma": "Esfera de 6 m com linha de visão",
+     "duracao": "Abalo de 2 s",
+     "efeitos": {
+      "aliados": "Não são afetados.",
+      "inimigos": "Abalo: velocidade −35% e desvio ×1,5 por 2 s. Sem dano.",
+      "proprietario": "Não afetado."
+     },
+     "interacoes": "Paredes e fumaça bloqueiam a linha de visão; barreiras sólidas bloqueiam.",
+     "destruicao": "HP 20; Interferência desativa.",
+     "cancelamento": "Posição inválida devolve a carga.",
+     "feedback": "Luz vermelha pulsante e bipe acelerado no fusível.",
+     "servidor": "Servidor valida a linha de visão no momento do pulso.",
+     "contrajogo": "Quebrar a linha de visão; destruir; sair do raio."
+    },
+    {
+     "slot": "E",
+     "nome": "Marcha Sincronizada",
+     "aquisicao": "gratuita",
+     "cargas": 1,
+     "tags": [
+      "buff_velocidade"
+     ],
+     "entrada": "Ativação instantânea",
+     "estados": "ativo (4 s) → fim",
+     "forma": "Aliados vivos num raio de 8 m",
+     "duracao": "4 s",
+     "efeitos": {
+      "aliados": "Velocidade +12%.",
+      "inimigos": "Sem efeito direto.",
+      "proprietario": "Igual aos aliados."
+     },
+     "interacoes": "Não altera mira, dano nem desvio; o menor multiplicador de velocidade prevalece (PROPOSTA).",
+     "destruicao": "Não aplicável.",
+     "cancelamento": "Carga consumida no uso.",
+     "feedback": "Rastro de energia visível aos inimigos e som de ativação.",
+     "servidor": "Servidor aplica o multiplicador; cliente prevê só visualmente.",
+     "contrajogo": "Sinal visível e sonoro; efeito curto."
+    },
+    {
+     "slot": "C",
+     "nome": "Rompedor",
+     "aquisicao": "compra",
+     "faixa": "alto",
+     "cargas": 1,
+     "tags": [
+      "interferencia",
+      "dano_estrutura"
+     ],
+     "entrada": "Ativação manual direcional (animação de 0,5 s)",
+     "estados": "animação → pulso → fim",
+     "forma": "Cone de 60°, alcance de 9 m",
+     "duracao": "Instantâneo",
+     "efeitos": {
+      "aliados": "Sem efeito.",
+      "inimigos": "Sem efeito em jogadores.",
+      "proprietario": "Som alto audível a 20 m."
+     },
+     "interacoes": "Dá 150 de dano a barreiras e dispositivos; aplica Interferência de 5 s a cada dispositivo inimigo (uma vez por implantação); ignora fumaça; paredes sólidas bloqueiam.",
+     "destruicao": "Não aplicável.",
+     "cancelamento": "Cancelar durante a animação devolve a carga.",
+     "feedback": "Onda de choque curta com estilhaços.",
+     "servidor": "Servidor lista os objetos atingidos e emite o evento por objeto.",
+     "contrajogo": "Ficar fora do alcance; ouvir o som; posicionar dispositivos longe de passagens."
+    },
+    {
+     "slot": "X",
+     "nome": "Onda de Ruptura",
+     "aquisicao": "carga",
+     "cargas": 1,
+     "prep_s": 3,
+     "tags": [
+      "abalo"
+     ],
+     "entrada": "Ultimate: preparação universal de 3 s (EXEMPLO)",
+     "estados": "preparação → três pulsos a cada 1,2 s → fim",
+     "forma": "Cone de 70°, alcance de 18 m, a partir do proprietário",
+     "duracao": "3,6 s (movimento do proprietário −50%)",
+     "efeitos": {
+      "aliados": "Sem efeito.",
+      "inimigos": "Abalo forte: velocidade −50% e desvio ×1,8 enquanto no cone e por 0,8 s depois. Sem dano.",
+      "proprietario": "Movimento reduzido."
+     },
+     "interacoes": "Paredes e fumaça bloqueiam; coberturas baixas não bloqueiam. Morte do proprietário encerra os pulsos restantes.",
+     "destruicao": "Não aplicável.",
+     "cancelamento": "Carga consumida na confirmação do servidor; interrupção depois não devolve.",
+     "feedback": "Anéis de energia vermelhos com aviso sonoro claro.",
+     "servidor": "Servidor aplica o efeito por pulso, com linha de visão.",
+     "contrajogo": "Sair do cone; quebrar a linha de visão; eliminar o proprietário."
+    }
+   ]
+  },
+  {
+   "id": "S1",
+   "funcao": "Sentinela",
+   "nome": "Sentinela — Guardião (flanco e reparo)",
+   "identidade": "Controle de flancos por alerta e engano, com apoio limitado de colete (sem recuperar vida).",
+   "habilidades": [
+    {
+     "slot": "Q",
+     "nome": "Isca Holográfica",
+     "aquisicao": "compra",
+     "faixa": "baixo",
+     "cargas": 1,
+     "tags": [
+      "engano"
+     ],
+     "entrada": "Instalação manual no chão",
+     "estados": "ativa (6 s) → dissipada",
+     "forma": "Silhueta do personagem que anda em linha reta na direção apontada, 5 s",
+     "duracao": "6 s",
+     "efeitos": {
+      "aliados": "Veem ícone azul sobre a isca.",
+      "inimigos": "Veem uma silhueta e ouvem passos; um tiro a dissipa.",
+      "proprietario": "Avisado quando dissipada."
+     },
+     "interacoes": "Sem colisão com jogadores nem dano; a isca não gera abates nem pontuação de Ultimate.",
+     "destruicao": "1 HP.",
+     "cancelamento": "Posição inválida devolve a carga.",
+     "feedback": "Leve cintilação holográfica e trajetória retilínea.",
+     "servidor": "Servidor simula a isca; nunca dá resultado de dano.",
+     "contrajogo": "Cintilação; um tiro a dissipa; trajetória retilínea."
+    },
+    {
+     "slot": "E",
+     "nome": "Fio de Alarme",
+     "aquisicao": "gratuita",
+     "cargas": 2,
+     "tags": [
+      "alerta_presenca"
+     ],
+     "entrada": "Instalação manual em duas superfícies (distância máx. 8 m)",
+     "estados": "instalado → armado (45 s) → disparado/expirado",
+     "forma": "Feixe linear entre dois pontos",
+     "duracao": "45 s",
+     "efeitos": {
+      "aliados": "Recebem alerta direcional por setor quando um inimigo cruza o fio; ouvem os passos dele por 4 s num raio de 20 m.",
+      "inimigos": "Veem uma leve distorção no feixe a menos de 6 m.",
+      "proprietario": "Igual aos aliados."
+     },
+     "interacoes": "Detecta jogadores em qualquer postura; paredes bloqueiam o feixe; fumaça não bloqueia.",
+     "destruicao": "HP 30; Interferência desativa por 6 s.",
+     "cancelamento": "Posição inválida devolve a carga; até 2 fios ativos por jogador.",
+     "feedback": "Pulso curto na HUD, som de alarme.",
+     "servidor": "Servidor detecta o cruzamento e envia setor e áudio.",
+     "contrajogo": "Ver a distorção; destruir; Pulso Interferente; passar por cima de forma segura (se houver pulo suficiente, EXEMPLO)."
+    },
+    {
+     "slot": "C",
+     "nome": "Estação de Reparo",
+     "aquisicao": "compra",
+     "faixa": "alto",
+     "cargas": 1,
+     "tags": [
+      "reparo"
+     ],
+     "entrada": "Instalação manual no chão; ativação instantânea",
+     "estados": "ativa (20 s) → esgotada/expirada",
+     "forma": "Estação com raio de uso de 3 m",
+     "duracao": "20 s",
+     "efeitos": {
+      "aliados": "Recuperam 8 pontos de durabilidade de colete por segundo enquanto estão parados e dentro do raio; reserva total de 40.",
+      "inimigos": "Veem a estação; não a usam.",
+      "proprietario": "Igual aos aliados."
+     },
+     "interacoes": "Só recupera durabilidade de colete; não cura vida; fumaça não afeta.",
+     "destruicao": "HP 150; Interferência pausa a recuperação.",
+     "cancelamento": "Posição inválida devolve a carga.",
+     "feedback": "Luz verde e som contínuo suave.",
+     "servidor": "Servidor controla a reserva e a recuperação.",
+     "contrajogo": "Destruir; pressionar quem usa; Pulso Interferente."
+    },
+    {
+     "slot": "X",
+     "nome": "Bastião",
+     "aquisicao": "carga",
+     "cargas": 1,
+     "prep_s": 4,
+     "tags": [
+      "buff_defesa",
+      "reparo"
+     ],
+     "entrada": "Ultimate: preparação universal de 4 s (EXEMPLO)",
+     "estados": "preparação → núcleo instalado → domo ativo (12 s) → fim",
+     "forma": "Domo de 8 m ao redor de um núcleo no chão",
+     "duracao": "12 s",
+     "efeitos": {
+      "aliados": "Recebem −20% de dano (aplicado antes do colete) e recuperam 3 pontos de colete por segundo.",
+      "inimigos": "Veem o domo e o núcleo.",
+      "proprietario": "Igual aos aliados."
+     },
+     "interacoes": "Não bloqueia disparos nem movimento; fumaça não afeta. Morte do proprietário não encerra (PROPOSTA).",
+     "destruicao": "Núcleo com HP 600; Interferência pausa o efeito por 6 s (uma vez).",
+     "cancelamento": "Carga consumida na confirmação do servidor; interrupção depois não devolve.",
+     "feedback": "Domo cian-esbranquiçado translúcido; núcleo visível.",
+     "servidor": "Servidor define quem está dentro e aplica a redução.",
+     "contrajogo": "Destruir o núcleo (cerca de 19 tiros de torso do Falcão); evitar a área; Pulso Interferente."
+    }
+   ]
+  }
+ ]
+}

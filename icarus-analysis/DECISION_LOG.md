@@ -69,3 +69,7 @@ As quatro pendências listadas aqui antes (C-03, C-04, C-02 e autorização do P
 ## D-009 — Próximo bloco: armas e economia
 - **Data:** 2026-12-14 | **Estado:** APROVADA (ordem de trabalho)
 - **Decisão do responsável:** "siga para armas e economia". Entregue como `WEAPONS_AND_ECONOMY.md` (PROPOSTA, valores EXEMPLO).
+
+## D-010 — Próximo bloco: utilitários e personagens
+- **Data:** 2026-12-14 | **Estado:** APROVADA (ordem de trabalho)
+- **Decisão do responsável:** "siga para utilitários e personagens". Entregue como `UTILITIES_AND_CHARACTERS.md` (PROPOSTA, valores EXEMPLO).

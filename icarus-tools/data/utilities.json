@@ -1,0 +1,197 @@
+{
+ "_status": "PROPOSTA; valores EXEMPLO",
+ "faixas": {
+  "baixo": 150,
+  "medio": 300,
+  "alto": 500
+ },
+ "utilidades": [
+  {
+   "id": "nevoa_curta",
+   "nome": "Névoa Curta",
+   "categoria": "fumaça",
+   "preco": 200,
+   "limite_equipe": 2,
+   "aquisicao": "compra",
+   "uso": "Lançamento manual; ativa ao impacto; pode ser destruída em voo (1 acerto).",
+   "ativacao_s": 0.0,
+   "duracao_s": 5,
+   "forma": "Esfera opaca estática, raio 2,5 m (EXEMPLO), alcance de arremesso ~25 m",
+   "efeito": "Bloqueia visão de todos. Sem dano.",
+   "interacoes": {
+    "paredes": "Segue a regra única de fumaça × geometria (C-09, pendente).",
+    "fumacas": "Distância mínima entre centros; não conta no limite de 3 fumaças do Controlador 1.",
+    "barreiras": "Não afeta.",
+    "dispositivos": "Pode ser desativada por Pulso Interferente (transparente por 6 s; o cronômetro segue)."
+   },
+   "contrajogo": "Aguardar o fim; Pulso Interferente; Rompedor; destruir em voo.",
+   "cancelamento": "Posição inválida devolve a utilidade.",
+   "feedback": "Projétil com rastro; nuvem de cor neutra; som de ativação audível a 20 m.",
+   "eventos": [
+    "UtilityThrown",
+    "UtilityActivated",
+    "UtilityExpired",
+    "UtilityInterfered"
+   ],
+   "tags": [
+    "bloqueio_visao"
+   ]
+  },
+  {
+   "id": "pulso_cegante",
+   "nome": "Pulso Cegante",
+   "categoria": "desorientação",
+   "preco": 250,
+   "limite_equipe": 4,
+   "aquisicao": "compra",
+   "uso": "Lançamento manual; detona 0,9 s após o primeiro impacto; pode ser destruído em voo.",
+   "ativacao_s": 0.9,
+   "duracao_s": 1.4,
+   "forma": "Esfera de 12 m com linha de visão; efeito depende do ângulo de visão e da distância",
+   "efeito": "Ofusca a visão por até 1,4 s (1,4 s de pico e 0,5 s de retorno). Sem dano. Afeta qualquer jogador olhando (inclusive aliados e o proprietário).",
+   "interacoes": {
+    "paredes": "Bloqueadas; precisa de linha de visão.",
+    "fumacas": "Bloqueada por fumaça.",
+    "barreiras": "Bloqueada por barreira sólida.",
+    "dispositivos": "Sem efeito em dispositivos."
+   },
+   "contrajogo": "Desviar o olhar; quebrar a linha de visão; destruí-lo em voo.",
+   "cancelamento": "Não aplicável.",
+   "feedback": "Brilho pulsante e bipe acelerado no último 0,9 s.",
+   "eventos": [
+    "UtilityThrown",
+    "UtilityDetonated",
+    "PlayerBlinded"
+   ],
+   "tags": [
+    "desorientacao"
+   ]
+  },
+  {
+   "id": "fragmentadora",
+   "nome": "Granada Fragmentadora",
+   "categoria": "explosivos",
+   "preco": 300,
+   "limite_equipe": 4,
+   "aquisicao": "compra",
+   "uso": "Lançamento manual; detona 1,6 s após ser lançada.",
+   "ativacao_s": 1.6,
+   "duracao_s": 0,
+   "forma": "Esfera de 5 m com linha de visão do centro ao jogador",
+   "efeito": "Dano de 70 no centro, caindo linearmente a 20 na borda. Passa pela armadura como dano normal. Proprietário sofre 50%. Dano a aliados: desativado (PROPOSTA).",
+   "interacoes": {
+    "paredes": "Bloqueada; precisa de linha de visão.",
+    "fumacas": "Não bloqueia.",
+    "barreiras": "Bloqueada por barreira sólida; danifica a barreira (150).",
+    "dispositivos": "Danifica dispositivos destrutíveis."
+   },
+   "contrajogo": "Sair do raio, quebrar a linha de visão, sinal sonoro.",
+   "cancelamento": "Não aplicável.",
+   "feedback": "Pino audível ao ser lançada; ícone de perigo na HUD a menos de 6 m.",
+   "eventos": [
+    "UtilityThrown",
+    "UtilityDetonated",
+    "DamageApplied"
+   ],
+   "tags": [
+    "dano_area"
+   ]
+  },
+  {
+   "id": "sonda_pulsante",
+   "nome": "Sonda Pulsante",
+   "categoria": "reconhecimento",
+   "preco": 250,
+   "limite_equipe": 2,
+   "aquisicao": "compra",
+   "uso": "Lançamento manual; fixa-se em superfície; pulsa uma vez 1,2 s depois.",
+   "ativacao_s": 1.2,
+   "duracao_s": 1.2,
+   "forma": "Raio de 18 m, só com linha de visão da sonda",
+   "efeito": "Revela contornos dos inimigos visíveis à sonda por 1,2 s, compartilhado com a equipe proprietária. Não vê através de paredes.",
+   "interacoes": {
+    "paredes": "Bloqueada.",
+    "fumacas": "Bloqueada.",
+    "barreiras": "Bloqueada por barreira sólida.",
+    "dispositivos": "Não detecta dispositivos."
+   },
+   "contrajogo": "Destruir a sonda (HP 20); estalo audível 0,6 s antes do pulso; sair da linha de visão.",
+   "cancelamento": "Posição inválida devolve a utilidade.",
+   "feedback": "Luz âmbar; estalo de aviso; contorno com cor da equipe.",
+   "eventos": [
+    "UtilityThrown",
+    "ProbePulse",
+    "PlayerRevealed",
+    "DeviceDestroyed"
+   ],
+   "tags": [
+    "info_recon"
+   ],
+   "hp": 20
+  },
+  {
+   "id": "cobertura_portatil",
+   "nome": "Cobertura Portátil",
+   "categoria": "defesa/contenção",
+   "preco": 300,
+   "limite_equipe": 3,
+   "aquisicao": "compra",
+   "uso": "Instalação manual na mira, apenas no chão; implantação 0,8 s.",
+   "ativacao_s": 0.8,
+   "duracao_s": 15,
+   "forma": "Painel 2,4 m de largura × 1,1 m de altura",
+   "efeito": "Bloqueia passagem e disparos para ambas as equipes. Um por jogador.",
+   "interacoes": {
+    "paredes": "Só instala em chão válido.",
+    "fumacas": "Sem efeito.",
+    "barreiras": "Distância mínima entre coberturas.",
+    "dispositivos": "Não sofre interferência (objeto passivo)."
+   },
+   "contrajogo": "Destruir (HP 300), flanquear, explosivos.",
+   "cancelamento": "Posição inválida devolve a utilidade.",
+   "feedback": "Painel translúcido azul; som de implantação; estilhaços ao destruir.",
+   "eventos": [
+    "UtilityDeployed",
+    "DeviceDamaged",
+    "DeviceDestroyed",
+    "UtilityExpired"
+   ],
+   "tags": [
+    "cobertura"
+   ],
+   "hp": 300
+  },
+  {
+   "id": "pulso_interferente",
+   "nome": "Pulso Interferente",
+   "categoria": "interferência tecnológica",
+   "preco": 300,
+   "limite_equipe": 2,
+   "aquisicao": "compra",
+   "uso": "Lançamento manual; detona no impacto.",
+   "ativacao_s": 0.0,
+   "duracao_s": 6,
+   "forma": "Esfera de 7 m",
+   "efeito": "Aplica Interferência por 6 s a cada dispositivo ou fumaça inimiga dentro do raio, uma única vez por implantação. Não afeta jogadores.",
+   "interacoes": {
+    "paredes": "Atravessa paredes finas; bloqueada por paredes espessas (EXEMPLO).",
+    "fumacas": "Fumaça interferida fica transparente por 6 s; o cronômetro continua.",
+    "barreiras": "Não afeta barreiras físicas.",
+    "dispositivos": "Dispositivo interferido deixa de operar e avisa antes de reativar (1 s)."
+   },
+   "contrajogo": "Reposicionar dispositivos; usar outra categoria; destruí-lo em voo.",
+   "cancelamento": "Não aplicável.",
+   "feedback": "Anel elétrico azul; ruído de estática.",
+   "eventos": [
+    "UtilityThrown",
+    "UtilityDetonated",
+    "DeviceInterfered",
+    "DeviceReactivationWarning",
+    "DeviceReactivated"
+   ],
+   "tags": [
+    "interferencia"
+   ]
+  }
+ ]
+}
