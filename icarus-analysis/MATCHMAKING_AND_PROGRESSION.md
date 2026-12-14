@@ -63,7 +63,7 @@ Sensibilidade ao fator K (correlação após 10 / 30 partidas):
 3. A vantagem média do favorito entre times ficou baixa (<1,5 p.p.), mas isso só mede a diferença de rating entre equipes, não a diferença individual dentro delas.
 
 ## 5. Penalidades e integridade (alinhado ao doc 12 do V2)
-- **Abandono:** o servidor registra desconexão sem reconexão dentro da janela ( §9). Escalonamento de EXEMPLO em 7 dias: 1ª ocorrência aviso; 2ª restrição de fila de 10 min; 3ª de 30 min; 4ª ou mais de 2 h. São **restrições preventivas revisáveis** (doc 03/12), não penalidade definitiva; **banimentos definitivos exigem decisão humana** e o processo de recurso.
+- **Abandono:** o servidor registra desconexão sem reconexão dentro da janela (`ROUND_RULES.md` §9). Escalonamento de EXEMPLO em 7 dias: 1ª ocorrência aviso; 2ª restrição de fila de 10 min; 3ª de 30 min; 4ª ou mais de 2 h. São **restrições preventivas revisáveis** (doc 03/12), não penalidade definitiva; **banimentos definitivos exigem decisão humana** e o processo de recurso.
 - **Nada é "culpa" automática:** quedas de servidor (por fim de infraestrutura) não punem; remake invalida sem alterar rank.
 - **Anti-boosting e conluio:** o log de auditoria (pedidos de arma, eventos de rodada, grupos) alimenta detecção; sinais viram alerta para investigação, não punição automática.
 - **Smurfs:** incerteza alta nas primeiras partidas e subida rápida; **sem exigir telefone ou documento** nesta proposta (decisão de privacidade vs fraude fica ao responsável).
