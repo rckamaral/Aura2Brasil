@@ -74,7 +74,7 @@ Todos com: `event_id` global, `seq` por origem, `tick`, `match_id`, `round_id`, 
 ## 7. Requisitos não funcionais (metas **a definir** após o spike)
 Desempenho de servidor (CPU/memória por partida), banda por cliente, tick rate, latência máxima de reconciliação, tamanho de build, tempo de carregamento. **Nenhum valor é proposto aqui**, para não inventar metas sem dados do P1.
 
-## 8. Propostas de mudança surgidas na especificação
+## 8. Propostas de mudança surgidas na especificação (as duas primeiras foram aprovadas em D-014)
 | Regra atual | Problema | Alteração sugerida | Impactos | Riscos/testes |
 |---|---|---|---|---|
 | `ROUND_RULES.md` não diz o que ocorre se o relógio pós-instalação zera com a desativação em andamento | Ambiguidade; assimetria com a instalação (que congela o relógio de 100 s) | **A detonação prevalece** (RR11) | HUD, tensão do último segundo; defuse tardio impossível | RR11; playtest |

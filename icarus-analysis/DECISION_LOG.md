@@ -85,3 +85,10 @@ As quatro pendências listadas aqui antes (C-03, C-04, C-02 e autorização do P
 ## D-013 — Próximo bloco: especificações e testes
 - **Data:** 2026-12-14 | **Estado:** APROVADA (ordem de trabalho)
 - **Decisão do responsável:** "siga para especificações e testes". Entregue como `IMPLEMENTATION_SPEC.md`, `TEST_PLAN.md` e a referência executável em `icarus-tools/rules_ref` com 45 testes.
+
+## D-014 — Duas regras de rodada aprovadas
+- **Data:** 2026-12-14 | **Estado:** APROVADA
+- **Decisão do responsável:** "aprovo as duas".
+- **RR11:** se o relógio pós-instalação zera com a desativação em andamento, **a detonação prevalece**.
+- **RR15:** qualquer atacante vivo pode pegar o dispositivo caído; defensores não.
+- **Também registrado:** o responsável executará o spike de engines em máquina própria (P1), seguindo `icarus-spike/RUNBOOK.md`.

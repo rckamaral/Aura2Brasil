@@ -1,0 +1,15 @@
+{
+  "engine": "ue5 | unity",
+  "ambiente": {"so": null, "cpu": null, "ram_gb": null, "gpu": null, "versao_engine": null, "camada_de_rede": null, "licenca_verificada_em": null, "licenca_resumo": null},
+  "tick_hz_servidor": null,
+  "perfis": {
+    "ideal":       {"corr_media_m": null, "corr_p95_m": null, "corr_max_m": null, "corr_acima_10cm_pct": null, "ticks_sem_comando": null, "descartes_fila": null, "acerto_com_rewind_pct": null, "acerto_sem_rewind_pct": null, "tiros_limite_rewind": null, "desacordo_barreira_sem_rewind_pct": null, "desacordo_barreira_com_rewind_pct": null, "posicoes_retidas_pct": null, "banda_kbps_cliente": null, "cpu_servidor_nucleos_medio": null, "cpu_servidor_nucleos_pico": null, "memoria_servidor_mb": null},
+    "bom_50ms":    {"corr_media_m": null, "corr_p95_m": null, "corr_max_m": null, "corr_acima_10cm_pct": null, "ticks_sem_comando": null, "descartes_fila": null, "acerto_com_rewind_pct": null, "acerto_sem_rewind_pct": null, "tiros_limite_rewind": null, "desacordo_barreira_sem_rewind_pct": null, "desacordo_barreira_com_rewind_pct": null, "posicoes_retidas_pct": null, "banda_kbps_cliente": null, "cpu_servidor_nucleos_medio": null, "cpu_servidor_nucleos_pico": null, "memoria_servidor_mb": null},
+    "medio_100ms": {"corr_media_m": null, "corr_p95_m": null, "corr_max_m": null, "corr_acima_10cm_pct": null, "ticks_sem_comando": null, "descartes_fila": null, "acerto_com_rewind_pct": null, "acerto_sem_rewind_pct": null, "tiros_limite_rewind": null, "desacordo_barreira_sem_rewind_pct": null, "desacordo_barreira_com_rewind_pct": null, "posicoes_retidas_pct": null, "banda_kbps_cliente": null, "cpu_servidor_nucleos_medio": null, "cpu_servidor_nucleos_pico": null, "memoria_servidor_mb": null},
+    "ruim_150ms":  {"corr_media_m": null, "corr_p95_m": null, "corr_max_m": null, "corr_acima_10cm_pct": null, "ticks_sem_comando": null, "descartes_fila": null, "acerto_com_rewind_pct": null, "acerto_sem_rewind_pct": null, "tiros_limite_rewind": null, "desacordo_barreira_sem_rewind_pct": null, "desacordo_barreira_com_rewind_pct": null, "posicoes_retidas_pct": null, "banda_kbps_cliente": null, "cpu_servidor_nucleos_medio": null, "cpu_servidor_nucleos_pico": null, "memoria_servidor_mb": null}
+  },
+  "seguranca": {"magnitude_forjada_limitada": null, "duplicata_descartada": null, "fora_de_ordem_por_sequencia": null, "antigo_descartado": null},
+  "esforco": {"horas_total": null, "horas_por_etapa": {"servidor_headless": null, "movimento_previsao": null, "hitscan_rewind": null, "fumaca_visibilidade": null, "simulador_rede": null}, "dificuldade_estender_para_dash": null, "tempo_iteracao_s": null},
+  "build": {"tamanho_servidor_mb": null, "tamanho_cliente_mb": null, "compilacao_incremental_s": null},
+  "observacoes": ""
+}

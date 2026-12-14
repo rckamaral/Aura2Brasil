@@ -110,3 +110,7 @@ Testes automatizados de regra (independentes de engine), depois simulação com 
 - O pós-instalação de 40 s e a instalação de 4 s são ordem de grandeza aceitável, ou prefere começar de outros números?
 - Pausa tática: existe na primeira versão ou não?
 Se não responder, sigo com os números EXEMPLO e anoto os resultados dos testes.
+
+## 14. Esclarecimentos aprovados (D-014)
+- **Desativação em andamento quando o relógio de 40 s zera:** a detonação prevalece (teste RR11).
+- **Dispositivo caído:** qualquer atacante vivo pode pegá-lo; defensores não (teste RR15).
