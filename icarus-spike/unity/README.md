@@ -45,6 +45,7 @@ Depois: `python3 -I compare_results.py results/ue5.json results/unity.json` (vej
 | `Core/` compila e roda no .NET 8 (`Harness/`) | **Verificado.** 60 s × 3 sementes × 4 perfis executados; 4/4 testes de segurança passaram |
 | Resultados do C# vs referência Python | **Comparados.** Com 16 sementes × 30 s concordam: acerto com rebobinamento 100 / 100 / 99,9 / 86,6% (C#) contra 100 / 100 / 99,9 / 86,5% (Python); retidas pela fumaça 17,6% contra 16,5%. RNG diferente, então os valores não são idênticos. Com só 3 sementes, as posições retidas diferiram (14,3% contra 20,7%) por variância das trajetórias |
 | `Runtime/` e `Editor/` (camada Unity) | **Compilam apenas contra um Unity FALSO** escrito por mim de memória, para checar sintaxe e tipos. **Nunca foram compilados nem executados no Unity real.** Podem ter erros de API; me mande a mensagem exata do Console |
+| Camada Unity no Unity 6.7 real | **Compilou sem erro** e a visualização ao vivo rodou (confirmado pelo usuário em print). O botão de benchmark falhou na 1ª versão (`SystemInfo` chamado fora da thread principal); corrigido, ainda sem nova confirmação |
 | `.asmdef` | Escritos à mão, não abertos no Unity |
 | Visualização ao vivo | Nunca vista rodando; o layout IMGUI pode precisar de ajuste |
 | `FindObjectOfType` | Pode gerar aviso de "obsoleto" no Unity 6; não impede a compilação |

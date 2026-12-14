@@ -34,10 +34,13 @@ namespace Icarus.Spike
         }
 
         // Bloqueia a thread chamadora. Em jogo, chame de uma Task (SpikeLiveView faz isso).
-        public static string RunToFile(string path, int seconds, int seeds, Action<string> progress)
+        // "env" deve ser montado na thread principal (SystemInfo/Application so funcionam la): passe BuildEnv()
+        // quando chamar de uma Task; se for null, e montado aqui (so seguro na thread principal).
+        public static string RunToFile(string path, int seconds, int seeds, Action<string> progress, EnvInfo env = null)
         {
+            if (env == null) env = BuildEnv();
             FullResult r = Scenario.RunAll(seconds, seeds, progress);
-            string json = Scenario.ToJson(r, BuildEnv());
+            string json = Scenario.ToJson(r, env);
             string dir = Path.GetDirectoryName(Path.GetFullPath(path));
             if (!string.IsNullOrEmpty(dir)) Directory.CreateDirectory(dir);
             File.WriteAllText(path, json);

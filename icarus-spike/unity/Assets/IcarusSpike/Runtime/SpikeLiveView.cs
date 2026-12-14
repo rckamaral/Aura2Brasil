@@ -21,7 +21,7 @@ namespace Icarus.Spike
             string[] a = Environment.GetCommandLineArgs();
             for (int i = 0; i < a.Length; i++)
                 if (a[i] == "-icarus-spike") { new GameObject("IcarusSpikeHeadless").AddComponent<SpikeHeadless>(); return; }
-            if (FindObjectOfType<SpikeLiveView>() == null)
+            if (FindAnyObjectByType<SpikeLiveView>() == null)
                 new GameObject("IcarusSpikeLiveView").AddComponent<SpikeLiveView>();
         }
 
@@ -128,9 +128,10 @@ namespace Icarus.Spike
         {
             _benchRunning = true; _benchMsg = "rodando...";
             string path = SpikeBenchmark.DefaultPath(); int sec = _benchSeconds, seeds = _benchSeeds;
+            EnvInfo env = SpikeBenchmark.BuildEnv();       // na thread principal
             Task.Run(() =>
             {
-                try { SpikeBenchmark.RunToFile(path, sec, seeds, m => _benchMsg = m); _benchMsg = "pronto: " + path; }
+                try { SpikeBenchmark.RunToFile(path, sec, seeds, m => _benchMsg = m, env); _benchMsg = "pronto: " + path; }
                 catch (Exception e) { _benchMsg = "erro: " + e.Message; }
                 finally { _benchRunning = false; }
             });
