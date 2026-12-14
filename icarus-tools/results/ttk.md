@@ -1,0 +1,129 @@
+| Arma | Classe | Preço | Colete | Dist. (m) | Tiros torso | TTK torso (s) | Tiros cabeça | TTK cabeça (s) |
+|---|---|---|---|---|---|---|---|---|
+| Lume | pistola | 0 | none | 8 | 4 | 0.50 | 2 | 0.17 |
+| Lume | pistola | 0 | none | 20 | 4 | 0.50 | 2 | 0.17 |
+| Lume | pistola | 0 | none | 40 | 6 | 0.83 | 2 | 0.17 |
+| Lume | pistola | 0 | light | 8 | 5 | 0.67 | 2 | 0.17 |
+| Lume | pistola | 0 | light | 20 | 5 | 0.67 | 2 | 0.17 |
+| Lume | pistola | 0 | light | 40 | 8 | 1.17 | 3 | 0.33 |
+| Lume | pistola | 0 | heavy | 8 | 7 | 1.00 | 2 | 0.17 |
+| Lume | pistola | 0 | heavy | 20 | 7 | 1.00 | 2 | 0.17 |
+| Lume | pistola | 0 | heavy | 40 | 9 | 1.33 | 3 | 0.33 |
+| Fagulha | pistola | 350 | none | 8 | 6 | 0.40 | 3 | 0.16 |
+| Fagulha | pistola | 350 | none | 20 | 8 | 0.56 | 3 | 0.16 |
+| Fagulha | pistola | 350 | none | 40 | 12 | 0.88 | 5 | 0.32 |
+| Fagulha | pistola | 350 | light | 8 | 8 | 0.56 | 3 | 0.16 |
+| Fagulha | pistola | 350 | light | 20 | 10 | 0.72 | 4 | 0.24 |
+| Fagulha | pistola | 350 | light | 40 | 15 | 1.12 | 6 | 0.40 |
+| Fagulha | pistola | 350 | heavy | 8 | 9 | 0.64 | 4 | 0.24 |
+| Fagulha | pistola | 350 | heavy | 20 | 12 | 0.88 | 5 | 0.32 |
+| Fagulha | pistola | 350 | heavy | 40 | 18 | 1.36 | 7 | 0.48 |
+| Corvo | pistola | 700 | none | 8 | 3 | 0.55 | 1 | 0.00 |
+| Corvo | pistola | 700 | none | 20 | 3 | 0.55 | 2 | 0.27 |
+| Corvo | pistola | 700 | none | 40 | 4 | 0.82 | 2 | 0.27 |
+| Corvo | pistola | 700 | light | 8 | 3 | 0.55 | 2 | 0.27 |
+| Corvo | pistola | 700 | light | 20 | 4 | 0.82 | 2 | 0.27 |
+| Corvo | pistola | 700 | light | 40 | 5 | 1.09 | 2 | 0.27 |
+| Corvo | pistola | 700 | heavy | 8 | 4 | 0.82 | 2 | 0.27 |
+| Corvo | pistola | 700 | heavy | 20 | 5 | 1.09 | 2 | 0.27 |
+| Corvo | pistola | 700 | heavy | 40 | 6 | 1.36 | 2 | 0.27 |
+| Vespa | submetralhadora | 1000 | none | 8 | 5 | 0.30 | 2 | 0.07 |
+| Vespa | submetralhadora | 1000 | none | 20 | 7 | 0.45 | 3 | 0.15 |
+| Vespa | submetralhadora | 1000 | none | 40 | 9 | 0.60 | 4 | 0.23 |
+| Vespa | submetralhadora | 1000 | light | 8 | 6 | 0.38 | 3 | 0.15 |
+| Vespa | submetralhadora | 1000 | light | 20 | 8 | 0.53 | 4 | 0.23 |
+| Vespa | submetralhadora | 1000 | light | 40 | 11 | 0.75 | 5 | 0.30 |
+| Vespa | submetralhadora | 1000 | heavy | 8 | 8 | 0.53 | 3 | 0.15 |
+| Vespa | submetralhadora | 1000 | heavy | 20 | 10 | 0.68 | 4 | 0.23 |
+| Vespa | submetralhadora | 1000 | heavy | 40 | 14 | 0.97 | 5 | 0.30 |
+| Ráfaga | submetralhadora | 1400 | none | 8 | 4 | 0.28 | 2 | 0.09 |
+| Ráfaga | submetralhadora | 1400 | none | 20 | 5 | 0.37 | 2 | 0.09 |
+| Ráfaga | submetralhadora | 1400 | none | 40 | 7 | 0.55 | 3 | 0.18 |
+| Ráfaga | submetralhadora | 1400 | light | 8 | 5 | 0.37 | 2 | 0.09 |
+| Ráfaga | submetralhadora | 1400 | light | 20 | 7 | 0.55 | 3 | 0.18 |
+| Ráfaga | submetralhadora | 1400 | light | 40 | 9 | 0.74 | 4 | 0.28 |
+| Ráfaga | submetralhadora | 1400 | heavy | 8 | 6 | 0.46 | 3 | 0.18 |
+| Ráfaga | submetralhadora | 1400 | heavy | 20 | 8 | 0.65 | 3 | 0.18 |
+| Ráfaga | submetralhadora | 1400 | heavy | 40 | 10 | 0.83 | 4 | 0.28 |
+| Carcará | rifle | 1700 | none | 8 | 4 | 0.32 | 2 | 0.11 |
+| Carcará | rifle | 1700 | none | 20 | 4 | 0.32 | 2 | 0.11 |
+| Carcará | rifle | 1700 | none | 40 | 4 | 0.32 | 2 | 0.11 |
+| Carcará | rifle | 1700 | light | 8 | 5 | 0.43 | 2 | 0.11 |
+| Carcará | rifle | 1700 | light | 20 | 5 | 0.43 | 2 | 0.11 |
+| Carcará | rifle | 1700 | light | 40 | 6 | 0.54 | 2 | 0.11 |
+| Carcará | rifle | 1700 | heavy | 8 | 6 | 0.54 | 2 | 0.11 |
+| Carcará | rifle | 1700 | heavy | 20 | 6 | 0.54 | 2 | 0.11 |
+| Carcará | rifle | 1700 | heavy | 40 | 7 | 0.64 | 2 | 0.11 |
+| Falcão | rifle | 2400 | none | 8 | 4 | 0.30 | 2 | 0.10 |
+| Falcão | rifle | 2400 | none | 20 | 4 | 0.30 | 2 | 0.10 |
+| Falcão | rifle | 2400 | none | 40 | 4 | 0.30 | 2 | 0.10 |
+| Falcão | rifle | 2400 | light | 8 | 5 | 0.40 | 2 | 0.10 |
+| Falcão | rifle | 2400 | light | 20 | 5 | 0.40 | 2 | 0.10 |
+| Falcão | rifle | 2400 | light | 40 | 5 | 0.40 | 2 | 0.10 |
+| Falcão | rifle | 2400 | heavy | 8 | 5 | 0.40 | 2 | 0.10 |
+| Falcão | rifle | 2400 | heavy | 20 | 5 | 0.40 | 2 | 0.10 |
+| Falcão | rifle | 2400 | heavy | 40 | 6 | 0.50 | 2 | 0.10 |
+| Tempestade | rifle | 2900 | none | 8 | 3 | 0.28 | 1 | 0.00 |
+| Tempestade | rifle | 2900 | none | 20 | 3 | 0.28 | 1 | 0.00 |
+| Tempestade | rifle | 2900 | none | 40 | 3 | 0.28 | 1 | 0.00 |
+| Tempestade | rifle | 2900 | light | 8 | 4 | 0.42 | 2 | 0.14 |
+| Tempestade | rifle | 2900 | light | 20 | 4 | 0.42 | 2 | 0.14 |
+| Tempestade | rifle | 2900 | light | 40 | 4 | 0.42 | 2 | 0.14 |
+| Tempestade | rifle | 2900 | heavy | 8 | 5 | 0.56 | 2 | 0.14 |
+| Tempestade | rifle | 2900 | heavy | 20 | 5 | 0.56 | 2 | 0.14 |
+| Tempestade | rifle | 2900 | heavy | 40 | 5 | 0.56 | 2 | 0.14 |
+| Agulha | precisao | 2600 | none | 8 | 2 | 0.33 | 1 | 0.00 |
+| Agulha | precisao | 2600 | none | 20 | 2 | 0.33 | 1 | 0.00 |
+| Agulha | precisao | 2600 | none | 40 | 2 | 0.33 | 1 | 0.00 |
+| Agulha | precisao | 2600 | light | 8 | 3 | 0.67 | 1 | 0.00 |
+| Agulha | precisao | 2600 | light | 20 | 3 | 0.67 | 1 | 0.00 |
+| Agulha | precisao | 2600 | light | 40 | 3 | 0.67 | 1 | 0.00 |
+| Agulha | precisao | 2600 | heavy | 8 | 3 | 0.67 | 1 | 0.00 |
+| Agulha | precisao | 2600 | heavy | 20 | 3 | 0.67 | 1 | 0.00 |
+| Agulha | precisao | 2600 | heavy | 40 | 3 | 0.67 | 1 | 0.00 |
+| Sentença | precisao | 4200 | none | 8 | 1 | 0.00 | 1 | 0.00 |
+| Sentença | precisao | 4200 | none | 20 | 1 | 0.00 | 1 | 0.00 |
+| Sentença | precisao | 4200 | none | 40 | 1 | 0.00 | 1 | 0.00 |
+| Sentença | precisao | 4200 | light | 8 | 2 | 1.33 | 1 | 0.00 |
+| Sentença | precisao | 4200 | light | 20 | 2 | 1.33 | 1 | 0.00 |
+| Sentença | precisao | 4200 | light | 40 | 2 | 1.33 | 1 | 0.00 |
+| Sentença | precisao | 4200 | heavy | 8 | 2 | 1.33 | 1 | 0.00 |
+| Sentença | precisao | 4200 | heavy | 20 | 2 | 1.33 | 1 | 0.00 |
+| Sentença | precisao | 4200 | heavy | 40 | 2 | 1.33 | 1 | 0.00 |
+| Estrondo | escopeta | 1100 | none | 8 | 2 | 0.80 | 1 | 0.00 |
+| Estrondo | escopeta | 1100 | none | 20 | 12 | 8.80 | 6 | 4.00 |
+| Estrondo | escopeta | 1100 | none | 40 | 62 | 48.80 | 31 | 24.00 |
+| Estrondo | escopeta | 1100 | light | 8 | 3 | 1.60 | 2 | 0.80 |
+| Estrondo | escopeta | 1100 | light | 20 | 15 | 11.20 | 8 | 5.60 |
+| Estrondo | escopeta | 1100 | light | 40 | 81 | 64.00 | 41 | 32.00 |
+| Estrondo | escopeta | 1100 | heavy | 8 | 3 | 1.60 | 2 | 0.80 |
+| Estrondo | escopeta | 1100 | heavy | 20 | 19 | 14.40 | 9 | 6.40 |
+| Estrondo | escopeta | 1100 | heavy | 40 | 99 | 78.40 | 47 | 36.80 |
+| Rajada | escopeta | 1900 | none | 8 | 3 | 0.50 | 2 | 0.25 |
+| Rajada | escopeta | 1900 | none | 20 | 23 | 5.50 | 12 | 2.75 |
+| Rajada | escopeta | 1900 | none | 40 | - | - | 80 | 19.75 |
+| Rajada | escopeta | 1900 | light | 8 | 4 | 0.75 | 2 | 0.25 |
+| Rajada | escopeta | 1900 | light | 20 | 30 | 7.25 | 15 | 3.50 |
+| Rajada | escopeta | 1900 | light | 40 | - | - | - | - |
+| Rajada | escopeta | 1900 | heavy | 8 | 5 | 1.00 | 2 | 0.25 |
+| Rajada | escopeta | 1900 | heavy | 20 | 37 | 9.00 | 17 | 4.00 |
+| Rajada | escopeta | 1900 | heavy | 40 | - | - | - | - |
+| Muralha | metralhadora | 3200 | none | 8 | 4 | 0.25 | 2 | 0.08 |
+| Muralha | metralhadora | 3200 | none | 20 | 4 | 0.25 | 2 | 0.08 |
+| Muralha | metralhadora | 3200 | none | 40 | 4 | 0.25 | 2 | 0.08 |
+| Muralha | metralhadora | 3200 | light | 8 | 5 | 0.33 | 2 | 0.08 |
+| Muralha | metralhadora | 3200 | light | 20 | 5 | 0.33 | 2 | 0.08 |
+| Muralha | metralhadora | 3200 | light | 40 | 5 | 0.33 | 2 | 0.08 |
+| Muralha | metralhadora | 3200 | heavy | 8 | 6 | 0.42 | 2 | 0.08 |
+| Muralha | metralhadora | 3200 | heavy | 20 | 6 | 0.42 | 2 | 0.08 |
+| Muralha | metralhadora | 3200 | heavy | 40 | 6 | 0.42 | 2 | 0.08 |
+
+## Verificações
+
+- AVISO Tempestade mata na cabeca com 1 tiro sem colete a 20 m
+- INFO TTK de torso do Falcão a 20 m sem colete: 0.30 s
+- REVISAR Sentença (mais cara) tem TTK de torso pior que Agulha a 20 m com colete leve (1.33 s vs 0.67 s); justificar por outro atributo (alcance, penetracao, precisao) ou ajustar
+- REVISAR Ráfaga (mais cara) tem TTK de torso pior que Vespa a 20 m com colete leve (0.55 s vs 0.53 s); justificar por outro atributo (alcance, penetracao, precisao) ou ajustar
+- REVISAR Tempestade (mais cara) tem TTK de torso pior que Falcão a 20 m com colete leve (0.42 s vs 0.40 s); justificar por outro atributo (alcance, penetracao, precisao) ou ajustar
+- REVISAR Fagulha (mais cara) tem TTK de torso pior que Lume a 20 m com colete leve (0.72 s vs 0.67 s); justificar por outro atributo (alcance, penetracao, precisao) ou ajustar
+- REVISAR Corvo (mais cara) tem TTK de torso pior que Fagulha a 20 m com colete leve (0.82 s vs 0.72 s); justificar por outro atributo (alcance, penetracao, precisao) ou ajustar

@@ -65,3 +65,7 @@ As quatro pendências listadas aqui antes (C-03, C-04, C-02 e autorização do P
 ## D-008 — Ordem de trabalho
 - **Data:** 2026-12-14 | **Estado:** APROVADA
 - **Decisão do responsável:** começar pelas regras de rodada. Entregue como `ROUND_RULES.md` (PROPOSTA, valores EXEMPLO), conforme D-003.
+
+## D-009 — Próximo bloco: armas e economia
+- **Data:** 2026-12-14 | **Estado:** APROVADA (ordem de trabalho)
+- **Decisão do responsável:** "siga para armas e economia". Entregue como `WEAPONS_AND_ECONOMY.md` (PROPOSTA, valores EXEMPLO).

@@ -1,0 +1,28 @@
+{
+  "_status": "PROPOSTA. Todos os valores sao EXEMPLO ate validacao em playtest. Nomes e fabricantes sao ficticios e provisorios.",
+  "armor": {
+    "none":  {"price": 0,   "durability": 0,  "absorb": 0.0,  "absorb_head": 0.0},
+    "light": {"price": 400, "durability": 30, "absorb": 0.50, "absorb_head": 0.25},
+    "heavy": {"price": 900, "durability": 60, "absorb": 0.66, "absorb_head": 0.33}
+  },
+  "weapons": [
+    {"id":"lume","name":"Lume","maker":"Halcyon Works","cls":"pistola","price":0,"body":26,"head":78,"limb":20,"pellets":1,"rpm":360,"mag":12,"reserve":36,"reload_s":1.6,"spread_deg":0.35,"kick_v":0.9,"kick_h":0.3,"falloff":[[20,1.0],[35,0.85],[999,0.7]],"pen":1,"speed_mult":1.0,"note":"inicial"},
+    {"id":"fagulha","name":"Fagulha","maker":"Halcyon Works","cls":"pistola","price":350,"body":18,"head":45,"limb":14,"pellets":1,"rpm":750,"mag":24,"reserve":72,"reload_s":1.9,"spread_deg":0.6,"kick_v":0.7,"kick_h":0.5,"falloff":[[10,1.0],[20,0.75],[999,0.5]],"pen":0,"speed_mult":1.0,"note":"pistola automatica"},
+    {"id":"corvo","name":"Corvo","maker":"Kestrel Ordnance","cls":"pistola","price":700,"body":44,"head":110,"limb":33,"pellets":1,"rpm":220,"mag":7,"reserve":21,"reload_s":2.2,"spread_deg":0.4,"kick_v":2.2,"kick_h":0.4,"falloff":[[18,1.0],[28,0.85],[999,0.7]],"pen":1,"speed_mult":1.0,"note":"pistola pesada"},
+    {"id":"vespa","name":"Vespa","maker":"Nimbus Dynamics","cls":"submetralhadora","price":1000,"body":22,"head":55,"limb":17,"pellets":1,"rpm":800,"mag":30,"reserve":90,"reload_s":2.0,"spread_deg":0.8,"kick_v":0.6,"kick_h":0.7,"falloff":[[12,1.0],[25,0.75],[999,0.55]],"pen":0,"speed_mult":1.0,"note":"curta distancia"},
+    {"id":"rafaga","name":"Ráfaga","maker":"Nimbus Dynamics","cls":"submetralhadora","price":1400,"body":27,"head":67,"limb":21,"pellets":1,"rpm":650,"mag":35,"reserve":105,"reload_s":2.3,"spread_deg":0.7,"kick_v":0.7,"kick_h":0.6,"falloff":[[15,1.0],[30,0.8],[999,0.6]],"pen":1,"speed_mult":0.97,"note":"mais estavel"},
+    {"id":"carcara","name":"Carcará","maker":"Tarsis","cls":"rifle","price":1700,"body":28,"head":84,"limb":21,"pellets":1,"rpm":560,"mag":25,"reserve":75,"reload_s":2.4,"spread_deg":0.5,"kick_v":0.9,"kick_h":0.7,"falloff":[[30,1.0],[50,0.9],[999,0.8]],"pen":1,"speed_mult":0.95,"note":"rifle economico"},
+    {"id":"falcao","name":"Falcão","maker":"Orbis Arms","cls":"rifle","price":2400,"body":32,"head":96,"limb":24,"pellets":1,"rpm":600,"mag":30,"reserve":90,"reload_s":2.5,"spread_deg":0.4,"kick_v":1.0,"kick_h":0.8,"falloff":[[35,1.0],[55,0.92],[999,0.85]],"pen":2,"speed_mult":0.93,"note":"rifle padrao"},
+    {"id":"tempestade","name":"Tempestade","maker":"Orbis Arms","cls":"rifle","price":2900,"body":38,"head":118,"limb":29,"pellets":1,"rpm":430,"mag":20,"reserve":60,"reload_s":2.7,"spread_deg":0.35,"kick_v":1.5,"kick_h":0.6,"falloff":[[35,1.0],[55,0.9],[999,0.78]],"pen":2,"speed_mult":0.9,"note":"rifle pesado"},
+    {"id":"agulha","name":"Agulha","maker":"Vektra","cls":"precisao","price":2600,"body":55,"head":165,"limb":42,"pellets":1,"rpm":180,"mag":10,"reserve":30,"reload_s":2.8,"spread_deg":0.15,"kick_v":2.0,"kick_h":0.3,"falloff":[[60,1.0],[90,0.95],[999,0.9]],"pen":2,"speed_mult":0.9,"note":"semiautomatica de precisao"},
+    {"id":"sentenca","name":"Sentença","maker":"Vektra","cls":"precisao","price":4200,"body":100,"head":250,"limb":65,"pellets":1,"rpm":45,"mag":5,"reserve":15,"reload_s":3.4,"spread_deg":0.05,"kick_v":3.0,"kick_h":0.2,"falloff":[[999,1.0]],"pen":3,"speed_mult":0.8,"note":"ferrolho; mata sem colete com 1 tiro no torso"},
+    {"id":"estrondo","name":"Estrondo","maker":"Kestrel Ordnance","cls":"escopeta","price":1100,"body":9,"head":18,"limb":7,"pellets":8,"rpm":75,"mag":6,"reserve":24,"reload_s":3.3,"spread_deg":5.0,"kick_v":3.0,"kick_h":0.5,"falloff":[[8,1.0],[14,0.7],[22,0.35],[999,0.15]],"pen":0,"speed_mult":0.95,"note":"bomba; recarga por cartucho (0,55 s cada)"},
+    {"id":"rajada","name":"Rajada","maker":"Kestrel Ordnance","cls":"escopeta","price":1900,"body":7,"head":14,"limb":5,"pellets":6,"rpm":240,"mag":8,"reserve":32,"reload_s":3.0,"spread_deg":6.0,"kick_v":2.0,"kick_h":0.8,"falloff":[[8,1.0],[14,0.65],[22,0.3],[999,0.1]],"pen":0,"speed_mult":0.93,"note":"automatica"},
+    {"id":"muralha","name":"Muralha","maker":"Tarsis","cls":"metralhadora","price":3200,"body":30,"head":90,"limb":23,"pellets":1,"rpm":720,"mag":80,"reserve":160,"reload_s":5.2,"spread_deg":0.6,"kick_v":0.8,"kick_h":1.0,"falloff":[[30,1.0],[50,0.9],[999,0.8]],"pen":3,"speed_mult":0.85,"note":"estabiliza apos 0,6 s de disparo continuo (EXEMPLO)"}
+  ],
+  "penetration": {
+    "_nota": "classe de material x classe de penetracao da arma. Valor = fracao de dano mantida; 0 = bloqueia.",
+    "materials": {"fino": {"0":0.0,"1":0.6,"2":0.7,"3":0.8}, "medio": {"0":0.0,"1":0.0,"2":0.4,"3":0.55}, "espesso": {"0":0.0,"1":0.0,"2":0.0,"3":0.25}}
+  },
+  "accuracy_state_multipliers": {"_nota": "multiplicador do desvio (spread) por estado; penalidade forte em movimento (aprovado)", "parado":1.0,"agachado":0.7,"andando_lento":1.8,"correndo":4.0,"no_ar":5.0}
+}

@@ -1,0 +1,5 @@
+partidas=3000 duracao media=21.2 rodadas
+vencer a pistola -> vencer partida: 56.5%
+perdeu a pistola e chegou a >=3 'full' em ate 11 rodadas: 100.0% das partidas; mediana de rodadas ate la = 3.0
+fracao media de jogadores em compra completa por rodada (r1..r13): 0.00, 0.00, 0.60, 0.61, 0.64, 0.66, 0.70, 0.70, 0.72, 0.72, 0.72, 0.73, 0.00
+custo da compra completa=3800; recompensa vitoria=2200; derrota 1a=1300, 5a seguida=2300
