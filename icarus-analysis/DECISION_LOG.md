@@ -1,15 +1,37 @@
 # ICARUS — DECISION_LOG
 
-Registro de decisões expressas do responsável. Só entra aqui o que foi confirmado por ele; recomendações do assistente não entram.
+Registro de decisões expressas do responsável. Só entra aqui o que foi confirmado por ele; recomendações do assistente só valem quando o responsável as aceita (D-003).
 
-## D-001 — Elenco do protótipo
+## D-001 — Elenco do protótipo: 6 personagens com 1 Controlador
 - **Data:** 2026-12-14
-- **Estado:** APROVADA (confirmação expressa do responsável)
-- **Decisão:** elenco de **6 personagens com 1 Controlador**.
-- **Resolve:** C-01 (tamanho do elenco) em `GAP_ANALYSIS.md`; o valor "8" do doc 02 fica descartado.
-- **Composição implícita (a confirmar):** 2 Duelistas + 1 Controlador + 2 Iniciadores + 1 Sentinela = 6.
-- **Em aberto após esta decisão:**
-  - Qual Controlador fica no protótipo (Controlador 1 / fumaça, ou Controlador 2 / territorial). O assistente recomendou o Controlador 1, mas isso **não** foi aprovado.
-  - Habilidades dos 2 Iniciadores e do Sentinela (nenhuma definida).
-  - C-02: com 6 personagens, cada equipe usa 5 de 6 e o Sentinela único é quase obrigatório. Não resolvido por esta decisão.
-  - O kit do Controlador não escolhido fica fora do escopo do protótipo; seus textos permanecem na documentação original como PROPOSTA.
+- **Estado:** APROVADA
+- **Decisão:** elenco de **6 personagens com 1 Controlador**: 2 Duelistas + 1 Controlador + 2 Iniciadores + 1 Sentinela.
+- **Resolve:** C-01 (`GAP_ANALYSIS.md`). O valor "8" do doc 02 fica descartado.
+
+## D-002 — Controlador do protótipo: Controlador 1 (manipulador de fumaça)
+- **Data:** 2026-12-14
+- **Estado:** APROVADA
+- **Decisão:** o Controlador do protótipo é o **Controlador 1 (fumaça)**.
+- **Consequências:**
+  - O **Controlador 2 (territorial)**, incluindo a **Zona de Supressão**, fica **fora do protótipo**. Seus textos permanecem na documentação como material de referência para uma fase posterior; o escopo dele não foi descartado.
+  - Contradições C-05, C-06 e C-08 (Zona, taxonomia de supressão) deixam de bloquear o protótipo, mas continuam abertas para a fase posterior.
+  - Permanecem relevantes: C-03 (custo do E), C-09 (fumaça × geometria) e a matriz de cronômetros de interferência.
+
+## D-003 — Aceitação em bloco das propostas
+- **Data:** 2026-12-14
+- **Estado:** APROVADA, com a interpretação e os limites abaixo.
+- **Decisão do responsável (palavras dele):** "todas as 'propostas' vc pode fazer como aceita, eu aceito tudo".
+- **Interpretação aplicada pelo assistente:** todo item marcado **PROPOSTA** no pacote (docs 00–07) passa a **APROVADA**, e as recomendações do assistente em `GAP_ANALYSIS.md`, `TECHNICAL_PROPOSAL.md` e `PROTOTYPE_PLAN.md` passam a **APROVADAS como plano de trabalho**.
+- **Limites (continuam abertos, porque aprovar não elimina o problema):**
+  1. **Itens PENDENTES** não viram aprovados: engine, stack, tick rate, anticheat, números de armas, dano, economia, mapas, matchmaking, monetização, etc. Aprovar a proposta de uma comparação de engines não é escolher uma engine.
+  2. **Propostas que se contradizem** não podem ser aprovadas ao mesmo tempo. Dependem de uma escolha: **C-03** (E do Controlador 1: duas cargas gratuitas × custo alto) e **C-04** (Duelista 1: habilidades todas compradas × aquisição mista; custo do Dash).
+  3. **Aprovado não é validado.** Valores numéricos aprovados como proposta continuam sujeitos a playtest e telemetria; nada foi testado nem balanceado.
+  4. **Falta conteúdo, não só aprovação:** kits dos 2 Iniciadores e do Sentinela, nomes, números e regras ainda inexistentes.
+- **Itens agora tratados como APROVADOS (resumo, ver docs originais para o texto):** estrutura de partida (5v5, 13 rodadas, troca após 12, 100 s, 2 locais), economia individual com pedido de arma, combate base (100 HP, colete leve/pesado, sem regen), 4 funções, estrutura de kit (3 normais + Ultimate), seleção simultânea sem repetir na equipe, 6 categorias de utilitário com limite de 2, arsenal compartilhado de 12–15 armas, princípios de rede e segurança (servidor autoritativo), sincronização de Ultimate, pipeline de auditoria e direção artística.
+- **Recomendações do assistente agora aprovadas como plano:** spike técnico comparativo de engines antes de escolher (decisão final da engine continua do responsável após ver resultados), vertical slice sem habilidades primeiro (P2), ordem de habilidades de P3 (Dash, fumaça, dispositivo destrutível) e regras de jogo independentes da engine.
+
+## Pendências que bloqueiam o próximo passo
+1. **C-03:** E do Controlador 1 é gratuito (2 cargas) ou pago? Qual custo relativo?
+2. **C-04:** o Dash e o Slide do Duelista 1 são pagos ou gratuitos?
+3. **C-02:** como tratar a seleção com 6 personagens (cada equipe usa 5 de 6; Sentinela único quase obrigatório).
+4. **Autorização de início do P1** (spike de engine) e **quais engines/tecnologias** avaliar, mais equipe, experiência e orçamento.
