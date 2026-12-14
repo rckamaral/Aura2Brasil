@@ -44,3 +44,24 @@ As quatro pendências listadas aqui antes (C-03, C-04, C-02 e autorização do P
   - **C-02 (seleção com 6 personagens):** regra mantida como está. O problema (5 de 6; Sentinela quase obrigatório) é registrado e reavaliado quando o elenco crescer ou nos primeiros playtests.
   - **Início do P1:** spike técnico comparativo **autorizado**. Engines a avaliar: Unreal Engine 5 e Unity (as do doc 06). Stack própria não será avaliada, a menos que o responsável peça.
 - **Continuam sem definição (o assistente não inventa):** equipe, experiência e orçamento; kits dos 2 Iniciadores e do Sentinela; todos os valores numéricos; engine final (sai do spike); tick rate; anticheat; mapas; economia numérica; arsenal nominal.
+
+## D-005 — Armas de fogo comuns usam hitscan
+- **Data:** 2026-12-14 | **Estado:** APROVADA
+- **Decisão do responsável:** "Hitscan".
+- **Alcance:** armas de fogo comuns. Projétil só como exceção justificada em proposta futura. Resolve V2-07.
+- **Consequência técnica:** lag comp por rebobinamento instantâneo; sem simulação de balística.
+
+## D-006 — Preparação de Ultimate é universal
+- **Data:** 2026-12-14 | **Estado:** APROVADA
+- **Decisão do responsável:** "preparação universal".
+- **Alcance:** toda Ultimate passa pela fase de preparação descrita no doc 05 do V2 (holograma no pulso, interrupções definidas). Resolve V2-03.
+- **Consequência pendente:** a Zona de Neblina do Controlador 1 ("ativação imediata") precisa ganhar fase de preparação; duração e interações ficam como EXEMPLO em `ROUND_RULES.md` e no kit do Controlador 1.
+
+## D-007 — As aprovações do log prevalecem sobre o V2
+- **Data:** 2026-12-14 | **Estado:** APROVADA
+- **Decisão do responsável:** "mantenha as aprovações".
+- **Alcance:** D-001 a D-006 continuam válidas, apesar de o V2 declarar tudo como proposta.
+
+## D-008 — Ordem de trabalho
+- **Data:** 2026-12-14 | **Estado:** APROVADA
+- **Decisão do responsável:** começar pelas regras de rodada. Entregue como `ROUND_RULES.md` (PROPOSTA, valores EXEMPLO), conforme D-003.
