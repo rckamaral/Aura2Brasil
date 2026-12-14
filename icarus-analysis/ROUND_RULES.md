@@ -22,7 +22,6 @@ Transições só ocorrem por decisão do servidor, com ID de evento e sequência
 | Parâmetro | Valor EXEMPLO | Observação |
 |---|---|---|
 | Fase de compra | 30 s | Jogadores congelados na zona de spawn |
-| Primeira rodada de cada metade | 20 s extras de compra? | Não proposto; manter 30 s |
 | Rodada (`LIVE`) | 100 s (aprovado) | Cronômetro pré-instalação |
 | Instalação | 4 s | Canalização; interrompida por movimento, dano letal ou troca de arma |
 | Pós-instalação | 40 s | Cronômetro próprio; **não** acrescenta tempo ao de 100 s |
@@ -38,7 +37,7 @@ Instalar com o cronômetro de 100 s quase zerado: se a instalação **começou**
 | Dispositivo detona | Ataque |
 | Dispositivo desativado | Defesa |
 | Eliminação total dos defensores antes da instalação | Ataque |
-| Eliminação total dos defensores **após** a instalação | O dispositivo continua; o ataque vence na detonação, salvo desativação (sem defensores vivos, isso só ocorre se houver reviver, que não existe) → detona |
+| Eliminação total dos defensores **após** a instalação | Ataque (a detonação é inevitável, pois não há quem desative e não existe reviver) |
 | Eliminação total do ataque **antes** da instalação | Defesa |
 | Eliminação total do ataque **após** a instalação | **Não** encerra; defesa precisa desativar antes da detonação |
 | Tempo de 100 s esgotado sem instalação iniciada | Defesa |
