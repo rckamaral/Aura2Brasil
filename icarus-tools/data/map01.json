@@ -1,0 +1,401 @@
+{
+ "_status": "PROPOSTA. Blockout EXEMPLO; dimensoes em metros; origem no canto superior esquerdo; y cresce para baixo. Sem alturas (pendente).",
+ "name": "Estação Perihélio (nome provisório)",
+ "size": [
+  100,
+  72
+ ],
+ "cell_m": 1,
+ "speed_run_mps": 5.0,
+ "zones": [
+  {
+   "id": "spawn_ataque",
+   "name": "Spawn Ataque",
+   "rect": [
+    3,
+    26,
+    17,
+    46
+   ],
+   "kind": "spawn"
+  },
+  {
+   "id": "spawn_defesa",
+   "name": "Spawn Defesa",
+   "rect": [
+    84,
+    28,
+    97,
+    44
+   ],
+   "kind": "spawn"
+  },
+  {
+   "id": "pass_norte",
+   "name": "Passagem Norte",
+   "rect": [
+    17,
+    12,
+    22,
+    30
+   ],
+   "kind": "route"
+  },
+  {
+   "id": "corr_solar",
+   "name": "Corredor Solar (rota longa A)",
+   "rect": [
+    22,
+    12,
+    52,
+    18
+   ],
+   "kind": "route"
+  },
+  {
+   "id": "praca_a",
+   "name": "Praça A",
+   "rect": [
+    52,
+    8,
+    66,
+    26
+   ],
+   "kind": "hub"
+  },
+  {
+   "id": "entrada_a_longa",
+   "name": "Entrada A Longa",
+   "rect": [
+    66,
+    10,
+    72,
+    16
+   ],
+   "kind": "entry",
+   "site": "A"
+  },
+  {
+   "id": "entrada_a_curta",
+   "name": "Entrada A Curta",
+   "rect": [
+    66,
+    19,
+    72,
+    22
+   ],
+   "kind": "entry",
+   "site": "A"
+  },
+  {
+   "id": "site_a",
+   "name": "Sítio A (Anel Solar)",
+   "rect": [
+    72,
+    6,
+    90,
+    24
+   ],
+   "kind": "site",
+   "site": "A"
+  },
+  {
+   "id": "gal_a",
+   "name": "Galeria Leste A (acesso da defesa)",
+   "rect": [
+    82,
+    24,
+    86,
+    28
+   ],
+   "kind": "route"
+  },
+  {
+   "id": "pass_central",
+   "name": "Passagem Central",
+   "rect": [
+    17,
+    28,
+    30,
+    32
+   ],
+   "kind": "route"
+  },
+  {
+   "id": "atrio",
+   "name": "Átrio Central",
+   "rect": [
+    30,
+    26,
+    54,
+    46
+   ],
+   "kind": "hub"
+  },
+  {
+   "id": "rampa_norte",
+   "name": "Rampa Norte (Átrio → Praça A)",
+   "rect": [
+    46,
+    20,
+    52,
+    26
+   ],
+   "kind": "route"
+  },
+  {
+   "id": "rampa_sul",
+   "name": "Rampa Sul (Átrio → Praça B)",
+   "rect": [
+    46,
+    46,
+    52,
+    52
+   ],
+   "kind": "route"
+  },
+  {
+   "id": "cruzamento",
+   "name": "Cruzamento",
+   "rect": [
+    54,
+    30,
+    66,
+    42
+   ],
+   "kind": "hub"
+  },
+  {
+   "id": "corr_defesa",
+   "name": "Corredor da Defesa",
+   "rect": [
+    66,
+    36,
+    84,
+    40
+   ],
+   "kind": "route"
+  },
+  {
+   "id": "dobra_a",
+   "name": "Dobra A (rotação da defesa)",
+   "rect": [
+    60,
+    24,
+    66,
+    30
+   ],
+   "kind": "route"
+  },
+  {
+   "id": "dobra_b",
+   "name": "Dobra B (rotação da defesa)",
+   "rect": [
+    60,
+    42,
+    66,
+    48
+   ],
+   "kind": "route"
+  },
+  {
+   "id": "pass_sul",
+   "name": "Passagem Sul",
+   "rect": [
+    17,
+    42,
+    22,
+    56
+   ],
+   "kind": "route"
+  },
+  {
+   "id": "corr_estufa",
+   "name": "Corredor da Estufa (rota B)",
+   "rect": [
+    22,
+    52,
+    44,
+    58
+   ],
+   "kind": "route"
+  },
+  {
+   "id": "praca_b",
+   "name": "Praça B",
+   "rect": [
+    44,
+    48,
+    64,
+    64
+   ],
+   "kind": "hub"
+  },
+  {
+   "id": "entrada_b",
+   "name": "Entrada B",
+   "rect": [
+    64,
+    54,
+    72,
+    60
+   ],
+   "kind": "entry",
+   "site": "B"
+  },
+  {
+   "id": "site_b",
+   "name": "Sítio B (Câmara de Cultivo)",
+   "rect": [
+    72,
+    48,
+    90,
+    66
+   ],
+   "kind": "site",
+   "site": "B"
+  },
+  {
+   "id": "gal_b",
+   "name": "Galeria Leste B (acesso da defesa)",
+   "rect": [
+    88,
+    44,
+    92,
+    48
+   ],
+   "kind": "route"
+  }
+ ],
+ "solids": [
+  {
+   "name": "Pilar Átrio 1",
+   "rect": [
+    38,
+    32,
+    40,
+    34
+   ]
+  },
+  {
+   "name": "Muro Baixo do Átrio",
+   "rect": [
+    44,
+    37,
+    52,
+    39
+   ]
+  },
+  {
+   "name": "Bloco Sítio A 1",
+   "rect": [
+    76,
+    12,
+    79,
+    15
+   ]
+  },
+  {
+   "name": "Bloco Sítio A 2",
+   "rect": [
+    84,
+    8,
+    86,
+    10
+   ]
+  },
+  {
+   "name": "Bloco Sítio B 1",
+   "rect": [
+    76,
+    56,
+    79,
+    61
+   ]
+  },
+  {
+   "name": "Bloco Sítio B 2",
+   "rect": [
+    82,
+    52,
+    84,
+    55
+   ]
+  },
+  {
+   "name": "Núcleo Praça A",
+   "rect": [
+    58,
+    11,
+    60,
+    19
+   ]
+  },
+  {
+   "name": "Parede do Cruzamento",
+   "rect": [
+    56,
+    34,
+    58,
+    40
+   ]
+  },
+  {
+   "name": "Bloco do Cruzamento",
+   "rect": [
+    60,
+    35,
+    65,
+    38
+   ]
+  },
+  {
+   "name": "Núcleo Praça B",
+   "rect": [
+    52,
+    51,
+    56,
+    58
+   ]
+  },
+  {
+   "name": "Parede do Átrio",
+   "rect": [
+    40,
+    27,
+    42,
+    33
+   ]
+  }
+ ],
+ "plant_zones": {
+  "A": [
+   74,
+   10,
+   86,
+   20
+  ],
+  "B": [
+   74,
+   52,
+   86,
+   62
+  ]
+ },
+ "targets": {
+  "ataque_chega_entrada_s": [
+   10,
+   22
+  ],
+  "defesa_chega_sitio_s": [
+   0,
+   9
+  ],
+  "rotacao_defesa_entre_sitios_s": [
+   8,
+   16
+  ],
+  "ataque_chega_entrada_vs_100s_max_pct": 25,
+  "fumaca_raio_m": 3.0
+ }
+}

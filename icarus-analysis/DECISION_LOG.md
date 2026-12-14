@@ -73,3 +73,7 @@ As quatro pendências listadas aqui antes (C-03, C-04, C-02 e autorização do P
 ## D-010 — Próximo bloco: utilitários e personagens
 - **Data:** 2026-12-14 | **Estado:** APROVADA (ordem de trabalho)
 - **Decisão do responsável:** "siga para utilitários e personagens". Entregue como `UTILITIES_AND_CHARACTERS.md` (PROPOSTA, valores EXEMPLO).
+
+## D-011 — Próximo bloco: mapa de blockout
+- **Data:** 2026-12-14 | **Estado:** APROVADA (ordem de trabalho)
+- **Decisão do responsável:** "siga para o mapa de blockout". Entregue como `MAP_01_BLOCKOUT.md` (PROPOSTA, valores EXEMPLO).
