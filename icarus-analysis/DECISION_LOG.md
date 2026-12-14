@@ -30,11 +30,8 @@ Registro de decisões expressas do responsável. Só entra aqui o que foi confir
 - **Itens agora tratados como APROVADOS (resumo, ver docs originais para o texto):** estrutura de partida (5v5, 13 rodadas, troca após 12, 100 s, 2 locais), economia individual com pedido de arma, combate base (100 HP, colete leve/pesado, sem regen), 4 funções, estrutura de kit (3 normais + Ultimate), seleção simultânea sem repetir na equipe, 6 categorias de utilitário com limite de 2, arsenal compartilhado de 12–15 armas, princípios de rede e segurança (servidor autoritativo), sincronização de Ultimate, pipeline de auditoria e direção artística.
 - **Recomendações do assistente agora aprovadas como plano:** spike técnico comparativo de engines antes de escolher (decisão final da engine continua do responsável após ver resultados), vertical slice sem habilidades primeiro (P2), ordem de habilidades de P3 (Dash, fumaça, dispositivo destrutível) e regras de jogo independentes da engine.
 
-## Pendências que bloqueiam o próximo passo
-1. **C-03:** E do Controlador 1 é gratuito (2 cargas) ou pago? Qual custo relativo?
-2. **C-04:** o Dash e o Slide do Duelista 1 são pagos ou gratuitos?
-3. **C-02:** como tratar a seleção com 6 personagens (cada equipe usa 5 de 6; Sentinela único quase obrigatório).
-4. **Autorização de início do P1** (spike de engine) e **quais engines/tecnologias** avaliar, mais equipe, experiência e orçamento.
+## Pendências anteriores
+As quatro pendências listadas aqui antes (C-03, C-04, C-02 e autorização do P1) foram resolvidas por delegação em D-004.
 
 ## D-004 — Aprovação dos itens pendentes (delegação ao assistente)
 - **Data:** 2026-12-14
