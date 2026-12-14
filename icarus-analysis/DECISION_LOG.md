@@ -35,3 +35,15 @@ Registro de decisões expressas do responsável. Só entra aqui o que foi confir
 2. **C-04:** o Dash e o Slide do Duelista 1 são pagos ou gratuitos?
 3. **C-02:** como tratar a seleção com 6 personagens (cada equipe usa 5 de 6; Sentinela único quase obrigatório).
 4. **Autorização de início do P1** (spike de engine) e **quais engines/tecnologias** avaliar, mais equipe, experiência e orçamento.
+
+## D-004 — Aprovação dos itens pendentes (delegação ao assistente)
+- **Data:** 2026-12-14
+- **Estado:** APROVADA, com a interpretação abaixo. Revogável a qualquer momento pelo responsável.
+- **Decisão do responsável (palavras dele):** "aprovo tudo, propostas e pendentes".
+- **Interpretação aplicada:** pendência sem conteúdo não pode ser "aprovada" (não há o que aprovar). Então: (a) onde o assistente tem recomendação, ela passa a APROVADA; (b) onde o valor deve vir de dados, a definição fica **delegada ao processo já aprovado** (spike, playtest, telemetria), com registro neste log.
+- **Resoluções por delegação (assistente recomendou, responsável aprovou em bloco):**
+  - **C-03 (E do Controlador 1):** duas cargas **gratuitas** por rodada, como no texto detalhado do doc 02. "Custo alto" no doc 07 fica descartado. Q e C permanecem comprados (custo alto).
+  - **C-04 (Duelista 1):** as 3 habilidades normais são **compradas**, como diz o texto do kit. Custos numéricos continuam pendentes de playtest.
+  - **C-02 (seleção com 6 personagens):** regra mantida como está. O problema (5 de 6; Sentinela quase obrigatório) é registrado e reavaliado quando o elenco crescer ou nos primeiros playtests.
+  - **Início do P1:** spike técnico comparativo **autorizado**. Engines a avaliar: Unreal Engine 5 e Unity (as do doc 06). Stack própria não será avaliada, a menos que o responsável peça.
+- **Continuam sem definição (o assistente não inventa):** equipe, experiência e orçamento; kits dos 2 Iniciadores e do Sentinela; todos os valores numéricos; engine final (sai do spike); tick rate; anticheat; mapas; economia numérica; arsenal nominal.
