@@ -70,6 +70,8 @@ namespace Icarus.Spike
         void OnGUI()
         {
             if (_s == null) return;
+            // Sem camera o Unity nao limpa a tela: pinta o fundo todo a cada quadro (evita texto sobreposto).
+            GUI.color = Color.black; GUI.DrawTexture(new Rect(0, 0, Screen.width, Screen.height), Texture2D.whiteTexture);
             Rect area = new Rect(10, 10, (float)SpikeParams.Arena * Px, (float)SpikeParams.Arena * Px);
             GUI.color = new Color(0.1f, 0.1f, 0.12f, 1f); GUI.DrawTexture(area, Texture2D.whiteTexture);
 
