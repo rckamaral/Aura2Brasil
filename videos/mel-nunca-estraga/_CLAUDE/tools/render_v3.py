@@ -79,6 +79,16 @@ def ik(a, b, l1, l2, bend):
 def limb(c, a, j, b, w, color):
     path = skia.Path(); path.moveTo(*a); path.lineTo(*j); path.lineTo(*b)
     c.drawPath(path, P(INK, stroke=w+8)); c.drawPath(path, P(color, stroke=w))
+def passo(ph, A=40, lift=26):
+    """um pé na caminhada: metade do ciclo apoiado indo para trás, metade no ar voltando."""
+    p = (ph/TAU) % 1
+    if p < .5: return (A-4*A*p, 0)
+    q = (p-.5)*2
+    return (-A+2*A*ease(q), -math.sin(math.pi*q)*lift)
+def balanco(lado, pe_x, A=40):
+    """mão solta balançando ao contrário do pé do mesmo lado."""
+    a = -.42*pe_x/A
+    return (lado*38+126*math.sin(a), -262+126*math.cos(a))
 def blob(c, path, color):
     c.drawPath(path, P(color)); c.drawPath(path, P(INK, stroke=5))
 def head(c, x, y, t, look=(0, 0), eye=1.0, brow=0.0, mouth='smile', tilt=0.0, hat=True, sweat=False):
@@ -130,23 +140,28 @@ def guy(c, x, y, s, t, hl=None, hr=None, fl=None, fr=None, lean=0.0, crouch=0.0,
     hip = (lean*.35, -150+crouch+breath*.3)
     neck = (hip[0]+lean, hip[1]-118+abs(lean)*.12-breath*.5)
     shl, shr = (neck[0]-38, neck[1]+18), (neck[0]+38, neck[1]+18)
-    fl = fl or (-46, 0); fr = fr or (46, 0)
-    hl = hl or (shl[0]-34, shl[1]+105+breath); hr = hr or (shr[0]+34, shr[1]+105+breath)
+    fl = fl or (-36, 0); fr = fr or (36, 0)
+    hl = hl or (shl[0]-28, shl[1]+126+breath); hr = hr or (shr[0]+28, shr[1]+126+breath)
     c.drawOval(skia.Rect.MakeXYWH(-105, -12, 210, 28), P(0x000000, .42, blur=9))
     # mochila
     rect(c, neck[0]-72, neck[1]+14, 52, 92, P(0x4d5b3a), 18); rect(c, neck[0]-72, neck[1]+14, 52, 92, P(INK, stroke=5), 18)
     if legs:
         # andando de lado, os dois joelhos dobram para a frente; parado, um para cada lado
         for h0, f, bend in (((hip[0]-(11 if walk else 22), hip[1]), fl, -1 if walk else 1), ((hip[0]+(11 if walk else 22), hip[1]), fr, -1)):
-            k, e = ik(h0, (f[0], f[1]-16), 76, 76, bend)
-            limb(c, h0, k, e, 25, PANTS)
+            # parado em pé a perna fica quase reta (sem arco); só dobra ao agachar ou andar
+            seg = 76 if crouch > 8 or (walk and f[1] < -2) else min(76, math.dist(h0, (f[0], f[1]-16))*.505)
+            k, e = ik(h0, (f[0], f[1]-16), seg, seg, bend)
+            limb(c, h0, k, e, 25, 0x4f3525 if walk and h0[0] < hip[0] else PANTS)
             rect(c, e[0]-22, e[1]-6, 52, 27, P(BOOT), 12); rect(c, e[0]-22, e[1]-6, 52, 27, P(INK, stroke=5), 12)
-    def arm(sh, h, bend):
-        j, e = ik(sh, h, 70, 68, bend)
+    def arm(sh, h, side):
+        # cotovelo sempre para baixo/para fora; andando, o braço solto dobra para trás
+        if walk and h[1] > sh[1]+60: side = -1
+        seg = clamp(math.dist(sh, h)*.51, 58, 70)   # braço pouco curvado
+        j, e = max((ik(sh, h, seg, seg, b) for b in (1, -1)), key=lambda r: r[0][1]+side*r[0][0]*.6)
         limb(c, sh, j, e, 21, SHIRT)
         c.drawCircle(*e, 17, P(SKIN)); c.drawCircle(*e, 17, P(INK, stroke=4.5))
         return e
-    el = arm(shl, hl, 1)
+    el = arm(shl, hl, -1)
     body = skia.Path(); body.moveTo(shl[0]-6, shl[1]-8); body.quadTo(neck[0], neck[1]-16, shr[0]+6, shr[1]-8)
     body.quadTo(hip[0]+52, hip[1]-40, hip[0]+40, hip[1]+10); body.quadTo(hip[0], hip[1]+28, hip[0]-40, hip[1]+10)
     body.quadTo(hip[0]-52, hip[1]-40, shl[0]-6, shl[1]-8); body.close()
@@ -161,7 +176,7 @@ def guy(c, x, y, s, t, hl=None, hr=None, fl=None, fr=None, lean=0.0, crouch=0.0,
     path = skia.Path(); path.moveTo(neck[0]-30, neck[1]+8); path.quadTo(neck[0]-80, neck[1]+26+wv, neck[0]-106, neck[1]+10-wv)
     path.quadTo(neck[0]-84, neck[1]+48+wv, neck[0]-24, neck[1]+28); path.close(); blob(c, path, SCARF)
     rect(c, neck[0]-38, neck[1]-2, 76, 27, P(SCARF), 12); rect(c, neck[0]-38, neck[1]-2, 76, 27, P(INK, stroke=4.5), 12)
-    er = arm(shr, hr, -1)
+    er = arm(shr, hr, 1)
     if hold: hold(c, er, el)
     c.restore()
 
@@ -297,12 +312,12 @@ def s2(c, t, u, d):   # corredor, 3.000 anos
                 c.drawLine(x+132, 190, x+132+ex, 190+ey, P(0xcfd6dd, .28, stroke=1.6))
         vgrad(c, 890, H+20, [0x3c2a1f, 0x0f0a08], -20, W+40); c.drawLine(0, 892, W, 892, P(INK, stroke=7))
         for i in range(8):
-            x = (i*137-scroll*1.3) % 900-80
+            x = (i*137-scroll) % 900-80
             c.drawOval(skia.Rect.MakeXYWH(x, 940+(i*53) % 150, 46, 18), P(0x6a4a34))
-        ph = u*9.5
-        step = lambda o: (math.sin(ph+o)*46, -max(0, math.cos(ph+o))*30)
-        guy(c, 315, 950, 1.12, t, fl=step(0), fr=step(math.pi), walk=True, crouch=-6-abs(math.cos(ph))*8,
-            hr=(132, -262+math.sin(ph)*3), hl=(-62-math.sin(ph)*26, -148), look=(math.sin(u*3.4), -.2), eye=1.08, mouth='flat', brow=.6,
+        ph = u*5.1   # casado com o deslocamento do cenário, para o pé não escorregar
+        pl, pr = passo(ph), passo(ph+math.pi)
+        guy(c, 315, 950, 1.12, t, fl=(pl[0]-8, pl[1]), fr=(pr[0]+8, pr[1]), walk=True, crouch=-6-abs(math.sin(ph))*8,
+            hr=(128, -232+abs(math.sin(ph))*-6), hl=balanco(-1, pl[0]), look=(math.sin(u*3.4), -.2), eye=1.08, mouth='flat', brow=.6,
             hold=lambda cc, er, el: torch(cc, er[0]+4, er[1]-48, t, .95))
         # aranha descendo
         sy = mix(120, 470, back((u-.75)/.45)) + math.sin(t*5)*8

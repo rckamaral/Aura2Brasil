@@ -392,10 +392,13 @@ def armario(c, t, abre, dentro=1.0):
 def s23(c, t, u, d):   # vai até o armário
     with cam(c, 1.0+.08*ease(u/d), 360, 650):
         cozinha(c); armario(c, t, 0)
-        k = ease(u/1.35); ph = u*10; anda = 1 if u < 1.35 else 0
-        step = lambda o: (math.sin(ph+o)*42 if anda else (-30 if o == 0 else 30), -max(0, math.cos(ph+o))*28*anda)
-        guy(c, mix(20, 210, k), 1005, 1.05, t, fl=step(0), fr=step(math.pi), look=(1, -.4), mouth='smile', walk=bool(anda), crouch=(-6-abs(math.cos(ph))*8)*anda,
-            hr=(130, -250) if u > 1.35 else None)
+        andando = 1-ease((u-1.3)/.25); ph = min(u, 1.45)*5.2
+        pl, pr = passo(ph), passo(ph+math.pi)
+        pe = lambda p, o: (mix(o*30, p[0]+o*8, andando), p[1]*andando)
+        hl, hr = balanco(-1, pl[0]*andando), balanco(1, pr[0]*andando)
+        if u > 1.5: k = ease((u-1.5)/.2); hr = (mix(hr[0], 130, k), mix(hr[1], -250, k))
+        guy(c, 20+140*min(u, 1.37), 1005, 1.05, t, fl=pe(pl, -1), fr=pe(pr, 1), look=(1, -.4), mouth='smile',
+            walk=andando > .5, crouch=(-6-abs(math.sin(ph))*8)*andando, hl=hl, hr=hr)
 
 def s24(c, t, u, d):   # abre: o pote esquecido
     abre = back(u/.55)
