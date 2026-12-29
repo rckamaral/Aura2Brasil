@@ -29,3 +29,8 @@ Fase atual: 2 (entrevista) · Atualizado em 2026-12-29
 
 ## Próximo passo
 Decidir como a voz sai (API do ElevenLabs ou a pessoa sobe o MP3); seguir entrevista (animação, câmera, som, legendas); receber os 3 reels.
+
+## Atualização 2026-12-29 (mudança de rumo)
+- Estilo escolhido: stickman, skill `directing-stickman-videos` (em `.claude/skills/`), Code Engine (B), renderizado localmente. Midjourney fica para depois.
+- O usuário delegou ao Claude a escolha do estilo B1–B10 mais adequado a cada vídeo (curiosidades e historinhas, 9:16, ~1 min, voz ElevenLabs).
+- Guia de escolha usado: curiosidade/fato curioso → B3; explicação/ciência → B1; história estranha/reviravolta cômica → B6; lenda urbana/suspense → B4; mito/lenda → B8; hábito/escolha do dia a dia → B2 ou B10.
