@@ -1,0 +1,14 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+5%",
+  "leadSec": 0.25,
+  "tailSec": 0.6,
+  "lines": [
+    {"shot": 1, "text": "Abriram uma tumba no Egito, fechada há mais de três mil anos. Dentro, jarros de mel. E o mel... ainda estava ali, sem estragar.", "caption": "Abriram uma tumba no Egito, fechada há mais de três mil anos. Dentro, jarros de mel. E o mel... ainda estava ali, sem estragar."},
+    {"shot": 2, "text": "Como isso é possível? Primeiro: o mel quase não tem água. E bactérias precisam de água para viver. Sem ela, simplesmente não sobrevivem.", "caption": "Como isso é possível? Primeiro: o mel quase não tem água. E bactérias precisam de água para viver. Sem ela, simplesmente não sobrevivem."},
+    {"shot": 3, "text": "Segundo: o mel é bem ácido. Esse ambiente também atrapalha qualquer micróbio que tente crescer ali.", "caption": "Segundo: o mel é bem ácido. Esse ambiente também atrapalha qualquer micróbio que tente crescer ali."},
+    {"shot": 4, "text": "E tem mais. As abelhas colocam no mel uma enzima que produz um pouquinho de peróxido de hidrogênio, uma substância que combate germes.", "caption": "E tem mais. As abelhas colocam no mel uma enzima que produz um pouquinho de peróxido de hidrogênio, uma substância que combate germes."},
+    {"shot": 5, "text": "Resultado: um alimento que quase não estraga. Se ele endurecer, é só aquecer de leve que volta ao normal.", "caption": "Resultado: um alimento que quase não estraga. Se ele endurecer, é só aquecer de leve que volta ao normal."},
+    {"shot": 6, "text": "Então, se você achar um pote de mel esquecido no fundo do armário, calma: ele provavelmente está ótimo. Segue o perfil para mais curiosidades!", "caption": "Então, se você achar um pote de mel esquecido no fundo do armário, calma: ele provavelmente está ótimo. Segue o perfil para mais curiosidades!"}
+  ]
+}

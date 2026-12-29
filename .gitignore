@@ -50,3 +50,5 @@ Thumbs.db
 # stickman skill: pesados (showcase/refs) e dependências, reinstalados por sessão
 .claude/skills/directing-stickman-videos/assets/
 .claude/skills/directing-stickman-videos/node_modules/
+videos/*/_CLAUDE/proj/output/
+videos/*/_CLAUDE/audio/tts_lines/

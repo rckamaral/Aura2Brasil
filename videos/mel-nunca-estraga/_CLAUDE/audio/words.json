@@ -1,0 +1,905 @@
+[
+  {
+    "index": 0,
+    "word": "Abriram",
+    "clean": "abriram",
+    "start": 0.280025,
+    "end": 0.756233
+  },
+  {
+    "index": 1,
+    "word": "uma",
+    "clean": "uma",
+    "start": 0.768108,
+    "end": 0.922858
+  },
+  {
+    "index": 2,
+    "word": "tumba",
+    "clean": "tumba",
+    "start": 0.934775,
+    "end": 1.220483
+  },
+  {
+    "index": 3,
+    "word": "no",
+    "clean": "no",
+    "start": 1.2324000000000002,
+    "end": 1.3276500000000002
+  },
+  {
+    "index": 4,
+    "word": "Egito",
+    "clean": "egito",
+    "start": 1.339525,
+    "end": 1.708566
+  },
+  {
+    "index": 5,
+    "word": "fechada",
+    "clean": "fechada",
+    "start": 1.994316,
+    "end": 2.446691
+  },
+  {
+    "index": 6,
+    "word": "há",
+    "clean": "há",
+    "start": 2.458608,
+    "end": 2.482399
+  },
+  {
+    "index": 7,
+    "word": "mais",
+    "clean": "mais",
+    "start": 2.494316,
+    "end": 2.732399
+  },
+  {
+    "index": 8,
+    "word": "de",
+    "clean": "de",
+    "start": 2.744316,
+    "end": 2.851441
+  },
+  {
+    "index": 9,
+    "word": "três",
+    "clean": "três",
+    "start": 2.863358,
+    "end": 3.184774
+  },
+  {
+    "index": 10,
+    "word": "mil",
+    "clean": "mil",
+    "start": 3.196691,
+    "end": 3.434774
+  },
+  {
+    "index": 11,
+    "word": "anos",
+    "clean": "anos",
+    "start": 3.446691,
+    "end": 3.839566
+  },
+  {
+    "index": 12,
+    "word": "Dentro",
+    "clean": "dentro",
+    "start": 4.658608,
+    "end": 5.075274
+  },
+  {
+    "index": 13,
+    "word": "jarros",
+    "clean": "jarros",
+    "start": 5.360983,
+    "end": 5.777649
+  },
+  {
+    "index": 14,
+    "word": "de",
+    "clean": "de",
+    "start": 5.789525,
+    "end": 5.872858
+  },
+  {
+    "index": 15,
+    "word": "mel",
+    "clean": "mel",
+    "start": 5.884775,
+    "end": 6.194316000000001
+  },
+  {
+    "index": 16,
+    "word": "E",
+    "clean": "e",
+    "start": 7.015733,
+    "end": 7.146691
+  },
+  {
+    "index": 17,
+    "word": "o",
+    "clean": "o",
+    "start": 7.158608,
+    "end": 7.206233
+  },
+  {
+    "index": 18,
+    "word": "mel",
+    "clean": "mel",
+    "start": 7.218108,
+    "end": 7.551441
+  },
+  {
+    "index": 19,
+    "word": "ainda",
+    "clean": "ainda",
+    "start": 7.789525,
+    "end": 8.075233
+  },
+  {
+    "index": 20,
+    "word": "estava",
+    "clean": "estava",
+    "start": 8.08715,
+    "end": 8.396690999999999
+  },
+  {
+    "index": 21,
+    "word": "ali",
+    "clean": "ali",
+    "start": 8.408608,
+    "end": 8.646690999999999
+  },
+  {
+    "index": 22,
+    "word": "sem",
+    "clean": "sem",
+    "start": 8.884775,
+    "end": 9.146690999999999
+  },
+  {
+    "index": 23,
+    "word": "estragar",
+    "clean": "estragar",
+    "start": 9.158608,
+    "end": 9.646690999999999
+  },
+  {
+    "index": 24,
+    "word": "Como",
+    "clean": "como",
+    "start": 10.468107999999999,
+    "end": 10.872857999999999
+  },
+  {
+    "index": 25,
+    "word": "isso",
+    "clean": "isso",
+    "start": 10.884775,
+    "end": 11.134775
+  },
+  {
+    "index": 26,
+    "word": "é",
+    "clean": "é",
+    "start": 11.146690999999999,
+    "end": 11.170481999999998
+  },
+  {
+    "index": 27,
+    "word": "possível",
+    "clean": "possível",
+    "start": 11.1824,
+    "end": 11.849065999999999
+  },
+  {
+    "index": 28,
+    "word": "Primeiro",
+    "clean": "primeiro",
+    "start": 12.670482999999999,
+    "end": 13.158565999999999
+  },
+  {
+    "index": 29,
+    "word": "o",
+    "clean": "o",
+    "start": 13.396690999999999,
+    "end": 13.480023999999998
+  },
+  {
+    "index": 30,
+    "word": "mel",
+    "clean": "mel",
+    "start": 13.491940999999999,
+    "end": 13.741940999999999
+  },
+  {
+    "index": 31,
+    "word": "quase",
+    "clean": "quase",
+    "start": 13.753815999999999,
+    "end": 14.110940999999999
+  },
+  {
+    "index": 32,
+    "word": "não",
+    "clean": "não",
+    "start": 14.122857999999999,
+    "end": 14.301440999999999
+  },
+  {
+    "index": 33,
+    "word": "tem",
+    "clean": "tem",
+    "start": 14.313358,
+    "end": 14.515732999999999
+  },
+  {
+    "index": 34,
+    "word": "água",
+    "clean": "água",
+    "start": 14.52765,
+    "end": 14.896690999999999
+  },
+  {
+    "index": 35,
+    "word": "E",
+    "clean": "e",
+    "start": 15.718107999999999,
+    "end": 15.813358
+  },
+  {
+    "index": 36,
+    "word": "bactérias",
+    "clean": "bactérias",
+    "start": 15.825275,
+    "end": 16.420524999999998
+  },
+  {
+    "index": 37,
+    "word": "precisam",
+    "clean": "precisam",
+    "start": 16.4324,
+    "end": 16.896691
+  },
+  {
+    "index": 38,
+    "word": "de",
+    "clean": "de",
+    "start": 16.908608,
+    "end": 17.039566
+  },
+  {
+    "index": 39,
+    "word": "água",
+    "clean": "água",
+    "start": 17.051441,
+    "end": 17.360982
+  },
+  {
+    "index": 40,
+    "word": "para",
+    "clean": "para",
+    "start": 17.372858,
+    "end": 17.539524
+  },
+  {
+    "index": 41,
+    "word": "viver",
+    "clean": "viver",
+    "start": 17.551441,
+    "end": 17.896691
+  },
+  {
+    "index": 42,
+    "word": "Sem",
+    "clean": "sem",
+    "start": 18.718108,
+    "end": 19.087149
+  },
+  {
+    "index": 43,
+    "word": "ela",
+    "clean": "ela",
+    "start": 19.099066,
+    "end": 19.384774
+  },
+  {
+    "index": 44,
+    "word": "simplesmente",
+    "clean": "simplesmente",
+    "start": 19.575275,
+    "end": 20.349066
+  },
+  {
+    "index": 45,
+    "word": "não",
+    "clean": "não",
+    "start": 20.360983,
+    "end": 20.539566
+  },
+  {
+    "index": 46,
+    "word": "sobrevivem",
+    "clean": "sobrevivem",
+    "start": 20.551441,
+    "end": 21.218107
+  },
+  {
+    "index": 47,
+    "word": "Segundo",
+    "clean": "segundo",
+    "start": 22.039525,
+    "end": 22.622858
+  },
+  {
+    "index": 48,
+    "word": "o",
+    "clean": "o",
+    "start": 22.908608,
+    "end": 22.991941
+  },
+  {
+    "index": 49,
+    "word": "mel",
+    "clean": "mel",
+    "start": 23.003816,
+    "end": 23.265732
+  },
+  {
+    "index": 50,
+    "word": "é",
+    "clean": "é",
+    "start": 23.27765,
+    "end": 23.337191
+  },
+  {
+    "index": 51,
+    "word": "bem",
+    "clean": "bem",
+    "start": 23.349066,
+    "end": 23.610982
+  },
+  {
+    "index": 52,
+    "word": "ácido",
+    "clean": "ácido",
+    "start": 23.622858,
+    "end": 24.075233
+  },
+  {
+    "index": 53,
+    "word": "Esse",
+    "clean": "esse",
+    "start": 24.896691,
+    "end": 25.182399
+  },
+  {
+    "index": 54,
+    "word": "ambiente",
+    "clean": "ambiente",
+    "start": 25.194316,
+    "end": 25.682399
+  },
+  {
+    "index": 55,
+    "word": "também",
+    "clean": "também",
+    "start": 25.694316,
+    "end": 26.003857
+  },
+  {
+    "index": 56,
+    "word": "atrapalha",
+    "clean": "atrapalha",
+    "start": 26.015733,
+    "end": 26.503816
+  },
+  {
+    "index": 57,
+    "word": "qualquer",
+    "clean": "qualquer",
+    "start": 26.515733,
+    "end": 26.872858
+  },
+  {
+    "index": 58,
+    "word": "micróbio",
+    "clean": "micróbio",
+    "start": 26.884775,
+    "end": 27.349066
+  },
+  {
+    "index": 59,
+    "word": "que",
+    "clean": "que",
+    "start": 27.360983,
+    "end": 27.503858
+  },
+  {
+    "index": 60,
+    "word": "tente",
+    "clean": "tente",
+    "start": 27.515733,
+    "end": 27.801441
+  },
+  {
+    "index": 61,
+    "word": "crescer",
+    "clean": "crescer",
+    "start": 27.813358,
+    "end": 28.134774
+  },
+  {
+    "index": 62,
+    "word": "ali",
+    "clean": "ali",
+    "start": 28.146691,
+    "end": 28.456232
+  },
+  {
+    "index": 63,
+    "word": "E",
+    "clean": "e",
+    "start": 29.27765,
+    "end": 29.420525
+  },
+  {
+    "index": 64,
+    "word": "tem",
+    "clean": "tem",
+    "start": 29.4324,
+    "end": 29.622858
+  },
+  {
+    "index": 65,
+    "word": "mais",
+    "clean": "mais",
+    "start": 29.634775,
+    "end": 30.122858
+  },
+  {
+    "index": 66,
+    "word": "As",
+    "clean": "as",
+    "start": 30.944316,
+    "end": 31.075274
+  },
+  {
+    "index": 67,
+    "word": "abelhas",
+    "clean": "abelhas",
+    "start": 31.08715,
+    "end": 31.527608
+  },
+  {
+    "index": 68,
+    "word": "colocam",
+    "clean": "colocam",
+    "start": 31.539525,
+    "end": 31.979983
+  },
+  {
+    "index": 69,
+    "word": "no",
+    "clean": "no",
+    "start": 31.991941,
+    "end": 32.063357
+  },
+  {
+    "index": 70,
+    "word": "mel",
+    "clean": "mel",
+    "start": 32.075275,
+    "end": 32.27765
+  },
+  {
+    "index": 71,
+    "word": "uma",
+    "clean": "uma",
+    "start": 32.289525000000005,
+    "end": 32.384775000000005
+  },
+  {
+    "index": 72,
+    "word": "enzima",
+    "clean": "enzima",
+    "start": 32.396691000000004,
+    "end": 32.789566
+  },
+  {
+    "index": 73,
+    "word": "que",
+    "clean": "que",
+    "start": 32.801441000000004,
+    "end": 32.90856600000001
+  },
+  {
+    "index": 74,
+    "word": "produz",
+    "clean": "produz",
+    "start": 32.920483000000004,
+    "end": 33.27760800000001
+  },
+  {
+    "index": 75,
+    "word": "um",
+    "clean": "um",
+    "start": 33.289525000000005,
+    "end": 33.444275000000005
+  },
+  {
+    "index": 76,
+    "word": "pouquinho",
+    "clean": "pouquinho",
+    "start": 33.456191000000004,
+    "end": 33.90856600000001
+  },
+  {
+    "index": 77,
+    "word": "de",
+    "clean": "de",
+    "start": 33.920483000000004,
+    "end": 34.00381600000001
+  },
+  {
+    "index": 78,
+    "word": "peróxido",
+    "clean": "peróxido",
+    "start": 34.015733000000004,
+    "end": 34.515733000000004
+  },
+  {
+    "index": 79,
+    "word": "de",
+    "clean": "de",
+    "start": 34.52765,
+    "end": 34.599066
+  },
+  {
+    "index": 80,
+    "word": "hidrogênio",
+    "clean": "hidrogênio",
+    "start": 34.610983000000004,
+    "end": 35.13477400000001
+  },
+  {
+    "index": 81,
+    "word": "uma",
+    "clean": "uma",
+    "start": 35.4324,
+    "end": 35.58715
+  },
+  {
+    "index": 82,
+    "word": "substância",
+    "clean": "substância",
+    "start": 35.599066,
+    "end": 36.241941
+  },
+  {
+    "index": 83,
+    "word": "que",
+    "clean": "que",
+    "start": 36.253816,
+    "end": 36.349066
+  },
+  {
+    "index": 84,
+    "word": "combate",
+    "clean": "combate",
+    "start": 36.360983000000004,
+    "end": 36.837191000000004
+  },
+  {
+    "index": 85,
+    "word": "germes",
+    "clean": "germes",
+    "start": 36.849066,
+    "end": 37.372857
+  },
+  {
+    "index": 86,
+    "word": "Resultado",
+    "clean": "resultado",
+    "start": 38.194316,
+    "end": 38.872899000000004
+  },
+  {
+    "index": 87,
+    "word": "um",
+    "clean": "um",
+    "start": 39.08715,
+    "end": 39.206191000000004
+  },
+  {
+    "index": 88,
+    "word": "alimento",
+    "clean": "alimento",
+    "start": 39.218108,
+    "end": 39.670483000000004
+  },
+  {
+    "index": 89,
+    "word": "que",
+    "clean": "que",
+    "start": 39.6824,
+    "end": 39.801441000000004
+  },
+  {
+    "index": 90,
+    "word": "quase",
+    "clean": "quase",
+    "start": 39.813358,
+    "end": 40.158608
+  },
+  {
+    "index": 91,
+    "word": "não",
+    "clean": "não",
+    "start": 40.170483000000004,
+    "end": 40.396691000000004
+  },
+  {
+    "index": 92,
+    "word": "estraga",
+    "clean": "estraga",
+    "start": 40.408608,
+    "end": 40.896691000000004
+  },
+  {
+    "index": 93,
+    "word": "Se",
+    "clean": "se",
+    "start": 41.718108,
+    "end": 41.932399000000004
+  },
+  {
+    "index": 94,
+    "word": "ele",
+    "clean": "ele",
+    "start": 41.944316,
+    "end": 42.063357
+  },
+  {
+    "index": 95,
+    "word": "endurecer",
+    "clean": "endurecer",
+    "start": 42.075275,
+    "end": 42.646691
+  },
+  {
+    "index": 96,
+    "word": "é",
+    "clean": "é",
+    "start": 42.872858,
+    "end": 42.932399000000004
+  },
+  {
+    "index": 97,
+    "word": "só",
+    "clean": "só",
+    "start": 42.944316,
+    "end": 43.158607
+  },
+  {
+    "index": 98,
+    "word": "aquecer",
+    "clean": "aquecer",
+    "start": 43.170483000000004,
+    "end": 43.59906600000001
+  },
+  {
+    "index": 99,
+    "word": "de",
+    "clean": "de",
+    "start": 43.610983000000004,
+    "end": 43.706233000000005
+  },
+  {
+    "index": 100,
+    "word": "leve",
+    "clean": "leve",
+    "start": 43.718108,
+    "end": 44.051441000000004
+  },
+  {
+    "index": 101,
+    "word": "que",
+    "clean": "que",
+    "start": 44.063358,
+    "end": 44.182399000000004
+  },
+  {
+    "index": 102,
+    "word": "volta",
+    "clean": "volta",
+    "start": 44.194316,
+    "end": 44.515732
+  },
+  {
+    "index": 103,
+    "word": "ao",
+    "clean": "ao",
+    "start": 44.52765,
+    "end": 44.575275
+  },
+  {
+    "index": 104,
+    "word": "normal",
+    "clean": "normal",
+    "start": 44.58715,
+    "end": 45.051441000000004
+  },
+  {
+    "index": 105,
+    "word": "Então",
+    "clean": "então",
+    "start": 45.872858,
+    "end": 46.325233000000004
+  },
+  {
+    "index": 106,
+    "word": "se",
+    "clean": "se",
+    "start": 46.610983000000004,
+    "end": 46.71810800000001
+  },
+  {
+    "index": 107,
+    "word": "você",
+    "clean": "você",
+    "start": 46.730025,
+    "end": 47.003816
+  },
+  {
+    "index": 108,
+    "word": "achar",
+    "clean": "achar",
+    "start": 47.015733000000004,
+    "end": 47.313358
+  },
+  {
+    "index": 109,
+    "word": "um",
+    "clean": "um",
+    "start": 47.325275,
+    "end": 47.420525
+  },
+  {
+    "index": 110,
+    "word": "pote",
+    "clean": "pote",
+    "start": 47.4324,
+    "end": 47.730025
+  },
+  {
+    "index": 111,
+    "word": "de",
+    "clean": "de",
+    "start": 47.741941000000004,
+    "end": 47.837191000000004
+  },
+  {
+    "index": 112,
+    "word": "mel",
+    "clean": "mel",
+    "start": 47.849066,
+    "end": 48.027649000000004
+  },
+  {
+    "index": 113,
+    "word": "esquecido",
+    "clean": "esquecido",
+    "start": 48.039525000000005,
+    "end": 48.539525000000005
+  },
+  {
+    "index": 114,
+    "word": "no",
+    "clean": "no",
+    "start": 48.551441000000004,
+    "end": 48.646691000000004
+  },
+  {
+    "index": 115,
+    "word": "fundo",
+    "clean": "fundo",
+    "start": 48.658608,
+    "end": 48.968149000000004
+  },
+  {
+    "index": 116,
+    "word": "do",
+    "clean": "do",
+    "start": 48.980025,
+    "end": 49.051441
+  },
+  {
+    "index": 117,
+    "word": "armário",
+    "clean": "armário",
+    "start": 49.063358,
+    "end": 49.539566
+  },
+  {
+    "index": 118,
+    "word": "calma",
+    "clean": "calma",
+    "start": 49.77765,
+    "end": 50.099066
+  },
+  {
+    "index": 119,
+    "word": "ele",
+    "clean": "ele",
+    "start": 50.384775000000005,
+    "end": 50.539525000000005
+  },
+  {
+    "index": 120,
+    "word": "provavelmente",
+    "clean": "provavelmente",
+    "start": 50.551441000000004,
+    "end": 51.194316
+  },
+  {
+    "index": 121,
+    "word": "está",
+    "clean": "está",
+    "start": 51.206191000000004,
+    "end": 51.396649000000004
+  },
+  {
+    "index": 122,
+    "word": "ótimo",
+    "clean": "ótimo",
+    "start": 51.408608,
+    "end": 51.801483
+  },
+  {
+    "index": 123,
+    "word": "Segue",
+    "clean": "segue",
+    "start": 52.622858,
+    "end": 53.003816
+  },
+  {
+    "index": 124,
+    "word": "o",
+    "clean": "o",
+    "start": 53.015733000000004,
+    "end": 53.051441000000004
+  },
+  {
+    "index": 125,
+    "word": "perfil",
+    "clean": "perfil",
+    "start": 53.063358,
+    "end": 53.468108
+  },
+  {
+    "index": 126,
+    "word": "para",
+    "clean": "para",
+    "start": 53.480025,
+    "end": 53.670483
+  },
+  {
+    "index": 127,
+    "word": "mais",
+    "clean": "mais",
+    "start": 53.6824,
+    "end": 53.991941000000004
+  },
+  {
+    "index": 128,
+    "word": "curiosidades",
+    "clean": "curiosidades",
+    "start": 54.003816,
+    "end": 54.968107
+  }
+]

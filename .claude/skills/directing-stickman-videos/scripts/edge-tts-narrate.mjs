@@ -47,12 +47,12 @@ const wordPath=path.join(outDir,'words.json');
 const offline=args.includes('--realign');
 if(!offline){
 const pyRunner = `
-import asyncio, json, sys, edge_tts
+import asyncio, json, os, sys, edge_tts
 
 text, voice, rate, out_mp3, out_bounds = sys.argv[1:6]
 
 async def main():
-    comm = edge_tts.Communicate(text, voice, rate=rate, boundary="WordBoundary")
+    comm = edge_tts.Communicate(text, voice, rate=rate, boundary="WordBoundary", proxy=os.environ.get("HTTPS_PROXY") or None)
     words = []
     with open(out_mp3, "wb") as f:
         async for chunk in comm.stream():
