@@ -10,12 +10,13 @@ Fase atual: 2 (entrevista) · Atualizado em 2026-12-29
 ## Decisões
 - Revisão: só assistindo ao MP4 renderizado (ajustes pelo chat)
 - Tipo e formato: vídeo narrado, vertical 9:16, 1080x1920, 30 fps, ~1 min; curiosidades e historinhas curtas para TikTok, Reels, Facebook
-- Voz: gerada por IA · Imagens: geradas por IA (ferramentas: a definir)
+- Voz: ElevenLabs · Imagens: Midjourney (sem API oficial; a pessoa gera e sobe os arquivos, salvo outra escolha)
 - Pastas: ferramentas em `edicao/`; um vídeo por pasta em `videos/<nome>/`, arquivos soltos na raiz, trabalho do Claude em `_CLAUDE/`
 - Transcrição: vira alinhamento do roteiro com o áudio (tempo por palavra); a definir
 - Processamento: a definir (sem GPU)
 - Notas faladas: não se aplica · Cortes: não se aplica (sem gravação bruta)
-- Animação / Câmera / Som / Legendas / Revisões / Nomes: a definir
+- Animação: só movimento nas imagens (zoom lento, deslocamento, troca a cada 3–5 s), sem animações extras
+- Câmera / Efeitos / Som / Legendas / Revisões / Nomes: a definir
 
 ## Perfil
 - Referências: 3 reels do Facebook (1900162247738117 "cidade da Amazônia onde carro é proibido"; 1178093244797891 "milionário me deu um milhão"; 1041267835688863 sem título). Vídeos ainda não recebidos.
@@ -27,4 +28,4 @@ Fase atual: 2 (entrevista) · Atualizado em 2026-12-29
 - [ ] nenhuma
 
 ## Próximo passo
-Definir ferramentas de voz e imagem; seguir entrevista (animação, câmera, som, legendas); receber os 3 reels.
+Decidir como a voz sai (API do ElevenLabs ou a pessoa sobe o MP3); seguir entrevista (animação, câmera, som, legendas); receber os 3 reels.
