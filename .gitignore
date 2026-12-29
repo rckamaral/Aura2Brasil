@@ -52,3 +52,5 @@ Thumbs.db
 .claude/skills/directing-stickman-videos/node_modules/
 videos/*/_CLAUDE/proj/output/
 videos/*/_CLAUDE/audio/tts_lines/
+videos/*/_CLAUDE/mix_v02.wav
+videos/*/_CLAUDE/teste_v02.mp4
