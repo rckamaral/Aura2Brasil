@@ -47,3 +47,6 @@ Thumbs.db
 # Replit
 .cache/
 .local/
+# stickman skill: pesados (showcase/refs) e dependências, reinstalados por sessão
+.claude/skills/directing-stickman-videos/assets/
+.claude/skills/directing-stickman-videos/node_modules/
