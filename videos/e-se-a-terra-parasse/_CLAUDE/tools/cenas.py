@@ -394,15 +394,21 @@ def s_fim(c, t, u, d):       # calma + pergunta
             for i, (x, nome) in enumerate(((125, 'CASA'), (360, 'PORÃO'), (595, 'POLO SUL'))):
                 z = pop((v-.3-i*.18)/.3)
                 if z <= 0: continue
-                c.save(); c.translate(x, 580+math.sin(t*3+i)*8); c.scale(z, z)
+                c.save(); c.translate(x, 485+math.sin(t*3+i)*8); c.scale(z, z)
                 caixa(c, -106, -100, 212, 200, 0xffffff, 26, 8)
                 if nome == 'CASA': casa(c, 0, 40, .62)
                 elif nome == 'PORÃO': caixa(c, -70, -16, 140, 62, 0x8a5230, 6, 6); forma(c, [(-70, -16), (-42, -68), (98, -68), (70, -16)], 0xc98a52, 6)
                 else: pinguim(c, 0, 46, .92, t)
                 text(c, nome, 0, 82, 34, INK, 0, 0); c.restore()
-        letreiro(c, 'ONDE VOCÊ', 360, 170, v, 92, 0xffffff)
-        letreiro(c, 'QUERIA ESTAR?', 360, 290, v-.35, 92)
-        letreiro(c, 'COMENTA AÍ', 360, 410, u-(W_(11, 'nesses')-L(11)), 62, 0x52e07a)
+        letreiro(c, 'ONDE VOCÊ', 360, 125, v, 92, 0xffffff)
+        letreiro(c, 'QUERIA ESTAR?', 360, 232, v-.35, 92)
+        letreiro(c, 'COMENTA AÍ', 360, 332, u-(W_(11, 'nesses')-L(11)), 62, 0x52e07a)
+        seg = u-(W_(11, 'segue')-L(11))+.15
+        if seg > 0:
+            z = .82*pop(seg/.3)*(1+.05*math.sin(seg*9))
+            c.save(); c.translate(360, 665); c.scale(z, z)
+            caixa(c, -250, -62, 500, 124, 0xe2493f, 62, 9)
+            text(c, '+ ME SEGUE', 0, 24, 66, 0xffffff, INK, 10); c.restore()
 
 def hud(c, n, u):            # relógio dos 5 segundos
     z = 1+.35*(1-ease(u/.25))

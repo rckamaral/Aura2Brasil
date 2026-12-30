@@ -12,4 +12,4 @@
 | 8 | No quinto, se nada te segurasse, você já estaria a uns dois quilômetros de onde começou. | "SEGUNDO 5"; mapa com 2 km |
 | 9 | Aí a Terra volta a girar, como se nada tivesse acontecido. Só que quase nada ficou no lugar. | Planeta volta a girar; cidade destruída |
 | 10 | Se desse pra escolher, o melhor lugar seria bem pertinho do Polo Sul, porque lá o chão quase não anda. | Polo Sul com pinguins |
-| 11 | Calma, isso não vai acontecer. Mas me conta: onde você queria estar nesses cinco segundos? | Três esconderijos; pergunta |
+| 11 | Calma, isso não vai acontecer. Mas me conta nos comentários: onde você queria estar nesses cinco segundos? E me segue pra mais curiosidades! | Três esconderijos; pergunta |

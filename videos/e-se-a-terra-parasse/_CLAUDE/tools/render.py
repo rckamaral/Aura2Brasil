@@ -227,6 +227,7 @@ def efeitos(dur, path):
     nota(W_(10, 'melhor'), 988); nota(W_(10, 'melhor')+.1, 1319)
     nota(W_(11, 'Calma'), 660); nota(W_(11, 'Calma')+.12, 880)
     for i in range(3): pop_(W_(11, 'Mas')+.3+i*.18)
+    nota(W_(11, 'segue'), 988); nota(W_(11, 'segue')+.1, 1319)
     mix_.tofile(path)
 
 def main():
@@ -239,7 +240,7 @@ def main():
         skia.Image.fromarray(np.ascontiguousarray(sheet), colorType=skia.kRGBA_8888_ColorType).save(str(check/'quadros.png'), skia.kPNG)
         return
     som = VID/'_CLAUDE/audio/sfx.f32'; efeitos(FIM, som)
-    out = VID/'e-se-a-terra-parasse_v02.mp4'
+    out = VID/'e-se-a-terra-parasse_v03.mp4'
     ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
         '-i', str(VID/'_CLAUDE/audio/narration.wav'), '-f', 'f32le', '-ar', '48000', '-ac', '1', '-i', str(som),
         '-filter_complex', '[1:a][2:a]amix=inputs=2:normalize=0:duration=longest,alimiter=limit=0.95[a]',

@@ -1,0 +1,1391 @@
+{
+ "duration": 66.252,
+ "shots": [
+  {
+   "line": 1,
+   "start": 0.25,
+   "end": 8.206,
+   "text": "E se você pulasse num buraco que atravessa o planeta inteiro? Parece que você ficaria preso no meio, né? Mas olha o que acontece."
+  },
+  {
+   "line": 2,
+   "start": 8.206,
+   "end": 14.577,
+   "text": "Assim que você pula, começa a cair cada vez mais rápido, porque a Terra te puxa para o centro dela."
+  },
+  {
+   "line": 3,
+   "start": 14.577,
+   "end": 21.064,
+   "text": "E, como não tem chão embaixo de você, o seu corpo flutua o caminho todo, igual a um astronauta."
+  },
+  {
+   "line": 4,
+   "start": 21.064,
+   "end": 27.113,
+   "text": "Depois de uns vinte minutos, você passa pelo centro, a quase trinta mil quilômetros por hora."
+  },
+  {
+   "line": 5,
+   "start": 27.113,
+   "end": 36.726,
+   "text": "Lá dentro é tão quente quanto a superfície do Sol. Por isso, nessa viagem, você precisa imaginar um túnel que aguente tudo, e sem nenhum ar para te frear."
+  },
+  {
+   "line": 6,
+   "start": 36.726,
+   "end": 43.153,
+   "text": "Passando do centro, a Terra começa a te puxar de volta, e você vai perdendo velocidade aos poucos."
+  },
+  {
+   "line": 7,
+   "start": 43.153,
+   "end": 51.299,
+   "text": "Com uns quarenta minutos de viagem, você chega do outro lado. Partindo de São Paulo, sairia no meio do mar, perto do Japão."
+  },
+  {
+   "line": 8,
+   "start": 51.299,
+   "end": 58.168,
+   "text": "Só que tem um detalhe: se você não se segurar na beirada, cai de novo, e fica indo e voltando para sempre."
+  },
+  {
+   "line": 9,
+   "start": 58.168,
+   "end": 66.252,
+   "text": "Calma, esse buraco não existe. Mas me conta: você teria coragem de pular? E me segue pra mais curiosidades!"
+  }
+ ],
+ "words": [
+  {
+   "word": "E",
+   "start": 0.22,
+   "end": 0.328,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "se",
+   "start": 0.34,
+   "end": 0.436,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "você",
+   "start": 0.448,
+   "end": 0.7,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "pulasse",
+   "start": 0.712,
+   "end": 1.169,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "num",
+   "start": 1.181,
+   "end": 1.289,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "buraco",
+   "start": 1.301,
+   "end": 1.746,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "que",
+   "start": 1.758,
+   "end": 1.818,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "atravessa",
+   "start": 1.83,
+   "end": 2.239,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "o",
+   "start": 2.251,
+   "end": 2.275,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "planeta",
+   "start": 2.287,
+   "end": 2.659,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "inteiro",
+   "start": 2.671,
+   "end": 3.08,
+   "line": 1,
+   "punct": true
+  },
+  {
+   "word": "Parece",
+   "start": 3.42,
+   "end": 3.888,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "que",
+   "start": 3.9,
+   "end": 3.984,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "você",
+   "start": 3.996,
+   "end": 4.213,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "ficaria",
+   "start": 4.225,
+   "end": 4.658,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "preso",
+   "start": 4.67,
+   "end": 4.982,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "no",
+   "start": 4.994,
+   "end": 5.078,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "meio",
+   "start": 5.09,
+   "end": 5.367,
+   "line": 1,
+   "punct": true
+  },
+  {
+   "word": "né",
+   "start": 5.707,
+   "end": 5.971,
+   "line": 1,
+   "punct": true
+  },
+  {
+   "word": "Mas",
+   "start": 6.311,
+   "end": 6.527,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "olha",
+   "start": 6.539,
+   "end": 6.888,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "o",
+   "start": 6.9,
+   "end": 6.936,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "que",
+   "start": 6.948,
+   "end": 7.02,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "acontece",
+   "start": 7.032,
+   "end": 7.693,
+   "line": 1,
+   "punct": true
+  },
+  {
+   "word": "Assim",
+   "start": 8.173,
+   "end": 8.545,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "que",
+   "start": 8.557,
+   "end": 8.642,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "você",
+   "start": 8.654,
+   "end": 8.906,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "pula",
+   "start": 8.918,
+   "end": 9.23,
+   "line": 2,
+   "punct": true
+  },
+  {
+   "word": "começa",
+   "start": 9.57,
+   "end": 10.003,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "a",
+   "start": 10.015,
+   "end": 10.051,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "cair",
+   "start": 10.063,
+   "end": 10.351,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "cada",
+   "start": 10.363,
+   "end": 10.64,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "vez",
+   "start": 10.652,
+   "end": 10.892,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "mais",
+   "start": 10.904,
+   "end": 11.132,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "rápido",
+   "start": 11.144,
+   "end": 11.553,
+   "line": 2,
+   "punct": true
+  },
+  {
+   "word": "porque",
+   "start": 11.893,
+   "end": 12.206,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "a",
+   "start": 12.218,
+   "end": 12.314,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "Terra",
+   "start": 12.326,
+   "end": 12.627,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "te",
+   "start": 12.639,
+   "end": 12.771,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "puxa",
+   "start": 12.783,
+   "end": 13.131,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "para",
+   "start": 13.143,
+   "end": 13.288,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "o",
+   "start": 13.3,
+   "end": 13.324,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "centro",
+   "start": 13.336,
+   "end": 13.732,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "dela",
+   "start": 13.744,
+   "end": 14.069,
+   "line": 2,
+   "punct": true
+  },
+  {
+   "word": "E",
+   "start": 14.549,
+   "end": 14.825,
+   "line": 3,
+   "punct": true
+  },
+  {
+   "word": "como",
+   "start": 15.165,
+   "end": 15.405,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "não",
+   "start": 15.417,
+   "end": 15.598,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "tem",
+   "start": 15.61,
+   "end": 15.754,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "chão",
+   "start": 15.766,
+   "end": 15.994,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "embaixo",
+   "start": 16.006,
+   "end": 16.415,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 16.427,
+   "end": 16.511,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "você",
+   "start": 16.523,
+   "end": 16.896,
+   "line": 3,
+   "punct": true
+  },
+  {
+   "word": "o",
+   "start": 17.236,
+   "end": 17.308,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "seu",
+   "start": 17.32,
+   "end": 17.537,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "corpo",
+   "start": 17.549,
+   "end": 17.909,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "flutua",
+   "start": 17.921,
+   "end": 18.258,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "o",
+   "start": 18.27,
+   "end": 18.294,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "caminho",
+   "start": 18.306,
+   "end": 18.666,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "todo",
+   "start": 18.678,
+   "end": 19.015,
+   "line": 3,
+   "punct": true
+  },
+  {
+   "word": "igual",
+   "start": 19.355,
+   "end": 19.704,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "a",
+   "start": 19.716,
+   "end": 19.764,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "um",
+   "start": 19.776,
+   "end": 19.944,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "astronauta",
+   "start": 19.956,
+   "end": 20.557,
+   "line": 3,
+   "punct": true
+  },
+  {
+   "word": "Depois",
+   "start": 21.037,
+   "end": 21.494,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 21.506,
+   "end": 21.578,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "uns",
+   "start": 21.59,
+   "end": 21.746,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "vinte",
+   "start": 21.758,
+   "end": 22.022,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "minutos",
+   "start": 22.034,
+   "end": 22.515,
+   "line": 4,
+   "punct": true
+  },
+  {
+   "word": "você",
+   "start": 22.855,
+   "end": 23.143,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "passa",
+   "start": 23.155,
+   "end": 23.516,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "pelo",
+   "start": 23.528,
+   "end": 23.732,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "centro",
+   "start": 23.744,
+   "end": 24.177,
+   "line": 4,
+   "punct": true
+  },
+  {
+   "word": "a",
+   "start": 24.517,
+   "end": 24.601,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "quase",
+   "start": 24.613,
+   "end": 25.034,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "trinta",
+   "start": 25.046,
+   "end": 25.37,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "mil",
+   "start": 25.382,
+   "end": 25.575,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "quilômetros",
+   "start": 25.587,
+   "end": 26.152,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "por",
+   "start": 26.164,
+   "end": 26.332,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "hora",
+   "start": 26.344,
+   "end": 26.608,
+   "line": 4,
+   "punct": true
+  },
+  {
+   "word": "Lá",
+   "start": 27.088,
+   "end": 27.28,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "dentro",
+   "start": 27.292,
+   "end": 27.677,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "é",
+   "start": 27.689,
+   "end": 27.725,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "tão",
+   "start": 27.737,
+   "end": 28.002,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "quente",
+   "start": 28.014,
+   "end": 28.374,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "quanto",
+   "start": 28.386,
+   "end": 28.627,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "a",
+   "start": 28.639,
+   "end": 28.675,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "superfície",
+   "start": 28.687,
+   "end": 29.3,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "do",
+   "start": 29.312,
+   "end": 29.42,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "Sol",
+   "start": 29.432,
+   "end": 29.756,
+   "line": 5,
+   "punct": true
+  },
+  {
+   "word": "Por",
+   "start": 30.096,
+   "end": 30.276,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "isso",
+   "start": 30.288,
+   "end": 30.613,
+   "line": 5,
+   "punct": true
+  },
+  {
+   "word": "nessa",
+   "start": 30.953,
+   "end": 31.266,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "viagem",
+   "start": 31.278,
+   "end": 31.734,
+   "line": 5,
+   "punct": true
+  },
+  {
+   "word": "você",
+   "start": 32.074,
+   "end": 32.326,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "precisa",
+   "start": 32.338,
+   "end": 32.723,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "imaginar",
+   "start": 32.735,
+   "end": 33.143,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "um",
+   "start": 33.155,
+   "end": 33.264,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "túnel",
+   "start": 33.276,
+   "end": 33.576,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "que",
+   "start": 33.588,
+   "end": 33.672,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "aguente",
+   "start": 33.684,
+   "end": 34.045,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "tudo",
+   "start": 34.057,
+   "end": 34.381,
+   "line": 5,
+   "punct": true
+  },
+  {
+   "word": "e",
+   "start": 34.721,
+   "end": 34.781,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "sem",
+   "start": 34.793,
+   "end": 34.997,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "nenhum",
+   "start": 35.009,
+   "end": 35.37,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "ar",
+   "start": 35.382,
+   "end": 35.55,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "para",
+   "start": 35.562,
+   "end": 35.755,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "te",
+   "start": 35.767,
+   "end": 35.875,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "frear",
+   "start": 35.887,
+   "end": 36.211,
+   "line": 5,
+   "punct": true
+  },
+  {
+   "word": "Passando",
+   "start": 36.691,
+   "end": 37.16,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "do",
+   "start": 37.172,
+   "end": 37.268,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "centro",
+   "start": 37.28,
+   "end": 37.737,
+   "line": 6,
+   "punct": true
+  },
+  {
+   "word": "a",
+   "start": 38.077,
+   "end": 38.197,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "Terra",
+   "start": 38.209,
+   "end": 38.522,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "começa",
+   "start": 38.534,
+   "end": 38.943,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "a",
+   "start": 38.955,
+   "end": 38.979,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "te",
+   "start": 38.991,
+   "end": 39.099,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "puxar",
+   "start": 39.111,
+   "end": 39.471,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 39.483,
+   "end": 39.58,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "volta",
+   "start": 39.592,
+   "end": 39.988,
+   "line": 6,
+   "punct": true
+  },
+  {
+   "word": "e",
+   "start": 40.328,
+   "end": 40.412,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "você",
+   "start": 40.424,
+   "end": 40.7,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "vai",
+   "start": 40.712,
+   "end": 40.845,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "perdendo",
+   "start": 40.857,
+   "end": 41.277,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "velocidade",
+   "start": 41.289,
+   "end": 41.926,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "aos",
+   "start": 41.938,
+   "end": 42.107,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "poucos",
+   "start": 42.119,
+   "end": 42.635,
+   "line": 6,
+   "punct": true
+  },
+  {
+   "word": "Com",
+   "start": 43.115,
+   "end": 43.295,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "uns",
+   "start": 43.307,
+   "end": 43.428,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "quarenta",
+   "start": 43.44,
+   "end": 43.848,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "minutos",
+   "start": 43.86,
+   "end": 44.281,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 44.293,
+   "end": 44.377,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "viagem",
+   "start": 44.389,
+   "end": 44.87,
+   "line": 7,
+   "punct": true
+  },
+  {
+   "word": "você",
+   "start": 45.21,
+   "end": 45.451,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "chega",
+   "start": 45.463,
+   "end": 45.727,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "do",
+   "start": 45.739,
+   "end": 45.859,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "outro",
+   "start": 45.871,
+   "end": 46.136,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "lado",
+   "start": 46.148,
+   "end": 46.496,
+   "line": 7,
+   "punct": true
+  },
+  {
+   "word": "Partindo",
+   "start": 46.836,
+   "end": 47.317,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 47.329,
+   "end": 47.437,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "São",
+   "start": 47.449,
+   "end": 47.665,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "Paulo",
+   "start": 47.677,
+   "end": 47.99,
+   "line": 7,
+   "punct": true
+  },
+  {
+   "word": "sairia",
+   "start": 48.33,
+   "end": 48.787,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "no",
+   "start": 48.799,
+   "end": 48.883,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "meio",
+   "start": 48.895,
+   "end": 49.135,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "do",
+   "start": 49.147,
+   "end": 49.256,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "mar",
+   "start": 49.268,
+   "end": 49.532,
+   "line": 7,
+   "punct": true
+  },
+  {
+   "word": "perto",
+   "start": 49.872,
+   "end": 50.209,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "do",
+   "start": 50.221,
+   "end": 50.305,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "Japão",
+   "start": 50.317,
+   "end": 50.774,
+   "line": 7,
+   "punct": true
+  },
+  {
+   "word": "Só",
+   "start": 51.254,
+   "end": 51.543,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "que",
+   "start": 51.555,
+   "end": 51.687,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "tem",
+   "start": 51.699,
+   "end": 51.831,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "um",
+   "start": 51.843,
+   "end": 51.927,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "detalhe",
+   "start": 51.939,
+   "end": 52.396,
+   "line": 8,
+   "punct": true
+  },
+  {
+   "word": "se",
+   "start": 52.736,
+   "end": 52.844,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "você",
+   "start": 52.856,
+   "end": 53.12,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "não",
+   "start": 53.132,
+   "end": 53.265,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "se",
+   "start": 53.277,
+   "end": 53.397,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "segurar",
+   "start": 53.409,
+   "end": 53.83,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "na",
+   "start": 53.842,
+   "end": 53.938,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "beirada",
+   "start": 53.95,
+   "end": 54.467,
+   "line": 8,
+   "punct": true
+  },
+  {
+   "word": "cai",
+   "start": 54.807,
+   "end": 54.999,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 55.011,
+   "end": 55.119,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "novo",
+   "start": 55.131,
+   "end": 55.504,
+   "line": 8,
+   "punct": true
+  },
+  {
+   "word": "e",
+   "start": 55.844,
+   "end": 55.929,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "fica",
+   "start": 55.941,
+   "end": 56.229,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "indo",
+   "start": 56.241,
+   "end": 56.469,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "e",
+   "start": 56.481,
+   "end": 56.518,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "voltando",
+   "start": 56.53,
+   "end": 56.986,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "para",
+   "start": 56.998,
+   "end": 57.191,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "sempre",
+   "start": 57.203,
+   "end": 57.659,
+   "line": 8,
+   "punct": true
+  },
+  {
+   "word": "Calma",
+   "start": 58.139,
+   "end": 58.499,
+   "line": 9,
+   "punct": true
+  },
+  {
+   "word": "esse",
+   "start": 58.839,
+   "end": 59.043,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "buraco",
+   "start": 59.055,
+   "end": 59.512,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "não",
+   "start": 59.524,
+   "end": 59.74,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "existe",
+   "start": 59.752,
+   "end": 60.269,
+   "line": 9,
+   "punct": true
+  },
+  {
+   "word": "Mas",
+   "start": 60.609,
+   "end": 60.874,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "me",
+   "start": 60.886,
+   "end": 61.03,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "conta",
+   "start": 61.042,
+   "end": 61.415,
+   "line": 9,
+   "punct": true
+  },
+  {
+   "word": "você",
+   "start": 61.755,
+   "end": 62.008,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "teria",
+   "start": 62.02,
+   "end": 62.32,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "coragem",
+   "start": 62.332,
+   "end": 62.765,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 62.777,
+   "end": 62.885,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "pular",
+   "start": 62.897,
+   "end": 63.246,
+   "line": 9,
+   "punct": true
+  },
+  {
+   "word": "E",
+   "start": 63.586,
+   "end": 63.682,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "me",
+   "start": 63.694,
+   "end": 63.814,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "segue",
+   "start": 63.826,
+   "end": 64.211,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "pra",
+   "start": 64.223,
+   "end": 64.391,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "mais",
+   "start": 64.403,
+   "end": 64.728,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "curiosidades",
+   "start": 64.74,
+   "end": 65.689,
+   "line": 9,
+   "punct": true
+  }
+ ]
+}

@@ -1,0 +1,243 @@
+{
+ "duration": 12.235,
+ "shots": [
+  {
+   "line": 1,
+   "start": 0.25,
+   "end": 6.87,
+   "text": "E tem mais: pra fazer meio quilo de mel, as abelhas visitam cerca de dois milhões de flores."
+  },
+  {
+   "line": 2,
+   "start": 6.87,
+   "end": 12.235,
+   "text": "Já uma abelha sozinha produz, na vida inteira, menos de uma colherzinha de chá."
+  }
+ ],
+ "words": [
+  {
+   "word": "E",
+   "start": 0.224,
+   "end": 0.332,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "tem",
+   "start": 0.344,
+   "end": 0.5,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "mais",
+   "start": 0.512,
+   "end": 0.873,
+   "line": 1,
+   "punct": true
+  },
+  {
+   "word": "pra",
+   "start": 1.425,
+   "end": 1.569,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "fazer",
+   "start": 1.581,
+   "end": 1.882,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "meio",
+   "start": 1.894,
+   "end": 2.182,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "quilo",
+   "start": 2.194,
+   "end": 2.447,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 2.459,
+   "end": 2.555,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "mel",
+   "start": 2.567,
+   "end": 2.843,
+   "line": 1,
+   "punct": true
+  },
+  {
+   "word": "as",
+   "start": 3.308,
+   "end": 3.392,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "abelhas",
+   "start": 3.404,
+   "end": 3.861,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "visitam",
+   "start": 3.873,
+   "end": 4.293,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "cerca",
+   "start": 4.305,
+   "end": 4.678,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 4.69,
+   "end": 4.81,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "dois",
+   "start": 4.822,
+   "end": 5.195,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "milhões",
+   "start": 5.207,
+   "end": 5.652,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 5.664,
+   "end": 5.76,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "flores",
+   "start": 5.772,
+   "end": 6.289,
+   "line": 1,
+   "punct": true
+  },
+  {
+   "word": "Já",
+   "start": 6.858,
+   "end": 7.087,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "uma",
+   "start": 7.099,
+   "end": 7.207,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "abelha",
+   "start": 7.219,
+   "end": 7.496,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "sozinha",
+   "start": 7.508,
+   "end": 7.904,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "produz",
+   "start": 7.916,
+   "end": 8.433,
+   "line": 2,
+   "punct": true
+  },
+  {
+   "word": "na",
+   "start": 8.813,
+   "end": 8.994,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "vida",
+   "start": 9.006,
+   "end": 9.186,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "inteira",
+   "start": 9.198,
+   "end": 9.631,
+   "line": 2,
+   "punct": true
+  },
+  {
+   "word": "menos",
+   "start": 10.059,
+   "end": 10.383,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 10.395,
+   "end": 10.456,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "uma",
+   "start": 10.468,
+   "end": 10.6,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "colherzinha",
+   "start": 10.612,
+   "end": 11.237,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 11.249,
+   "end": 11.345,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "chá",
+   "start": 11.357,
+   "end": 11.682,
+   "line": 2,
+   "punct": true
+  }
+ ]
+}
