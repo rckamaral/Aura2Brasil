@@ -1,0 +1,1279 @@
+{
+ "duration": 61.2,
+ "shots": [
+  {
+   "line": 1,
+   "start": 0.25,
+   "end": 7.171,
+   "text": "O Zé se distraiu, engoliu o chiclete e na mesma hora lembrou do aviso de que ele ficaria sete anos grudado na barriga."
+  },
+  {
+   "line": 2,
+   "start": 7.171,
+   "end": 13.78,
+   "text": "Antes de entrar em pânico, vale acompanhar a viagem do chiclete por dentro do corpo, começando pela garganta."
+  },
+  {
+   "line": 3,
+   "start": 13.78,
+   "end": 20.284,
+   "text": "Ele desce por um tubo chamado esôfago, que empurra tudo para baixo com movimentos parecidos com os de uma minhoca."
+  },
+  {
+   "line": 4,
+   "start": 20.284,
+   "end": 25.97,
+   "text": "O estômago não consegue desmanchar a borracha do chiclete, a mesma que aguenta horas na sua boca."
+  },
+  {
+   "line": 5,
+   "start": 25.97,
+   "end": 31.854,
+   "text": "Essa goma o corpo não consegue digerir, do mesmo jeito que não digere a casca de algumas sementes."
+  },
+  {
+   "line": 6,
+   "start": 31.854,
+   "end": 38.258,
+   "text": "Mas não digerir é diferente de ficar preso: o intestino continua empurrando, e o chiclete segue viagem."
+  },
+  {
+   "line": 7,
+   "start": 38.258,
+   "end": 44.619,
+   "text": "Em poucos dias, ele sai junto com o resto, sem pedir licença e bem longe dos tais sete anos."
+  },
+  {
+   "line": 8,
+   "start": 44.619,
+   "end": 51.053,
+   "text": "O cuidado é não fazer disso um costume, porque muitos chicletes juntos podem formar um bolo e entupir o caminho."
+  },
+  {
+   "line": 9,
+   "start": 51.053,
+   "end": 61.2,
+   "text": "Já pensou quanta gente passou anos preocupada à toa? Me conta se você acreditava nessa história, e me segue pra mais curiosidades!"
+  }
+ ],
+ "words": [
+  {
+   "word": "O",
+   "start": 0.217,
+   "end": 0.338,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "Zé",
+   "start": 0.35,
+   "end": 0.542,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "se",
+   "start": 0.554,
+   "end": 0.686,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "distraiu",
+   "start": 0.698,
+   "end": 1.251,
+   "line": 1,
+   "punct": true
+  },
+  {
+   "word": "engoliu",
+   "start": 1.591,
+   "end": 1.964,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "o",
+   "start": 1.976,
+   "end": 2.0,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "chiclete",
+   "start": 2.012,
+   "end": 2.601,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "e",
+   "start": 2.613,
+   "end": 2.625,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "na",
+   "start": 2.637,
+   "end": 2.733,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "mesma",
+   "start": 2.745,
+   "end": 3.046,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "hora",
+   "start": 3.058,
+   "end": 3.262,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "lembrou",
+   "start": 3.274,
+   "end": 3.611,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "do",
+   "start": 3.623,
+   "end": 3.731,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "aviso",
+   "start": 3.743,
+   "end": 4.164,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 4.176,
+   "end": 4.272,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "que",
+   "start": 4.284,
+   "end": 4.392,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "ele",
+   "start": 4.404,
+   "end": 4.512,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "ficaria",
+   "start": 4.524,
+   "end": 4.981,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "sete",
+   "start": 4.993,
+   "end": 5.414,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "anos",
+   "start": 5.426,
+   "end": 5.654,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "grudado",
+   "start": 5.666,
+   "end": 6.099,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "na",
+   "start": 6.111,
+   "end": 6.195,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "barriga",
+   "start": 6.207,
+   "end": 6.664,
+   "line": 1,
+   "punct": true
+  },
+  {
+   "word": "Antes",
+   "start": 7.144,
+   "end": 7.48,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 7.492,
+   "end": 7.564,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "entrar",
+   "start": 7.576,
+   "end": 7.829,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "em",
+   "start": 7.841,
+   "end": 7.949,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "pânico",
+   "start": 7.961,
+   "end": 8.37,
+   "line": 2,
+   "punct": true
+  },
+  {
+   "word": "vale",
+   "start": 8.71,
+   "end": 8.963,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "acompanhar",
+   "start": 8.975,
+   "end": 9.479,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "a",
+   "start": 9.491,
+   "end": 9.539,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "viagem",
+   "start": 9.552,
+   "end": 9.984,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "do",
+   "start": 9.996,
+   "end": 10.08,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "chiclete",
+   "start": 10.092,
+   "end": 10.585,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "por",
+   "start": 10.597,
+   "end": 10.753,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "dentro",
+   "start": 10.765,
+   "end": 11.09,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "do",
+   "start": 11.102,
+   "end": 11.198,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "corpo",
+   "start": 11.21,
+   "end": 11.619,
+   "line": 2,
+   "punct": true
+  },
+  {
+   "word": "começando",
+   "start": 11.959,
+   "end": 12.5,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "pela",
+   "start": 12.512,
+   "end": 12.716,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "garganta",
+   "start": 12.729,
+   "end": 13.281,
+   "line": 2,
+   "punct": true
+  },
+  {
+   "word": "Ele",
+   "start": 13.761,
+   "end": 13.954,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "desce",
+   "start": 13.966,
+   "end": 14.218,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "por",
+   "start": 14.23,
+   "end": 14.35,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "um",
+   "start": 14.362,
+   "end": 14.47,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "tubo",
+   "start": 14.483,
+   "end": 14.711,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "chamado",
+   "start": 14.723,
+   "end": 15.132,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "esôfago",
+   "start": 15.144,
+   "end": 15.684,
+   "line": 3,
+   "punct": true
+  },
+  {
+   "word": "que",
+   "start": 16.024,
+   "end": 16.132,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "empurra",
+   "start": 16.144,
+   "end": 16.673,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "tudo",
+   "start": 16.685,
+   "end": 16.997,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "para",
+   "start": 17.009,
+   "end": 17.178,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "baixo",
+   "start": 17.19,
+   "end": 17.55,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "com",
+   "start": 17.562,
+   "end": 17.682,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "movimentos",
+   "start": 17.694,
+   "end": 18.223,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "parecidos",
+   "start": 18.235,
+   "end": 18.836,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "com",
+   "start": 18.848,
+   "end": 18.993,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "os",
+   "start": 19.005,
+   "end": 19.077,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 19.089,
+   "end": 19.161,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "uma",
+   "start": 19.173,
+   "end": 19.305,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "minhoca",
+   "start": 19.317,
+   "end": 19.774,
+   "line": 3,
+   "punct": true
+  },
+  {
+   "word": "O",
+   "start": 20.254,
+   "end": 20.375,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "estômago",
+   "start": 20.387,
+   "end": 20.879,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "não",
+   "start": 20.891,
+   "end": 21.036,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "consegue",
+   "start": 21.048,
+   "end": 21.516,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "desmanchar",
+   "start": 21.528,
+   "end": 22.033,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "a",
+   "start": 22.045,
+   "end": 22.081,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "borracha",
+   "start": 22.093,
+   "end": 22.538,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "do",
+   "start": 22.55,
+   "end": 22.61,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "chiclete",
+   "start": 22.622,
+   "end": 23.235,
+   "line": 4,
+   "punct": true
+  },
+  {
+   "word": "a",
+   "start": 23.575,
+   "end": 23.648,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "mesma",
+   "start": 23.66,
+   "end": 24.032,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "que",
+   "start": 24.044,
+   "end": 24.128,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "aguenta",
+   "start": 24.14,
+   "end": 24.501,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "horas",
+   "start": 24.513,
+   "end": 24.789,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "na",
+   "start": 24.801,
+   "end": 24.898,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "sua",
+   "start": 24.91,
+   "end": 25.102,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "boca",
+   "start": 25.114,
+   "end": 25.462,
+   "line": 4,
+   "punct": true
+  },
+  {
+   "word": "Essa",
+   "start": 25.942,
+   "end": 26.254,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "goma",
+   "start": 26.266,
+   "end": 26.47,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "o",
+   "start": 26.482,
+   "end": 26.53,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "corpo",
+   "start": 26.542,
+   "end": 26.915,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "não",
+   "start": 26.927,
+   "end": 27.083,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "consegue",
+   "start": 27.095,
+   "end": 27.552,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "digerir",
+   "start": 27.564,
+   "end": 28.009,
+   "line": 5,
+   "punct": true
+  },
+  {
+   "word": "do",
+   "start": 28.349,
+   "end": 28.506,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "mesmo",
+   "start": 28.518,
+   "end": 28.878,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "jeito",
+   "start": 28.89,
+   "end": 29.203,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "que",
+   "start": 29.215,
+   "end": 29.311,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "não",
+   "start": 29.323,
+   "end": 29.479,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "digere",
+   "start": 29.491,
+   "end": 29.84,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "a",
+   "start": 29.852,
+   "end": 29.912,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "casca",
+   "start": 29.924,
+   "end": 30.26,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 30.272,
+   "end": 30.344,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "algumas",
+   "start": 30.356,
+   "end": 30.693,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "sementes",
+   "start": 30.705,
+   "end": 31.342,
+   "line": 5,
+   "punct": true
+  },
+  {
+   "word": "Mas",
+   "start": 31.822,
+   "end": 32.098,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "não",
+   "start": 32.11,
+   "end": 32.242,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "digerir",
+   "start": 32.254,
+   "end": 32.675,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "é",
+   "start": 32.687,
+   "end": 32.735,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "diferente",
+   "start": 32.747,
+   "end": 33.18,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 33.192,
+   "end": 33.276,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "ficar",
+   "start": 33.288,
+   "end": 33.577,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "preso",
+   "start": 33.589,
+   "end": 33.985,
+   "line": 6,
+   "punct": true
+  },
+  {
+   "word": "o",
+   "start": 34.325,
+   "end": 34.397,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "intestino",
+   "start": 34.409,
+   "end": 34.914,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "continua",
+   "start": 34.926,
+   "end": 35.358,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "empurrando",
+   "start": 35.37,
+   "end": 35.935,
+   "line": 6,
+   "punct": true
+  },
+  {
+   "word": "e",
+   "start": 36.275,
+   "end": 36.371,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "o",
+   "start": 36.383,
+   "end": 36.419,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "chiclete",
+   "start": 36.431,
+   "end": 36.972,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "segue",
+   "start": 36.984,
+   "end": 37.26,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "viagem",
+   "start": 37.272,
+   "end": 37.753,
+   "line": 6,
+   "punct": true
+  },
+  {
+   "word": "Em",
+   "start": 38.233,
+   "end": 38.401,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "poucos",
+   "start": 38.413,
+   "end": 38.81,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "dias",
+   "start": 38.822,
+   "end": 39.182,
+   "line": 7,
+   "punct": true
+  },
+  {
+   "word": "ele",
+   "start": 39.522,
+   "end": 39.666,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "sai",
+   "start": 39.678,
+   "end": 39.894,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "junto",
+   "start": 39.906,
+   "end": 40.243,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "com",
+   "start": 40.255,
+   "end": 40.423,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "o",
+   "start": 40.435,
+   "end": 40.459,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "resto",
+   "start": 40.471,
+   "end": 40.868,
+   "line": 7,
+   "punct": true
+  },
+  {
+   "word": "sem",
+   "start": 41.208,
+   "end": 41.401,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "pedir",
+   "start": 41.413,
+   "end": 41.677,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "licença",
+   "start": 41.689,
+   "end": 42.194,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "e",
+   "start": 42.206,
+   "end": 42.23,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "bem",
+   "start": 42.242,
+   "end": 42.446,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "longe",
+   "start": 42.458,
+   "end": 42.819,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "dos",
+   "start": 42.831,
+   "end": 43.071,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "tais",
+   "start": 43.083,
+   "end": 43.324,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "sete",
+   "start": 43.336,
+   "end": 43.696,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "anos",
+   "start": 43.708,
+   "end": 44.105,
+   "line": 7,
+   "punct": true
+  },
+  {
+   "word": "O",
+   "start": 44.585,
+   "end": 44.681,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "cuidado",
+   "start": 44.693,
+   "end": 45.198,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "é",
+   "start": 45.21,
+   "end": 45.246,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "não",
+   "start": 45.258,
+   "end": 45.402,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "fazer",
+   "start": 45.414,
+   "end": 45.751,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "disso",
+   "start": 45.763,
+   "end": 46.051,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "um",
+   "start": 46.064,
+   "end": 46.112,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "costume",
+   "start": 46.124,
+   "end": 46.604,
+   "line": 8,
+   "punct": true
+  },
+  {
+   "word": "porque",
+   "start": 46.944,
+   "end": 47.232,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "muitos",
+   "start": 47.244,
+   "end": 47.689,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "chicletes",
+   "start": 47.701,
+   "end": 48.194,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "juntos",
+   "start": 48.206,
+   "end": 48.566,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "podem",
+   "start": 48.578,
+   "end": 48.819,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "formar",
+   "start": 48.831,
+   "end": 49.167,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "um",
+   "start": 49.179,
+   "end": 49.3,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "bolo",
+   "start": 49.312,
+   "end": 49.66,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "e",
+   "start": 49.672,
+   "end": 49.684,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "entupir",
+   "start": 49.696,
+   "end": 50.081,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "o",
+   "start": 50.093,
+   "end": 50.129,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "caminho",
+   "start": 50.141,
+   "end": 50.55,
+   "line": 8,
+   "punct": true
+  },
+  {
+   "word": "Já",
+   "start": 51.03,
+   "end": 51.21,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "pensou",
+   "start": 51.222,
+   "end": 51.655,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "quanta",
+   "start": 51.667,
+   "end": 51.967,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "gente",
+   "start": 51.979,
+   "end": 52.244,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "passou",
+   "start": 52.256,
+   "end": 52.652,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "anos",
+   "start": 52.664,
+   "end": 52.929,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "preocupada",
+   "start": 52.941,
+   "end": 53.494,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "à",
+   "start": 53.506,
+   "end": 53.53,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "toa",
+   "start": 53.542,
+   "end": 53.926,
+   "line": 9,
+   "punct": true
+  },
+  {
+   "word": "Me",
+   "start": 54.266,
+   "end": 54.446,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "conta",
+   "start": 54.458,
+   "end": 54.819,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "se",
+   "start": 54.831,
+   "end": 54.939,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "você",
+   "start": 54.951,
+   "end": 55.191,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "acreditava",
+   "start": 55.203,
+   "end": 55.816,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "nessa",
+   "start": 55.828,
+   "end": 56.045,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "história",
+   "start": 56.057,
+   "end": 56.477,
+   "line": 9,
+   "punct": true
+  },
+  {
+   "word": "e",
+   "start": 56.817,
+   "end": 56.901,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "me",
+   "start": 56.913,
+   "end": 57.021,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "segue",
+   "start": 57.033,
+   "end": 57.382,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "pra",
+   "start": 57.394,
+   "end": 57.538,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "mais",
+   "start": 57.55,
+   "end": 57.874,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "curiosidades",
+   "start": 57.886,
+   "end": 58.86,
+   "line": 9,
+   "punct": true
+  }
+ ]
+}

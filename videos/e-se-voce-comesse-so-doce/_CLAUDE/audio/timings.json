@@ -1,0 +1,1447 @@
+{
+ "duration": 71.035,
+ "shots": [
+  {
+   "line": 1,
+   "start": 0.25,
+   "end": 8.008,
+   "text": "O Zé realizou o sonho de criança: brigadeiro no café da manhã, sorvete no almoço e bolo no jantar, todos os dias."
+  },
+  {
+   "line": 2,
+   "start": 8.008,
+   "end": 14.737,
+   "text": "Nos primeiros minutos é só alegria, porque o açúcar ativa no cérebro as áreas ligadas à sensação de recompensa."
+  },
+  {
+   "line": 3,
+   "start": 14.737,
+   "end": 21.453,
+   "text": "Só que a energia vem rápido e vai embora rápido, e logo ele sente fome de novo, mesmo tendo comido muito."
+  },
+  {
+   "line": 4,
+   "start": 21.453,
+   "end": 28.556,
+   "text": "Depois de alguns dias, falta quase tudo o que o corpo precisa, como proteína, fibra e várias vitaminas."
+  },
+  {
+   "line": 5,
+   "start": 28.556,
+   "end": 34.127,
+   "text": "Sem fibra, a barriga começa a reclamar, e ir ao banheiro pode virar uma missão complicada."
+  },
+  {
+   "line": 6,
+   "start": 34.127,
+   "end": 49.438,
+   "text": "Na boca, as bactérias transformam o açúcar em ácido, que vai atacando o esmalte dos dentes e abrindo caminho para a cárie. O corpo também teria que trabalhar dobrado para dar conta de tanto açúcar, e o pâncreas, que produz a insulina, não teria descanso."
+  },
+  {
+   "line": 7,
+   "start": 49.438,
+   "end": 56.133,
+   "text": "No fim do mês, o Zé estaria cansado, irritado e sonhando com um prato de arroz, feijão e salada."
+  },
+  {
+   "line": 8,
+   "start": 56.133,
+   "end": 63.261,
+   "text": "Ninguém deve tentar isso em casa, porque açúcar demais faz mal de verdade, principalmente para quem tem diabetes."
+  },
+  {
+   "line": 9,
+   "start": 63.261,
+   "end": 71.035,
+   "text": "Já pensou enjoar de brigadeiro para sempre? Me conta qual doce você comeria primeiro, e me segue pra mais curiosidades!"
+  }
+ ],
+ "words": [
+  {
+   "word": "O",
+   "start": 0.217,
+   "end": 0.337,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "Zé",
+   "start": 0.349,
+   "end": 0.53,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "realizou",
+   "start": 0.542,
+   "end": 1.046,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "o",
+   "start": 1.058,
+   "end": 1.094,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "sonho",
+   "start": 1.106,
+   "end": 1.431,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 1.443,
+   "end": 1.539,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "criança",
+   "start": 1.551,
+   "end": 2.056,
+   "line": 1,
+   "punct": true
+  },
+  {
+   "word": "brigadeiro",
+   "start": 2.396,
+   "end": 2.949,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "no",
+   "start": 2.961,
+   "end": 3.045,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "café",
+   "start": 3.057,
+   "end": 3.382,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "da",
+   "start": 3.394,
+   "end": 3.478,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "manhã",
+   "start": 3.49,
+   "end": 3.815,
+   "line": 1,
+   "punct": true
+  },
+  {
+   "word": "sorvete",
+   "start": 4.155,
+   "end": 4.672,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "no",
+   "start": 4.684,
+   "end": 4.744,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "almoço",
+   "start": 4.756,
+   "end": 5.189,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "e",
+   "start": 5.201,
+   "end": 5.237,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "bolo",
+   "start": 5.249,
+   "end": 5.609,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "no",
+   "start": 5.621,
+   "end": 5.706,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "jantar",
+   "start": 5.718,
+   "end": 6.21,
+   "line": 1,
+   "punct": true
+  },
+  {
+   "word": "todos",
+   "start": 6.55,
+   "end": 6.862,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "os",
+   "start": 6.874,
+   "end": 7.054,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "dias",
+   "start": 7.067,
+   "end": 7.499,
+   "line": 1,
+   "punct": true
+  },
+  {
+   "word": "Nos",
+   "start": 7.979,
+   "end": 8.219,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "primeiros",
+   "start": 8.231,
+   "end": 8.628,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "minutos",
+   "start": 8.64,
+   "end": 9.036,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "é",
+   "start": 9.048,
+   "end": 9.156,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "só",
+   "start": 9.168,
+   "end": 9.361,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "alegria",
+   "start": 9.373,
+   "end": 9.841,
+   "line": 2,
+   "punct": true
+  },
+  {
+   "word": "porque",
+   "start": 10.181,
+   "end": 10.481,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "o",
+   "start": 10.493,
+   "end": 10.542,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "açúcar",
+   "start": 10.554,
+   "end": 10.986,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "ativa",
+   "start": 10.998,
+   "end": 11.383,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "no",
+   "start": 11.395,
+   "end": 11.479,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "cérebro",
+   "start": 11.491,
+   "end": 11.888,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "as",
+   "start": 11.9,
+   "end": 11.948,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "áreas",
+   "start": 11.96,
+   "end": 12.248,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "ligadas",
+   "start": 12.26,
+   "end": 12.717,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "à",
+   "start": 12.729,
+   "end": 12.825,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "sensação",
+   "start": 12.837,
+   "end": 13.426,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 13.438,
+   "end": 13.522,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "recompensa",
+   "start": 13.534,
+   "end": 14.219,
+   "line": 2,
+   "punct": true
+  },
+  {
+   "word": "Só",
+   "start": 14.699,
+   "end": 14.987,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "que",
+   "start": 14.999,
+   "end": 15.071,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "a",
+   "start": 15.083,
+   "end": 15.107,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "energia",
+   "start": 15.119,
+   "end": 15.564,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "vem",
+   "start": 15.576,
+   "end": 15.744,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "rápido",
+   "start": 15.756,
+   "end": 16.165,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "e",
+   "start": 16.177,
+   "end": 16.225,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "vai",
+   "start": 16.237,
+   "end": 16.381,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "embora",
+   "start": 16.393,
+   "end": 16.718,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "rápido",
+   "start": 16.73,
+   "end": 17.199,
+   "line": 3,
+   "punct": true
+  },
+  {
+   "word": "e",
+   "start": 17.539,
+   "end": 17.647,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "logo",
+   "start": 17.659,
+   "end": 17.996,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "ele",
+   "start": 18.008,
+   "end": 18.128,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "sente",
+   "start": 18.14,
+   "end": 18.441,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "fome",
+   "start": 18.453,
+   "end": 18.741,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 18.753,
+   "end": 18.861,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "novo",
+   "start": 18.873,
+   "end": 19.21,
+   "line": 3,
+   "punct": true
+  },
+  {
+   "word": "mesmo",
+   "start": 19.55,
+   "end": 19.935,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "tendo",
+   "start": 19.947,
+   "end": 20.187,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "comido",
+   "start": 20.199,
+   "end": 20.56,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "muito",
+   "start": 20.572,
+   "end": 20.945,
+   "line": 3,
+   "punct": true
+  },
+  {
+   "word": "Depois",
+   "start": 21.425,
+   "end": 21.918,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 21.93,
+   "end": 21.978,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "alguns",
+   "start": 21.99,
+   "end": 22.29,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "dias",
+   "start": 22.302,
+   "end": 22.687,
+   "line": 4,
+   "punct": true
+  },
+  {
+   "word": "falta",
+   "start": 23.027,
+   "end": 23.364,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "quase",
+   "start": 23.376,
+   "end": 23.76,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "tudo",
+   "start": 23.772,
+   "end": 24.061,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "o",
+   "start": 24.073,
+   "end": 24.097,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "que",
+   "start": 24.109,
+   "end": 24.193,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "o",
+   "start": 24.205,
+   "end": 24.253,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "corpo",
+   "start": 24.265,
+   "end": 24.614,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "precisa",
+   "start": 24.626,
+   "end": 25.131,
+   "line": 4,
+   "punct": true
+  },
+  {
+   "word": "como",
+   "start": 25.471,
+   "end": 25.723,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "proteína",
+   "start": 25.735,
+   "end": 26.24,
+   "line": 4,
+   "punct": true
+  },
+  {
+   "word": "fibra",
+   "start": 26.58,
+   "end": 26.88,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "e",
+   "start": 26.892,
+   "end": 26.952,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "várias",
+   "start": 26.964,
+   "end": 27.301,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "vitaminas",
+   "start": 27.313,
+   "end": 28.034,
+   "line": 4,
+   "punct": true
+  },
+  {
+   "word": "Sem",
+   "start": 28.514,
+   "end": 28.814,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "fibra",
+   "start": 28.826,
+   "end": 29.199,
+   "line": 5,
+   "punct": true
+  },
+  {
+   "word": "a",
+   "start": 29.539,
+   "end": 29.599,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "barriga",
+   "start": 29.611,
+   "end": 29.996,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "começa",
+   "start": 30.008,
+   "end": 30.417,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "a",
+   "start": 30.429,
+   "end": 30.441,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "reclamar",
+   "start": 30.453,
+   "end": 30.946,
+   "line": 5,
+   "punct": true
+  },
+  {
+   "word": "e",
+   "start": 31.286,
+   "end": 31.382,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "ir",
+   "start": 31.394,
+   "end": 31.491,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "ao",
+   "start": 31.503,
+   "end": 31.575,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "banheiro",
+   "start": 31.587,
+   "end": 31.959,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "pode",
+   "start": 31.971,
+   "end": 32.212,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "virar",
+   "start": 32.224,
+   "end": 32.5,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "uma",
+   "start": 32.512,
+   "end": 32.632,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "missão",
+   "start": 32.644,
+   "end": 32.969,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "complicada",
+   "start": 32.981,
+   "end": 33.618,
+   "line": 5,
+   "punct": true
+  },
+  {
+   "word": "Na",
+   "start": 34.098,
+   "end": 34.278,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "boca",
+   "start": 34.29,
+   "end": 34.699,
+   "line": 6,
+   "punct": true
+  },
+  {
+   "word": "as",
+   "start": 35.039,
+   "end": 35.159,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "bactérias",
+   "start": 35.171,
+   "end": 35.748,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "transformam",
+   "start": 35.76,
+   "end": 36.349,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "o",
+   "start": 36.361,
+   "end": 36.397,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "açúcar",
+   "start": 36.409,
+   "end": 36.854,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "em",
+   "start": 36.866,
+   "end": 36.974,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "ácido",
+   "start": 36.986,
+   "end": 37.383,
+   "line": 6,
+   "punct": true
+  },
+  {
+   "word": "que",
+   "start": 37.723,
+   "end": 37.855,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "vai",
+   "start": 37.867,
+   "end": 37.963,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "atacando",
+   "start": 37.976,
+   "end": 38.456,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "o",
+   "start": 38.468,
+   "end": 38.492,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "esmalte",
+   "start": 38.504,
+   "end": 38.949,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "dos",
+   "start": 38.961,
+   "end": 39.141,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "dentes",
+   "start": 39.153,
+   "end": 39.49,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "e",
+   "start": 39.502,
+   "end": 39.586,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "abrindo",
+   "start": 39.598,
+   "end": 39.947,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "caminho",
+   "start": 39.959,
+   "end": 40.367,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "para",
+   "start": 40.379,
+   "end": 40.536,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "a",
+   "start": 40.548,
+   "end": 40.584,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "cárie",
+   "start": 40.596,
+   "end": 40.932,
+   "line": 6,
+   "punct": true
+  },
+  {
+   "word": "O",
+   "start": 41.272,
+   "end": 41.404,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "corpo",
+   "start": 41.416,
+   "end": 41.8,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "também",
+   "start": 41.813,
+   "end": 42.101,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "teria",
+   "start": 42.113,
+   "end": 42.389,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "que",
+   "start": 42.401,
+   "end": 42.498,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "trabalhar",
+   "start": 42.51,
+   "end": 42.906,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "dobrado",
+   "start": 42.918,
+   "end": 43.399,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "para",
+   "start": 43.411,
+   "end": 43.591,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "dar",
+   "start": 43.603,
+   "end": 43.76,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "conta",
+   "start": 43.772,
+   "end": 44.12,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 44.132,
+   "end": 44.264,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "tanto",
+   "start": 44.276,
+   "end": 44.517,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "açúcar",
+   "start": 44.529,
+   "end": 44.998,
+   "line": 6,
+   "punct": true
+  },
+  {
+   "word": "e",
+   "start": 45.338,
+   "end": 45.41,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "o",
+   "start": 45.422,
+   "end": 45.494,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "pâncreas",
+   "start": 45.506,
+   "end": 46.023,
+   "line": 6,
+   "punct": true
+  },
+  {
+   "word": "que",
+   "start": 46.363,
+   "end": 46.496,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "produz",
+   "start": 46.508,
+   "end": 46.88,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "a",
+   "start": 46.892,
+   "end": 46.976,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "insulina",
+   "start": 46.988,
+   "end": 47.505,
+   "line": 6,
+   "punct": true
+  },
+  {
+   "word": "não",
+   "start": 47.845,
+   "end": 48.061,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "teria",
+   "start": 48.073,
+   "end": 48.337,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "descanso",
+   "start": 48.35,
+   "end": 48.938,
+   "line": 6,
+   "punct": true
+  },
+  {
+   "word": "No",
+   "start": 49.418,
+   "end": 49.574,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "fim",
+   "start": 49.586,
+   "end": 49.802,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "do",
+   "start": 49.814,
+   "end": 49.947,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "mês",
+   "start": 49.959,
+   "end": 50.331,
+   "line": 7,
+   "punct": true
+  },
+  {
+   "word": "o",
+   "start": 50.671,
+   "end": 50.719,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "Zé",
+   "start": 50.731,
+   "end": 50.839,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "estaria",
+   "start": 50.851,
+   "end": 51.188,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "cansado",
+   "start": 51.2,
+   "end": 51.801,
+   "line": 7,
+   "punct": true
+  },
+  {
+   "word": "irritado",
+   "start": 52.141,
+   "end": 52.646,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "e",
+   "start": 52.658,
+   "end": 52.682,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "sonhando",
+   "start": 52.694,
+   "end": 53.151,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "com",
+   "start": 53.163,
+   "end": 53.295,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "um",
+   "start": 53.307,
+   "end": 53.391,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "prato",
+   "start": 53.403,
+   "end": 53.716,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 53.728,
+   "end": 53.812,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "arroz",
+   "start": 53.824,
+   "end": 54.244,
+   "line": 7,
+   "punct": true
+  },
+  {
+   "word": "feijão",
+   "start": 54.584,
+   "end": 55.052,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "e",
+   "start": 55.064,
+   "end": 55.113,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "salada",
+   "start": 55.125,
+   "end": 55.629,
+   "line": 7,
+   "punct": true
+  },
+  {
+   "word": "Ninguém",
+   "start": 56.109,
+   "end": 56.565,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "deve",
+   "start": 56.577,
+   "end": 56.794,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "tentar",
+   "start": 56.806,
+   "end": 57.154,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "isso",
+   "start": 57.166,
+   "end": 57.419,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "em",
+   "start": 57.431,
+   "end": 57.515,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "casa",
+   "start": 57.527,
+   "end": 57.864,
+   "line": 8,
+   "punct": true
+  },
+  {
+   "word": "porque",
+   "start": 58.204,
+   "end": 58.48,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "açúcar",
+   "start": 58.492,
+   "end": 58.973,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "demais",
+   "start": 58.985,
+   "end": 59.346,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "faz",
+   "start": 59.358,
+   "end": 59.598,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "mal",
+   "start": 59.61,
+   "end": 59.802,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 59.815,
+   "end": 59.887,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "verdade",
+   "start": 59.899,
+   "end": 60.415,
+   "line": 8,
+   "punct": true
+  },
+  {
+   "word": "principalmente",
+   "start": 60.755,
+   "end": 61.524,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "para",
+   "start": 61.536,
+   "end": 61.692,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "quem",
+   "start": 61.704,
+   "end": 61.897,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "tem",
+   "start": 61.909,
+   "end": 62.053,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "diabetes",
+   "start": 62.065,
+   "end": 62.762,
+   "line": 8,
+   "punct": true
+  },
+  {
+   "word": "Já",
+   "start": 63.242,
+   "end": 63.41,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "pensou",
+   "start": 63.422,
+   "end": 63.843,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "enjoar",
+   "start": 63.855,
+   "end": 64.3,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 64.312,
+   "end": 64.396,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "brigadeiro",
+   "start": 64.408,
+   "end": 64.913,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "para",
+   "start": 64.925,
+   "end": 65.117,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "sempre",
+   "start": 65.129,
+   "end": 65.574,
+   "line": 9,
+   "punct": true
+  },
+  {
+   "word": "Me",
+   "start": 65.914,
+   "end": 66.094,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "conta",
+   "start": 66.106,
+   "end": 66.455,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "qual",
+   "start": 66.467,
+   "end": 66.683,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "doce",
+   "start": 66.695,
+   "end": 67.008,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "você",
+   "start": 67.02,
+   "end": 67.272,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "comeria",
+   "start": 67.284,
+   "end": 67.633,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "primeiro",
+   "start": 67.645,
+   "end": 68.077,
+   "line": 9,
+   "punct": true
+  },
+  {
+   "word": "e",
+   "start": 68.417,
+   "end": 68.489,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "me",
+   "start": 68.501,
+   "end": 68.609,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "segue",
+   "start": 68.621,
+   "end": 68.994,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "pra",
+   "start": 69.006,
+   "end": 69.15,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "mais",
+   "start": 69.162,
+   "end": 69.487,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "curiosidades",
+   "start": 69.499,
+   "end": 70.472,
+   "line": 9,
+   "punct": true
+  }
+ ]
+}

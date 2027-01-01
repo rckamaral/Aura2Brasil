@@ -1,0 +1,1279 @@
+{
+ "duration": 61.54,
+ "shots": [
+  {
+   "line": 1,
+   "start": 0.25,
+   "end": 6.594,
+   "text": "O Zé saiu para caminhar num dia quente e esqueceu a garrafa em casa. O que acontece se ele não beber nada?"
+  },
+  {
+   "line": 2,
+   "start": 6.594,
+   "end": 13.465,
+   "text": "O corpo perde água o tempo todo, pelo xixi, pelo suor e até pela respiração, e precisa repor."
+  },
+  {
+   "line": 3,
+   "start": 13.465,
+   "end": 20.056,
+   "text": "O primeiro aviso é a sede, junto com a boca seca. Esse é o corpo pedindo água antes que a situação piore."
+  },
+  {
+   "line": 4,
+   "start": 20.056,
+   "end": 25.93,
+   "text": "Depois, o xixi fica mais escuro e aparece menos, porque os rins tentam segurar cada gota."
+  },
+  {
+   "line": 5,
+   "start": 25.93,
+   "end": 32.175,
+   "text": "Se continuar, vêm dor de cabeça, cansaço e tontura, principalmente na hora de levantar."
+  },
+  {
+   "line": 6,
+   "start": 32.175,
+   "end": 39.538,
+   "text": "Em casos graves, a pessoa fica confusa, o coração dispara, e ela precisa de atendimento médico com urgência."
+  },
+  {
+   "line": 7,
+   "start": 39.538,
+   "end": 47.061,
+   "text": "Em geral, se estima que uma pessoa aguente poucos dias sem água, e bem menos no calor forte. Não dá para testar."
+  },
+  {
+   "line": 8,
+   "start": 47.061,
+   "end": 52.659,
+   "text": "Crianças e idosos desidratam mais rápido, então vale oferecer água mesmo quando eles não pedem."
+  },
+  {
+   "line": 9,
+   "start": 52.659,
+   "end": 61.54,
+   "text": "Já pensou quanta coisa no seu corpo depende de um copo de água? Vai lá beber o seu, depois me conta, e me segue pra mais curiosidades!"
+  }
+ ],
+ "words": [
+  {
+   "word": "O",
+   "start": 0.217,
+   "end": 0.325,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "Zé",
+   "start": 0.337,
+   "end": 0.505,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "saiu",
+   "start": 0.517,
+   "end": 0.842,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "para",
+   "start": 0.854,
+   "end": 1.034,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "caminhar",
+   "start": 1.046,
+   "end": 1.503,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "num",
+   "start": 1.515,
+   "end": 1.683,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "dia",
+   "start": 1.695,
+   "end": 1.947,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "quente",
+   "start": 1.959,
+   "end": 2.284,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "e",
+   "start": 2.296,
+   "end": 2.32,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "esqueceu",
+   "start": 2.332,
+   "end": 2.753,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "a",
+   "start": 2.765,
+   "end": 2.825,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "garrafa",
+   "start": 2.837,
+   "end": 3.269,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "em",
+   "start": 3.281,
+   "end": 3.354,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "casa",
+   "start": 3.366,
+   "end": 3.726,
+   "line": 1,
+   "punct": true
+  },
+  {
+   "word": "O",
+   "start": 4.066,
+   "end": 4.174,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "que",
+   "start": 4.186,
+   "end": 4.282,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "acontece",
+   "start": 4.294,
+   "end": 4.919,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "se",
+   "start": 4.931,
+   "end": 5.075,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "ele",
+   "start": 5.087,
+   "end": 5.219,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "não",
+   "start": 5.231,
+   "end": 5.364,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "beber",
+   "start": 5.376,
+   "end": 5.676,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "nada",
+   "start": 5.688,
+   "end": 6.085,
+   "line": 1,
+   "punct": true
+  },
+  {
+   "word": "O",
+   "start": 6.565,
+   "end": 6.686,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "corpo",
+   "start": 6.698,
+   "end": 7.094,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "perde",
+   "start": 7.106,
+   "end": 7.443,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "água",
+   "start": 7.455,
+   "end": 7.695,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "o",
+   "start": 7.707,
+   "end": 7.767,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "tempo",
+   "start": 7.779,
+   "end": 8.104,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "todo",
+   "start": 8.116,
+   "end": 8.428,
+   "line": 2,
+   "punct": true
+  },
+  {
+   "word": "pelo",
+   "start": 8.768,
+   "end": 8.96,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "xixi",
+   "start": 8.972,
+   "end": 9.513,
+   "line": 2,
+   "punct": true
+  },
+  {
+   "word": "pelo",
+   "start": 9.853,
+   "end": 10.058,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "suor",
+   "start": 10.07,
+   "end": 10.466,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "e",
+   "start": 10.478,
+   "end": 10.538,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "até",
+   "start": 10.55,
+   "end": 10.791,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "pela",
+   "start": 10.803,
+   "end": 10.995,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "respiração",
+   "start": 11.007,
+   "end": 11.68,
+   "line": 2,
+   "punct": true
+  },
+  {
+   "word": "e",
+   "start": 12.02,
+   "end": 12.104,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "precisa",
+   "start": 12.116,
+   "end": 12.573,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "repor",
+   "start": 12.585,
+   "end": 12.969,
+   "line": 2,
+   "punct": true
+  },
+  {
+   "word": "O",
+   "start": 13.449,
+   "end": 13.569,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "primeiro",
+   "start": 13.581,
+   "end": 13.881,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "aviso",
+   "start": 13.893,
+   "end": 14.266,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "é",
+   "start": 14.278,
+   "end": 14.35,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "a",
+   "start": 14.362,
+   "end": 14.398,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "sede",
+   "start": 14.41,
+   "end": 14.795,
+   "line": 3,
+   "punct": true
+  },
+  {
+   "word": "junto",
+   "start": 15.135,
+   "end": 15.46,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "com",
+   "start": 15.472,
+   "end": 15.616,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "a",
+   "start": 15.628,
+   "end": 15.664,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "boca",
+   "start": 15.676,
+   "end": 15.964,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "seca",
+   "start": 15.977,
+   "end": 16.349,
+   "line": 3,
+   "punct": true
+  },
+  {
+   "word": "Esse",
+   "start": 16.689,
+   "end": 16.965,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "é",
+   "start": 16.977,
+   "end": 17.013,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "o",
+   "start": 17.025,
+   "end": 17.085,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "corpo",
+   "start": 17.097,
+   "end": 17.446,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "pedindo",
+   "start": 17.458,
+   "end": 17.818,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "água",
+   "start": 17.83,
+   "end": 18.107,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "antes",
+   "start": 18.119,
+   "end": 18.503,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "que",
+   "start": 18.515,
+   "end": 18.576,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "a",
+   "start": 18.588,
+   "end": 18.624,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "situação",
+   "start": 18.636,
+   "end": 19.152,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "piore",
+   "start": 19.164,
+   "end": 19.549,
+   "line": 3,
+   "punct": true
+  },
+  {
+   "word": "Depois",
+   "start": 20.029,
+   "end": 20.581,
+   "line": 4,
+   "punct": true
+  },
+  {
+   "word": "o",
+   "start": 20.921,
+   "end": 20.957,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "xixi",
+   "start": 20.969,
+   "end": 21.293,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "fica",
+   "start": 21.305,
+   "end": 21.534,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "mais",
+   "start": 21.546,
+   "end": 21.726,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "escuro",
+   "start": 21.738,
+   "end": 22.183,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "e",
+   "start": 22.195,
+   "end": 22.231,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "aparece",
+   "start": 22.243,
+   "end": 22.664,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "menos",
+   "start": 22.676,
+   "end": 23.06,
+   "line": 4,
+   "punct": true
+  },
+  {
+   "word": "porque",
+   "start": 23.4,
+   "end": 23.7,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "os",
+   "start": 23.712,
+   "end": 23.82,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "rins",
+   "start": 23.832,
+   "end": 24.061,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "tentam",
+   "start": 24.073,
+   "end": 24.337,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "segurar",
+   "start": 24.349,
+   "end": 24.782,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "cada",
+   "start": 24.794,
+   "end": 25.058,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "gota",
+   "start": 25.07,
+   "end": 25.407,
+   "line": 4,
+   "punct": true
+  },
+  {
+   "word": "Se",
+   "start": 25.887,
+   "end": 26.104,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "continuar",
+   "start": 26.116,
+   "end": 26.68,
+   "line": 5,
+   "punct": true
+  },
+  {
+   "word": "vêm",
+   "start": 27.02,
+   "end": 27.248,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "dor",
+   "start": 27.26,
+   "end": 27.513,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 27.525,
+   "end": 27.621,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "cabeça",
+   "start": 27.633,
+   "end": 28.138,
+   "line": 5,
+   "punct": true
+  },
+  {
+   "word": "cansaço",
+   "start": 28.478,
+   "end": 29.103,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "e",
+   "start": 29.115,
+   "end": 29.151,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "tontura",
+   "start": 29.163,
+   "end": 29.644,
+   "line": 5,
+   "punct": true
+  },
+  {
+   "word": "principalmente",
+   "start": 29.984,
+   "end": 30.717,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "na",
+   "start": 30.729,
+   "end": 30.862,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "hora",
+   "start": 30.874,
+   "end": 31.066,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 31.078,
+   "end": 31.15,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "levantar",
+   "start": 31.162,
+   "end": 31.667,
+   "line": 5,
+   "punct": true
+  },
+  {
+   "word": "Em",
+   "start": 32.147,
+   "end": 32.291,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "casos",
+   "start": 32.303,
+   "end": 32.651,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "graves",
+   "start": 32.663,
+   "end": 33.168,
+   "line": 6,
+   "punct": true
+  },
+  {
+   "word": "a",
+   "start": 33.508,
+   "end": 33.581,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "pessoa",
+   "start": 33.593,
+   "end": 33.965,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "fica",
+   "start": 33.977,
+   "end": 34.206,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "confusa",
+   "start": 34.218,
+   "end": 34.759,
+   "line": 6,
+   "punct": true
+  },
+  {
+   "word": "o",
+   "start": 35.099,
+   "end": 35.159,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "coração",
+   "start": 35.171,
+   "end": 35.628,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "dispara",
+   "start": 35.64,
+   "end": 36.133,
+   "line": 6,
+   "punct": true
+  },
+  {
+   "word": "e",
+   "start": 36.473,
+   "end": 36.533,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "ela",
+   "start": 36.545,
+   "end": 36.75,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "precisa",
+   "start": 36.762,
+   "end": 37.17,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 37.182,
+   "end": 37.242,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "atendimento",
+   "start": 37.254,
+   "end": 37.855,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "médico",
+   "start": 37.867,
+   "end": 38.3,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "com",
+   "start": 38.312,
+   "end": 38.492,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "urgência",
+   "start": 38.504,
+   "end": 39.033,
+   "line": 6,
+   "punct": true
+  },
+  {
+   "word": "Em",
+   "start": 39.513,
+   "end": 39.633,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "geral",
+   "start": 39.645,
+   "end": 40.03,
+   "line": 7,
+   "punct": true
+  },
+  {
+   "word": "se",
+   "start": 40.37,
+   "end": 40.478,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "estima",
+   "start": 40.49,
+   "end": 40.874,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "que",
+   "start": 40.886,
+   "end": 41.007,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "uma",
+   "start": 41.019,
+   "end": 41.163,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "pessoa",
+   "start": 41.175,
+   "end": 41.572,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "aguente",
+   "start": 41.584,
+   "end": 41.908,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "poucos",
+   "start": 41.92,
+   "end": 42.269,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "dias",
+   "start": 42.281,
+   "end": 42.569,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "sem",
+   "start": 42.581,
+   "end": 42.797,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "água",
+   "start": 42.809,
+   "end": 43.098,
+   "line": 7,
+   "punct": true
+  },
+  {
+   "word": "e",
+   "start": 43.438,
+   "end": 43.535,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "bem",
+   "start": 43.547,
+   "end": 43.799,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "menos",
+   "start": 43.811,
+   "end": 44.184,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "no",
+   "start": 44.196,
+   "end": 44.28,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "calor",
+   "start": 44.292,
+   "end": 44.652,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "forte",
+   "start": 44.664,
+   "end": 45.133,
+   "line": 7,
+   "punct": true
+  },
+  {
+   "word": "Não",
+   "start": 45.473,
+   "end": 45.737,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "dá",
+   "start": 45.749,
+   "end": 45.905,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "para",
+   "start": 45.917,
+   "end": 46.122,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "testar",
+   "start": 46.134,
+   "end": 46.542,
+   "line": 7,
+   "punct": true
+  },
+  {
+   "word": "Crianças",
+   "start": 47.022,
+   "end": 47.539,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "e",
+   "start": 47.551,
+   "end": 47.647,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "idosos",
+   "start": 47.659,
+   "end": 48.092,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "desidratam",
+   "start": 48.104,
+   "end": 48.573,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "mais",
+   "start": 48.585,
+   "end": 48.765,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "rápido",
+   "start": 48.777,
+   "end": 49.21,
+   "line": 8,
+   "punct": true
+  },
+  {
+   "word": "então",
+   "start": 49.55,
+   "end": 49.887,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "vale",
+   "start": 49.899,
+   "end": 50.115,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "oferecer",
+   "start": 50.127,
+   "end": 50.536,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "água",
+   "start": 50.548,
+   "end": 50.812,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "mesmo",
+   "start": 50.824,
+   "end": 51.209,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "quando",
+   "start": 51.221,
+   "end": 51.425,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "eles",
+   "start": 51.437,
+   "end": 51.593,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "não",
+   "start": 51.605,
+   "end": 51.798,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "pedem",
+   "start": 51.81,
+   "end": 52.158,
+   "line": 8,
+   "punct": true
+  },
+  {
+   "word": "Já",
+   "start": 52.638,
+   "end": 52.818,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "pensou",
+   "start": 52.83,
+   "end": 53.251,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "quanta",
+   "start": 53.263,
+   "end": 53.551,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "coisa",
+   "start": 53.563,
+   "end": 53.888,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "no",
+   "start": 53.9,
+   "end": 53.996,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "seu",
+   "start": 54.008,
+   "end": 54.188,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "corpo",
+   "start": 54.2,
+   "end": 54.561,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "depende",
+   "start": 54.573,
+   "end": 54.994,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 55.006,
+   "end": 55.066,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "um",
+   "start": 55.078,
+   "end": 55.162,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "copo",
+   "start": 55.174,
+   "end": 55.474,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 55.486,
+   "end": 55.583,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "água",
+   "start": 55.595,
+   "end": 55.955,
+   "line": 9,
+   "punct": true
+  },
+  {
+   "word": "Vai",
+   "start": 56.295,
+   "end": 56.535,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "lá",
+   "start": 56.547,
+   "end": 56.679,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "beber",
+   "start": 56.691,
+   "end": 57.016,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "o",
+   "start": 57.028,
+   "end": 57.064,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "seu",
+   "start": 57.076,
+   "end": 57.388,
+   "line": 9,
+   "punct": true
+  },
+  {
+   "word": "depois",
+   "start": 57.728,
+   "end": 58.076,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "me",
+   "start": 58.088,
+   "end": 58.208,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "conta",
+   "start": 58.22,
+   "end": 58.605,
+   "line": 9,
+   "punct": true
+  },
+  {
+   "word": "e",
+   "start": 58.945,
+   "end": 59.041,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "me",
+   "start": 59.053,
+   "end": 59.161,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "segue",
+   "start": 59.173,
+   "end": 59.546,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "pra",
+   "start": 59.558,
+   "end": 59.702,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "mais",
+   "start": 59.714,
+   "end": 60.038,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "curiosidades",
+   "start": 60.05,
+   "end": 60.988,
+   "line": 9,
+   "punct": true
+  }
+ ]
+}

@@ -94,6 +94,7 @@ def main():
         grande = skia.Surface(1080, 1920); c = grande.getCanvas(); c.scale(1.5, 1.5); CAPA(c)
         grande.makeImageSnapshot().save(sys.argv[3], skia.kPNG); return
     if sys.argv[2:3] == ['quadros']:
+        if sys.argv[3:4] == ['planos']: sys.argv[3:] = [str(a+((SCENES[i+1][0] if i+1 < len(SCENES) else FIM)-a)*.75) for i, (a, _) in enumerate(SCENES)]
         tempos = [float(a) for a in sys.argv[3:]]
         if not tempos:                         # dois quadros por cena
             for s in T['shots']: tempos += [s['start']+(s['end']-s['start'])*k for k in (.4, .88)]

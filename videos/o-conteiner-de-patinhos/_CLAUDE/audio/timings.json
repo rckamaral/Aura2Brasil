@@ -1,0 +1,1642 @@
+{
+ "duration": 78.245,
+ "shots": [
+  {
+   "line": 1,
+   "start": 0.25,
+   "end": 8.95,
+   "text": "Um navio enfrentou uma tempestade no Oceano Pacífico, e um contêiner caiu no mar. Dentro dele tinha quase vinte e nove mil brinquedos de banho."
+  },
+  {
+   "line": 2,
+   "start": 8.95,
+   "end": 16.303,
+   "text": "Era mil novecentos e noventa e dois, e o navio vinha da China. O contêiner se abriu, e os brinquedos ficaram boiando."
+  },
+  {
+   "line": 3,
+   "start": 16.303,
+   "end": 24.843,
+   "text": "Não eram só patinhos amarelos. Tinha também castores vermelhos, tartarugas azuis e sapos verdes, todos feitos de plástico."
+  },
+  {
+   "line": 4,
+   "start": 24.843,
+   "end": 31.452,
+   "text": "Como eles não tinham furinho, a água não entrava, e por isso conseguiam continuar flutuando por muito tempo."
+  },
+  {
+   "line": 5,
+   "start": 31.452,
+   "end": 38.725,
+   "text": "Uns dez meses depois, os primeiros apareceram numa praia do Alasca, a mais de três mil quilômetros de onde tinham caído."
+  },
+  {
+   "line": 6,
+   "start": 38.725,
+   "end": 46.723,
+   "text": "Foi aí que um cientista chamado Curtis Ebbesmeyer teve uma ideia. Cada brinquedo encontrado mostrava para onde o mar estava levando as coisas."
+  },
+  {
+   "line": 7,
+   "start": 46.723,
+   "end": 54.397,
+   "text": "Com a ajuda das pessoas que andavam nas praias, ele anotava onde e quando cada um aparecia, e comparava com um programa de computador."
+  },
+  {
+   "line": 8,
+   "start": 54.397,
+   "end": 61.481,
+   "text": "E deu tão certo, que eles conseguiram prever que os brinquedos iam chegar no estado de Washington, anos antes de acontecer."
+  },
+  {
+   "line": 9,
+   "start": 61.481,
+   "end": 68.365,
+   "text": "Essa história também mostra um problema sério, porque o plástico que cai no mar pode ficar lá por muitos e muitos anos."
+  },
+  {
+   "line": 10,
+   "start": 68.365,
+   "end": 78.245,
+   "text": "Já pensou que um patinho de banho pode atravessar o oceano e ensinar os cientistas? Me conta se você já achou algo curioso na praia, e me segue pra mais curiosidades!"
+  }
+ ],
+ "words": [
+  {
+   "word": "Um",
+   "start": 0.23,
+   "end": 0.338,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "navio",
+   "start": 0.35,
+   "end": 0.674,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "enfrentou",
+   "start": 0.686,
+   "end": 1.131,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "uma",
+   "start": 1.143,
+   "end": 1.275,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "tempestade",
+   "start": 1.287,
+   "end": 1.888,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "no",
+   "start": 1.9,
+   "end": 1.96,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "Oceano",
+   "start": 1.972,
+   "end": 2.369,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "Pacífico",
+   "start": 2.381,
+   "end": 2.994,
+   "line": 1,
+   "punct": true
+  },
+  {
+   "word": "e",
+   "start": 3.334,
+   "end": 3.406,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "um",
+   "start": 3.418,
+   "end": 3.514,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "contêiner",
+   "start": 3.526,
+   "end": 3.995,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "caiu",
+   "start": 4.007,
+   "end": 4.307,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "no",
+   "start": 4.319,
+   "end": 4.415,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "mar.",
+   "start": 4.427,
+   "end": 4.668,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "Dentro",
+   "start": 5.495,
+   "end": 5.856,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "dele",
+   "start": 5.868,
+   "end": 6.144,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "tinha",
+   "start": 6.156,
+   "end": 6.397,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "quase",
+   "start": 6.409,
+   "end": 6.781,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "vinte",
+   "start": 6.793,
+   "end": 7.022,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "e",
+   "start": 7.034,
+   "end": 7.046,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "nove",
+   "start": 7.058,
+   "end": 7.298,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "mil",
+   "start": 7.31,
+   "end": 7.466,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "brinquedos",
+   "start": 7.478,
+   "end": 7.983,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 7.995,
+   "end": 8.091,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "banho",
+   "start": 8.103,
+   "end": 8.44,
+   "line": 1,
+   "punct": true
+  },
+  {
+   "word": "Era",
+   "start": 8.92,
+   "end": 9.148,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "mil",
+   "start": 9.16,
+   "end": 9.304,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "novecentos",
+   "start": 9.316,
+   "end": 9.857,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "e",
+   "start": 9.869,
+   "end": 9.953,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "noventa",
+   "start": 9.966,
+   "end": 10.302,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "e",
+   "start": 10.314,
+   "end": 10.362,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "dois",
+   "start": 10.374,
+   "end": 10.687,
+   "line": 2,
+   "punct": true
+  },
+  {
+   "word": "e",
+   "start": 11.027,
+   "end": 11.099,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "o",
+   "start": 11.111,
+   "end": 11.147,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "navio",
+   "start": 11.159,
+   "end": 11.532,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "vinha",
+   "start": 11.544,
+   "end": 11.808,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "da",
+   "start": 11.82,
+   "end": 11.928,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "China",
+   "start": 11.941,
+   "end": 12.337,
+   "line": 2,
+   "punct": true
+  },
+  {
+   "word": "O",
+   "start": 12.677,
+   "end": 12.785,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "contêiner",
+   "start": 12.797,
+   "end": 13.314,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "se",
+   "start": 13.326,
+   "end": 13.446,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "abriu",
+   "start": 13.458,
+   "end": 13.818,
+   "line": 2,
+   "punct": true
+  },
+  {
+   "word": "e",
+   "start": 14.158,
+   "end": 14.254,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "os",
+   "start": 14.266,
+   "end": 14.362,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "brinquedos",
+   "start": 14.374,
+   "end": 14.927,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "ficaram",
+   "start": 14.939,
+   "end": 15.276,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "boiando",
+   "start": 15.288,
+   "end": 15.805,
+   "line": 2,
+   "punct": true
+  },
+  {
+   "word": "Não",
+   "start": 16.285,
+   "end": 16.597,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "eram",
+   "start": 16.609,
+   "end": 16.838,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "só",
+   "start": 16.85,
+   "end": 17.042,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "patinhos",
+   "start": 17.054,
+   "end": 17.499,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "amarelos",
+   "start": 17.511,
+   "end": 18.232,
+   "line": 3,
+   "punct": true
+  },
+  {
+   "word": "Tinha",
+   "start": 18.572,
+   "end": 18.861,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "também",
+   "start": 18.873,
+   "end": 19.197,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "castores",
+   "start": 19.209,
+   "end": 19.702,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "vermelhos",
+   "start": 19.714,
+   "end": 20.267,
+   "line": 3,
+   "punct": true
+  },
+  {
+   "word": "tartarugas",
+   "start": 20.607,
+   "end": 21.16,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "azuis",
+   "start": 21.172,
+   "end": 21.581,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "e",
+   "start": 21.593,
+   "end": 21.713,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "sapos",
+   "start": 21.725,
+   "end": 22.11,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "verdes",
+   "start": 22.122,
+   "end": 22.567,
+   "line": 3,
+   "punct": true
+  },
+  {
+   "word": "todos",
+   "start": 22.907,
+   "end": 23.28,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "feitos",
+   "start": 23.292,
+   "end": 23.628,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 23.64,
+   "end": 23.748,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "plástico",
+   "start": 23.76,
+   "end": 24.325,
+   "line": 3,
+   "punct": true
+  },
+  {
+   "word": "Como",
+   "start": 24.805,
+   "end": 25.118,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "eles",
+   "start": 25.13,
+   "end": 25.31,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "não",
+   "start": 25.322,
+   "end": 25.479,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "tinham",
+   "start": 25.491,
+   "end": 25.767,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "furinho",
+   "start": 25.779,
+   "end": 26.212,
+   "line": 4,
+   "punct": true
+  },
+  {
+   "word": "a",
+   "start": 26.552,
+   "end": 26.648,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "água",
+   "start": 26.66,
+   "end": 26.937,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "não",
+   "start": 26.949,
+   "end": 27.129,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "entrava",
+   "start": 27.141,
+   "end": 27.574,
+   "line": 4,
+   "punct": true
+  },
+  {
+   "word": "e",
+   "start": 27.914,
+   "end": 27.998,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "por",
+   "start": 28.01,
+   "end": 28.178,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "isso",
+   "start": 28.191,
+   "end": 28.455,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "conseguiam",
+   "start": 28.467,
+   "end": 28.972,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "continuar",
+   "start": 28.984,
+   "end": 29.513,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "flutuando",
+   "start": 29.525,
+   "end": 30.053,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "por",
+   "start": 30.066,
+   "end": 30.21,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "muito",
+   "start": 30.222,
+   "end": 30.594,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "tempo",
+   "start": 30.606,
+   "end": 30.955,
+   "line": 4,
+   "punct": true
+  },
+  {
+   "word": "Uns",
+   "start": 31.435,
+   "end": 31.603,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "dez",
+   "start": 31.615,
+   "end": 31.892,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "meses",
+   "start": 31.904,
+   "end": 32.228,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "depois",
+   "start": 32.24,
+   "end": 32.685,
+   "line": 5,
+   "punct": true
+  },
+  {
+   "word": "os",
+   "start": 33.025,
+   "end": 33.133,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "primeiros",
+   "start": 33.145,
+   "end": 33.481,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "apareceram",
+   "start": 33.493,
+   "end": 34.07,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "numa",
+   "start": 34.082,
+   "end": 34.299,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "praia",
+   "start": 34.311,
+   "end": 34.575,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "do",
+   "start": 34.587,
+   "end": 34.695,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "Alasca",
+   "start": 34.707,
+   "end": 35.176,
+   "line": 5,
+   "punct": true
+  },
+  {
+   "word": "a",
+   "start": 35.516,
+   "end": 35.576,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "mais",
+   "start": 35.588,
+   "end": 35.865,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 35.877,
+   "end": 35.997,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "três",
+   "start": 36.009,
+   "end": 36.334,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "mil",
+   "start": 36.346,
+   "end": 36.526,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "quilômetros",
+   "start": 36.538,
+   "end": 37.103,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 37.115,
+   "end": 37.211,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "onde",
+   "start": 37.223,
+   "end": 37.475,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "tinham",
+   "start": 37.487,
+   "end": 37.74,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "caído",
+   "start": 37.752,
+   "end": 38.209,
+   "line": 5,
+   "punct": true
+  },
+  {
+   "word": "Foi",
+   "start": 38.689,
+   "end": 38.929,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "aí",
+   "start": 38.941,
+   "end": 39.193,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "que",
+   "start": 39.205,
+   "end": 39.302,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "um",
+   "start": 39.314,
+   "end": 39.398,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "cientista",
+   "start": 39.41,
+   "end": 39.951,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "chamado",
+   "start": 39.963,
+   "end": 40.395,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "Curtis",
+   "start": 40.407,
+   "end": 40.72,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "Ebbesmeyer",
+   "start": 40.732,
+   "end": 41.297,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "teve",
+   "start": 41.309,
+   "end": 41.573,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "uma",
+   "start": 41.585,
+   "end": 41.681,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "ideia",
+   "start": 41.693,
+   "end": 42.09,
+   "line": 6,
+   "punct": true
+  },
+  {
+   "word": "Cada",
+   "start": 42.43,
+   "end": 42.683,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "brinquedo",
+   "start": 42.695,
+   "end": 43.104,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "encontrado",
+   "start": 43.116,
+   "end": 43.632,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "mostrava",
+   "start": 43.644,
+   "end": 44.173,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "para",
+   "start": 44.185,
+   "end": 44.366,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "onde",
+   "start": 44.378,
+   "end": 44.594,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "o",
+   "start": 44.606,
+   "end": 44.63,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "mar",
+   "start": 44.642,
+   "end": 44.834,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "estava",
+   "start": 44.846,
+   "end": 45.147,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "levando",
+   "start": 45.159,
+   "end": 45.507,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "as",
+   "start": 45.519,
+   "end": 45.664,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "coisas",
+   "start": 45.676,
+   "end": 46.205,
+   "line": 6,
+   "punct": true
+  },
+  {
+   "word": "Com",
+   "start": 46.685,
+   "end": 46.889,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "a",
+   "start": 46.901,
+   "end": 46.925,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "ajuda",
+   "start": 46.937,
+   "end": 47.237,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "das",
+   "start": 47.249,
+   "end": 47.394,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "pessoas",
+   "start": 47.406,
+   "end": 47.862,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "que",
+   "start": 47.874,
+   "end": 47.959,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "andavam",
+   "start": 47.971,
+   "end": 48.319,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "nas",
+   "start": 48.331,
+   "end": 48.511,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "praias",
+   "start": 48.523,
+   "end": 48.968,
+   "line": 7,
+   "punct": true
+  },
+  {
+   "word": "ele",
+   "start": 49.308,
+   "end": 49.416,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "anotava",
+   "start": 49.428,
+   "end": 49.884,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "onde",
+   "start": 49.896,
+   "end": 50.173,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "e",
+   "start": 50.185,
+   "end": 50.209,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "quando",
+   "start": 50.221,
+   "end": 50.473,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "cada",
+   "start": 50.485,
+   "end": 50.726,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "um",
+   "start": 50.738,
+   "end": 50.858,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "aparecia",
+   "start": 50.87,
+   "end": 51.471,
+   "line": 7,
+   "punct": true
+  },
+  {
+   "word": "e",
+   "start": 51.811,
+   "end": 51.895,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "comparava",
+   "start": 51.907,
+   "end": 52.52,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "com",
+   "start": 52.532,
+   "end": 52.664,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "um",
+   "start": 52.676,
+   "end": 52.736,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "programa",
+   "start": 52.748,
+   "end": 53.193,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 53.205,
+   "end": 53.301,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "computador",
+   "start": 53.313,
+   "end": 53.89,
+   "line": 7,
+   "punct": true
+  },
+  {
+   "word": "E",
+   "start": 54.37,
+   "end": 54.466,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "deu",
+   "start": 54.478,
+   "end": 54.682,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "tão",
+   "start": 54.694,
+   "end": 54.898,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "certo",
+   "start": 54.91,
+   "end": 55.343,
+   "line": 8,
+   "punct": true
+  },
+  {
+   "word": "que",
+   "start": 55.683,
+   "end": 55.804,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "eles",
+   "start": 55.816,
+   "end": 55.972,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "conseguiram",
+   "start": 55.984,
+   "end": 56.525,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "prever",
+   "start": 56.537,
+   "end": 56.921,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "que",
+   "start": 56.933,
+   "end": 57.006,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "os",
+   "start": 57.018,
+   "end": 57.09,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "brinquedos",
+   "start": 57.102,
+   "end": 57.57,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "iam",
+   "start": 57.582,
+   "end": 57.787,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "chegar",
+   "start": 57.799,
+   "end": 58.183,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "no",
+   "start": 58.195,
+   "end": 58.256,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "estado",
+   "start": 58.268,
+   "end": 58.64,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 58.652,
+   "end": 58.736,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "Washington",
+   "start": 58.748,
+   "end": 59.361,
+   "line": 8,
+   "punct": true
+  },
+  {
+   "word": "anos",
+   "start": 59.701,
+   "end": 59.929,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "antes",
+   "start": 59.941,
+   "end": 60.338,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 60.35,
+   "end": 60.41,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "acontecer",
+   "start": 60.422,
+   "end": 60.975,
+   "line": 8,
+   "punct": true
+  },
+  {
+   "word": "Essa",
+   "start": 61.455,
+   "end": 61.695,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "história",
+   "start": 61.707,
+   "end": 62.08,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "também",
+   "start": 62.092,
+   "end": 62.393,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "mostra",
+   "start": 62.405,
+   "end": 62.801,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "um",
+   "start": 62.813,
+   "end": 62.873,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "problema",
+   "start": 62.885,
+   "end": 63.27,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "sério",
+   "start": 63.282,
+   "end": 63.643,
+   "line": 9,
+   "punct": true
+  },
+  {
+   "word": "porque",
+   "start": 63.983,
+   "end": 64.283,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "o",
+   "start": 64.295,
+   "end": 64.368,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "plástico",
+   "start": 64.38,
+   "end": 64.872,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "que",
+   "start": 64.884,
+   "end": 65.005,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "cai",
+   "start": 65.017,
+   "end": 65.209,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "no",
+   "start": 65.221,
+   "end": 65.317,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "mar",
+   "start": 65.329,
+   "end": 65.545,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "pode",
+   "start": 65.557,
+   "end": 65.798,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "ficar",
+   "start": 65.81,
+   "end": 66.122,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "lá",
+   "start": 66.134,
+   "end": 66.303,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "por",
+   "start": 66.315,
+   "end": 66.483,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "muitos",
+   "start": 66.495,
+   "end": 66.88,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "e",
+   "start": 66.892,
+   "end": 67.0,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "muitos",
+   "start": 67.012,
+   "end": 67.372,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "anos",
+   "start": 67.384,
+   "end": 67.865,
+   "line": 9,
+   "punct": true
+  },
+  {
+   "word": "Já",
+   "start": 68.345,
+   "end": 68.513,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "pensou",
+   "start": 68.525,
+   "end": 68.97,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "que",
+   "start": 68.982,
+   "end": 69.078,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "um",
+   "start": 69.09,
+   "end": 69.162,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "patinho",
+   "start": 69.174,
+   "end": 69.547,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 69.559,
+   "end": 69.643,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "banho",
+   "start": 69.655,
+   "end": 69.931,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "pode",
+   "start": 69.943,
+   "end": 70.135,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "atravessar",
+   "start": 70.148,
+   "end": 70.616,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "o",
+   "start": 70.628,
+   "end": 70.64,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "oceano",
+   "start": 70.652,
+   "end": 71.157,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "e",
+   "start": 71.169,
+   "end": 71.193,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "ensinar",
+   "start": 71.205,
+   "end": 71.566,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "os",
+   "start": 71.578,
+   "end": 71.65,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "cientistas",
+   "start": 71.662,
+   "end": 72.371,
+   "line": 10,
+   "punct": true
+  },
+  {
+   "word": "Me",
+   "start": 72.711,
+   "end": 72.892,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "conta",
+   "start": 72.904,
+   "end": 73.264,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "se",
+   "start": 73.276,
+   "end": 73.385,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "você",
+   "start": 73.397,
+   "end": 73.649,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "já",
+   "start": 73.661,
+   "end": 73.805,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "achou",
+   "start": 73.817,
+   "end": 74.118,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "algo",
+   "start": 74.13,
+   "end": 74.346,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "curioso",
+   "start": 74.358,
+   "end": 74.839,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "na",
+   "start": 74.851,
+   "end": 74.971,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "praia",
+   "start": 74.983,
+   "end": 75.332,
+   "line": 10,
+   "punct": true
+  },
+  {
+   "word": "e",
+   "start": 75.672,
+   "end": 75.744,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "me",
+   "start": 75.756,
+   "end": 75.864,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "segue",
+   "start": 75.876,
+   "end": 76.225,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "pra",
+   "start": 76.237,
+   "end": 76.381,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "mais",
+   "start": 76.393,
+   "end": 76.718,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "curiosidades",
+   "start": 76.73,
+   "end": 77.679,
+   "line": 10,
+   "punct": true
+  }
+ ]
+}

@@ -21,7 +21,7 @@ def letreiro(c, s, x, y, k, tam=88, cor=AMARELO, rot=-3):
     if k <= 0: return
     z = pop(k/.25)
     w = skia.Font(TF, tam).measureText(s)
-    if w > 660: tam *= 660/w
+    if w > 620: tam *= 620/w
     c.save(); c.translate(x, y); c.rotate(rot); c.scale(z, z)
     text(c, s, 4, tam*.36+8, tam, INK, INK, 18); text(c, s, 0, tam*.36, tam, cor, INK, 16)
     c.restore()

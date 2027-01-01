@@ -117,7 +117,7 @@ def head(c, x, y, t, look=(0, 0), eye=1.0, brow=0.0, mouth='smile', tilt=0.0, ha
         path.moveTo(dx, dy-16); path.quadTo(dx+13, dy+6, dx, dy+9); path.quadTo(dx-13, dy+6, dx, dy-16)
         c.drawPath(path, P(0x9fdcff, 1-k*.6))
     c.restore()
-def guy(c, x, y, s, t, hl=None, hr=None, fl=None, fr=None, lean=0.0, crouch=0.0, flip=False, hold=None, legs=True, walk=False, sombra=True, **face):
+def guy(c, x, y, s, t, hl=None, hr=None, fl=None, fr=None, lean=0.0, crouch=0.0, flip=False, hold=None, legs=True, walk=False, sombra=True, maos=True, **face):
     """x,y = chão entre os pés. hl/hr/fl/fr = alvos das mãos/pés, relativos a (x,y) sem escala."""
     c.save(); c.translate(x, y); c.scale(-s if flip else s, s)
     breath = math.sin(t*3.1)*3
@@ -143,7 +143,7 @@ def guy(c, x, y, s, t, hl=None, hr=None, fl=None, fr=None, lean=0.0, crouch=0.0,
         seg = clamp(math.dist(sh, h)*.51, 58, 70)   # braço pouco curvado
         j, e = max((ik(sh, h, seg, seg, b) for b in (1, -1)), key=lambda r: r[0][1]+side*r[0][0]*.6)
         limb(c, sh, j, e, 21, SHIRT)
-        c.drawCircle(*e, 17, P(SKIN)); c.drawCircle(*e, 17, P(INK, stroke=4.5))
+        if maos: c.drawCircle(*e, 17, P(SKIN)); c.drawCircle(*e, 17, P(INK, stroke=4.5))
         return e
     el = arm(shl, hl, -1)
     body = skia.Path(); body.moveTo(shl[0]-6, shl[1]-8); body.quadTo(neck[0], neck[1]-16, shr[0]+6, shr[1]-8)

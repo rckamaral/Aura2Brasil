@@ -1,0 +1,1524 @@
+{
+ "duration": 73.854,
+ "shots": [
+  {
+   "line": 1,
+   "start": 0.25,
+   "end": 7.882,
+   "text": "O Zé acordou feliz, porque não tinha mais nenhum pernilongo zumbindo no ouvido dele, nem barata, nem mosca na comida."
+  },
+  {
+   "line": 2,
+   "start": 7.882,
+   "end": 12.787,
+   "text": "Só que os insetos tinham sumido todos, e a alegria não ia durar muito tempo."
+  },
+  {
+   "line": 3,
+   "start": 12.787,
+   "end": 19.231,
+   "text": "Muitas plantas dependem de abelhas e outros insetos para levar o pólen de uma flor para outra e conseguir dar frutos."
+  },
+  {
+   "line": 4,
+   "start": 19.231,
+   "end": 29.468,
+   "text": "Sem esse serviço, várias frutas e verduras ficariam raras e caras, o chocolate, que depende de um mosquitinho, quase sumiria, e o café renderia menos."
+  },
+  {
+   "line": 5,
+   "start": 29.468,
+   "end": 35.804,
+   "text": "Muitos pássaros, sapos e peixes comem insetos, então eles começariam a passar fome e a desaparecer."
+  },
+  {
+   "line": 6,
+   "start": 35.804,
+   "end": 50.465,
+   "text": "Além disso, folhas caídas e restos de animais demorariam muito mais para se decompor, e a sujeira ia se acumular na natureza. Até os rios sentiriam a falta deles, porque muitas larvas servem de comida para os peixes e ajudam a manter a água equilibrada."
+  },
+  {
+   "line": 7,
+   "start": 50.465,
+   "end": 57.685,
+   "text": "No fim das contas, aquele bichinho que irrita ajuda a manter funcionando um sistema inteiro, do qual a gente também faz parte."
+  },
+  {
+   "line": 8,
+   "start": 57.685,
+   "end": 64.586,
+   "text": "A notícia preocupante é que várias populações de insetos já estão diminuindo, por causa de veneno e da perda das matas."
+  },
+  {
+   "line": 9,
+   "start": 64.586,
+   "end": 73.854,
+   "text": "Já pensou salvar o mundo simplesmente plantando umas flores na janela? Me conta qual inseto você menos gosta, e me segue pra mais curiosidades!"
+  }
+ ],
+ "words": [
+  {
+   "word": "O",
+   "start": 0.22,
+   "end": 0.34,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "Zé",
+   "start": 0.352,
+   "end": 0.521,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "acordou",
+   "start": 0.533,
+   "end": 0.99,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "feliz",
+   "start": 1.002,
+   "end": 1.482,
+   "line": 1,
+   "punct": true
+  },
+  {
+   "word": "porque",
+   "start": 1.822,
+   "end": 2.122,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "não",
+   "start": 2.134,
+   "end": 2.29,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "tinha",
+   "start": 2.302,
+   "end": 2.531,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "mais",
+   "start": 2.543,
+   "end": 2.759,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "nenhum",
+   "start": 2.771,
+   "end": 3.06,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "pernilongo",
+   "start": 3.072,
+   "end": 3.589,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "zumbindo",
+   "start": 3.601,
+   "end": 4.105,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "no",
+   "start": 4.117,
+   "end": 4.19,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "ouvido",
+   "start": 4.202,
+   "end": 4.55,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "dele",
+   "start": 4.562,
+   "end": 4.863,
+   "line": 1,
+   "punct": true
+  },
+  {
+   "word": "nem",
+   "start": 5.203,
+   "end": 5.371,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "barata",
+   "start": 5.383,
+   "end": 5.876,
+   "line": 1,
+   "punct": true
+  },
+  {
+   "word": "nem",
+   "start": 6.216,
+   "end": 6.421,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "mosca",
+   "start": 6.433,
+   "end": 6.805,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "na",
+   "start": 6.817,
+   "end": 6.913,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "comida",
+   "start": 6.925,
+   "end": 7.358,
+   "line": 1,
+   "punct": true
+  },
+  {
+   "word": "Só",
+   "start": 7.838,
+   "end": 8.126,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "que",
+   "start": 8.138,
+   "end": 8.222,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "os",
+   "start": 8.234,
+   "end": 8.258,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "insetos",
+   "start": 8.27,
+   "end": 8.895,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "tinham",
+   "start": 8.907,
+   "end": 9.136,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "sumido",
+   "start": 9.148,
+   "end": 9.544,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "todos",
+   "start": 9.556,
+   "end": 9.941,
+   "line": 2,
+   "punct": true
+  },
+  {
+   "word": "e",
+   "start": 10.281,
+   "end": 10.341,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "a",
+   "start": 10.353,
+   "end": 10.377,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "alegria",
+   "start": 10.389,
+   "end": 10.834,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "não",
+   "start": 10.846,
+   "end": 11.05,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "ia",
+   "start": 11.062,
+   "end": 11.218,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "durar",
+   "start": 11.23,
+   "end": 11.519,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "muito",
+   "start": 11.531,
+   "end": 11.915,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "tempo",
+   "start": 11.927,
+   "end": 12.288,
+   "line": 2,
+   "punct": true
+  },
+  {
+   "word": "Muitas",
+   "start": 12.768,
+   "end": 13.165,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "plantas",
+   "start": 13.177,
+   "end": 13.585,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "dependem",
+   "start": 13.597,
+   "end": 14.006,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 14.018,
+   "end": 14.102,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "abelhas",
+   "start": 14.114,
+   "end": 14.463,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "e",
+   "start": 14.475,
+   "end": 14.619,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "outros",
+   "start": 14.631,
+   "end": 14.92,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "insetos",
+   "start": 14.932,
+   "end": 15.545,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "para",
+   "start": 15.557,
+   "end": 15.701,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "levar",
+   "start": 15.713,
+   "end": 16.013,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "o",
+   "start": 16.025,
+   "end": 16.085,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "pólen",
+   "start": 16.097,
+   "end": 16.41,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 16.422,
+   "end": 16.506,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "uma",
+   "start": 16.518,
+   "end": 16.662,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "flor",
+   "start": 16.674,
+   "end": 16.951,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "para",
+   "start": 16.963,
+   "end": 17.191,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "outra",
+   "start": 17.203,
+   "end": 17.48,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "e",
+   "start": 17.492,
+   "end": 17.516,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "conseguir",
+   "start": 17.528,
+   "end": 17.984,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "dar",
+   "start": 17.996,
+   "end": 18.177,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "frutos",
+   "start": 18.189,
+   "end": 18.706,
+   "line": 3,
+   "punct": true
+  },
+  {
+   "word": "Sem",
+   "start": 19.186,
+   "end": 19.547,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "esse",
+   "start": 19.559,
+   "end": 19.739,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "serviço",
+   "start": 19.751,
+   "end": 20.304,
+   "line": 4,
+   "punct": true
+  },
+  {
+   "word": "várias",
+   "start": 20.644,
+   "end": 20.98,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "frutas",
+   "start": 20.992,
+   "end": 21.317,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "e",
+   "start": 21.329,
+   "end": 21.413,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "verduras",
+   "start": 21.425,
+   "end": 21.918,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "ficariam",
+   "start": 21.93,
+   "end": 22.374,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "raras",
+   "start": 22.386,
+   "end": 22.675,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "e",
+   "start": 22.687,
+   "end": 22.807,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "caras",
+   "start": 22.819,
+   "end": 23.228,
+   "line": 4,
+   "punct": true
+  },
+  {
+   "word": "o",
+   "start": 23.568,
+   "end": 23.628,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "chocolate",
+   "start": 23.64,
+   "end": 24.325,
+   "line": 4,
+   "punct": true
+  },
+  {
+   "word": "que",
+   "start": 24.665,
+   "end": 24.773,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "depende",
+   "start": 24.785,
+   "end": 25.254,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 25.266,
+   "end": 25.338,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "um",
+   "start": 25.35,
+   "end": 25.41,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "mosquitinho",
+   "start": 25.422,
+   "end": 26.011,
+   "line": 4,
+   "punct": true
+  },
+  {
+   "word": "quase",
+   "start": 26.351,
+   "end": 26.688,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "sumiria",
+   "start": 26.7,
+   "end": 27.193,
+   "line": 4,
+   "punct": true
+  },
+  {
+   "word": "e",
+   "start": 27.533,
+   "end": 27.629,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "o",
+   "start": 27.641,
+   "end": 27.689,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "café",
+   "start": 27.701,
+   "end": 28.05,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "renderia",
+   "start": 28.062,
+   "end": 28.519,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "menos",
+   "start": 28.531,
+   "end": 28.963,
+   "line": 4,
+   "punct": true
+  },
+  {
+   "word": "Muitos",
+   "start": 29.443,
+   "end": 29.851,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "pássaros",
+   "start": 29.863,
+   "end": 30.392,
+   "line": 5,
+   "punct": true
+  },
+  {
+   "word": "sapos",
+   "start": 30.732,
+   "end": 31.044,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "e",
+   "start": 31.056,
+   "end": 31.176,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "peixes",
+   "start": 31.188,
+   "end": 31.537,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "comem",
+   "start": 31.549,
+   "end": 31.825,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "insetos",
+   "start": 31.837,
+   "end": 32.342,
+   "line": 5,
+   "punct": true
+  },
+  {
+   "word": "então",
+   "start": 32.682,
+   "end": 33.006,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "eles",
+   "start": 33.018,
+   "end": 33.138,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "começariam",
+   "start": 33.15,
+   "end": 33.691,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "a",
+   "start": 33.703,
+   "end": 33.739,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "passar",
+   "start": 33.751,
+   "end": 34.064,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "fome",
+   "start": 34.076,
+   "end": 34.448,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "e",
+   "start": 34.46,
+   "end": 34.496,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "a",
+   "start": 34.508,
+   "end": 34.581,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "desaparecer",
+   "start": 34.593,
+   "end": 35.302,
+   "line": 5,
+   "punct": true
+  },
+  {
+   "word": "Além",
+   "start": 35.782,
+   "end": 36.071,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "disso",
+   "start": 36.083,
+   "end": 36.443,
+   "line": 6,
+   "punct": true
+  },
+  {
+   "word": "folhas",
+   "start": 36.783,
+   "end": 37.095,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "caídas",
+   "start": 37.107,
+   "end": 37.48,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "e",
+   "start": 37.492,
+   "end": 37.6,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "restos",
+   "start": 37.612,
+   "end": 38.009,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 38.021,
+   "end": 38.069,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "animais",
+   "start": 38.081,
+   "end": 38.441,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "demorariam",
+   "start": 38.453,
+   "end": 38.958,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "muito",
+   "start": 38.97,
+   "end": 39.295,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "mais",
+   "start": 39.307,
+   "end": 39.571,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "para",
+   "start": 39.583,
+   "end": 39.739,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "se",
+   "start": 39.751,
+   "end": 39.86,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "decompor",
+   "start": 39.872,
+   "end": 40.412,
+   "line": 6,
+   "punct": true
+  },
+  {
+   "word": "e",
+   "start": 40.752,
+   "end": 40.824,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "a",
+   "start": 40.836,
+   "end": 40.896,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "sujeira",
+   "start": 40.908,
+   "end": 41.341,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "ia",
+   "start": 41.353,
+   "end": 41.509,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "se",
+   "start": 41.521,
+   "end": 41.605,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "acumular",
+   "start": 41.617,
+   "end": 42.11,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "na",
+   "start": 42.122,
+   "end": 42.206,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "natureza",
+   "start": 42.218,
+   "end": 42.759,
+   "line": 6,
+   "punct": true
+  },
+  {
+   "word": "Até",
+   "start": 43.099,
+   "end": 43.423,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "os",
+   "start": 43.435,
+   "end": 43.543,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "rios",
+   "start": 43.555,
+   "end": 43.748,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "sentiriam",
+   "start": 43.76,
+   "end": 44.252,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "a",
+   "start": 44.264,
+   "end": 44.313,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "falta",
+   "start": 44.325,
+   "end": 44.637,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "deles",
+   "start": 44.649,
+   "end": 45.022,
+   "line": 6,
+   "punct": true
+  },
+  {
+   "word": "porque",
+   "start": 45.362,
+   "end": 45.663,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "muitas",
+   "start": 45.675,
+   "end": 46.107,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "larvas",
+   "start": 46.119,
+   "end": 46.552,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "servem",
+   "start": 46.564,
+   "end": 46.912,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 46.925,
+   "end": 47.009,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "comida",
+   "start": 47.021,
+   "end": 47.417,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "para",
+   "start": 47.429,
+   "end": 47.574,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "os",
+   "start": 47.586,
+   "end": 47.682,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "peixes",
+   "start": 47.694,
+   "end": 48.042,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "e",
+   "start": 48.054,
+   "end": 48.15,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "ajudam",
+   "start": 48.163,
+   "end": 48.631,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "a",
+   "start": 48.643,
+   "end": 48.667,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "manter",
+   "start": 48.679,
+   "end": 49.016,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "a",
+   "start": 49.028,
+   "end": 49.1,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "água",
+   "start": 49.112,
+   "end": 49.34,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "equilibrada",
+   "start": 49.352,
+   "end": 49.965,
+   "line": 6,
+   "punct": true
+  },
+  {
+   "word": "No",
+   "start": 50.445,
+   "end": 50.625,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "fim",
+   "start": 50.637,
+   "end": 50.817,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "das",
+   "start": 50.829,
+   "end": 51.045,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "contas",
+   "start": 51.057,
+   "end": 51.526,
+   "line": 7,
+   "punct": true
+  },
+  {
+   "word": "aquele",
+   "start": 51.866,
+   "end": 52.094,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "bichinho",
+   "start": 52.106,
+   "end": 52.515,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "que",
+   "start": 52.527,
+   "end": 52.623,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "irrita",
+   "start": 52.635,
+   "end": 52.983,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "ajuda",
+   "start": 52.995,
+   "end": 53.284,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "a",
+   "start": 53.296,
+   "end": 53.32,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "manter",
+   "start": 53.332,
+   "end": 53.68,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "funcionando",
+   "start": 53.693,
+   "end": 54.221,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "um",
+   "start": 54.233,
+   "end": 54.281,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "sistema",
+   "start": 54.293,
+   "end": 54.654,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "inteiro",
+   "start": 54.666,
+   "end": 55.087,
+   "line": 7,
+   "punct": true
+  },
+  {
+   "word": "do",
+   "start": 55.427,
+   "end": 55.559,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "qual",
+   "start": 55.571,
+   "end": 55.788,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "a",
+   "start": 55.8,
+   "end": 55.848,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "gente",
+   "start": 55.86,
+   "end": 56.16,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "também",
+   "start": 56.172,
+   "end": 56.509,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "faz",
+   "start": 56.521,
+   "end": 56.749,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "parte",
+   "start": 56.761,
+   "end": 57.17,
+   "line": 7,
+   "punct": true
+  },
+  {
+   "word": "A",
+   "start": 57.65,
+   "end": 57.746,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "notícia",
+   "start": 57.758,
+   "end": 58.215,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "preocupante",
+   "start": 58.227,
+   "end": 58.852,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "é",
+   "start": 58.864,
+   "end": 58.888,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "que",
+   "start": 58.9,
+   "end": 59.032,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "várias",
+   "start": 59.044,
+   "end": 59.357,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "populações",
+   "start": 59.369,
+   "end": 59.97,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 59.982,
+   "end": 60.042,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "insetos",
+   "start": 60.054,
+   "end": 60.523,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "já",
+   "start": 60.535,
+   "end": 60.619,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "estão",
+   "start": 60.631,
+   "end": 60.871,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "diminuindo",
+   "start": 60.883,
+   "end": 61.484,
+   "line": 8,
+   "punct": true
+  },
+  {
+   "word": "por",
+   "start": 61.824,
+   "end": 61.968,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "causa",
+   "start": 61.98,
+   "end": 62.304,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 62.316,
+   "end": 62.401,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "veneno",
+   "start": 62.413,
+   "end": 62.857,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "e",
+   "start": 62.869,
+   "end": 62.905,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "da",
+   "start": 62.917,
+   "end": 63.062,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "perda",
+   "start": 63.074,
+   "end": 63.374,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "das",
+   "start": 63.386,
+   "end": 63.578,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "matas",
+   "start": 63.591,
+   "end": 64.095,
+   "line": 8,
+   "punct": true
+  },
+  {
+   "word": "Já",
+   "start": 64.575,
+   "end": 64.755,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "pensou",
+   "start": 64.767,
+   "end": 65.175,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "salvar",
+   "start": 65.187,
+   "end": 65.56,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "o",
+   "start": 65.572,
+   "end": 65.608,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "mundo",
+   "start": 65.62,
+   "end": 65.861,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "simplesmente",
+   "start": 65.873,
+   "end": 66.582,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "plantando",
+   "start": 66.594,
+   "end": 67.074,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "umas",
+   "start": 67.087,
+   "end": 67.267,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "flores",
+   "start": 67.279,
+   "end": 67.663,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "na",
+   "start": 67.675,
+   "end": 67.76,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "janela",
+   "start": 67.772,
+   "end": 68.276,
+   "line": 9,
+   "punct": true
+  },
+  {
+   "word": "Me",
+   "start": 68.616,
+   "end": 68.784,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "conta",
+   "start": 68.796,
+   "end": 69.157,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "qual",
+   "start": 69.169,
+   "end": 69.373,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "inseto",
+   "start": 69.385,
+   "end": 69.842,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "você",
+   "start": 69.854,
+   "end": 70.13,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "menos",
+   "start": 70.142,
+   "end": 70.467,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "gosta",
+   "start": 70.479,
+   "end": 70.863,
+   "line": 9,
+   "punct": true
+  },
+  {
+   "word": "e",
+   "start": 71.203,
+   "end": 71.287,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "me",
+   "start": 71.299,
+   "end": 71.407,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "segue",
+   "start": 71.419,
+   "end": 71.768,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "pra",
+   "start": 71.78,
+   "end": 71.924,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "mais",
+   "start": 71.936,
+   "end": 72.273,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "curiosidades",
+   "start": 72.285,
+   "end": 73.282,
+   "line": 9,
+   "punct": true
+  }
+ ]
+}

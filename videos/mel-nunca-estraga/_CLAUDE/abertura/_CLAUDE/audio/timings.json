@@ -1,0 +1,118 @@
+{
+ "duration": 5.837,
+ "shots": [
+  {
+   "line": 1,
+   "start": 0.25,
+   "end": 5.837,
+   "text": "Em escavações antigas, já encontraram mel com milhares de anos que ainda podia ser comido."
+  }
+ ],
+ "words": [
+  {
+   "word": "Em",
+   "start": 0.224,
+   "end": 0.368,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "escavações",
+   "start": 0.38,
+   "end": 0.933,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "antigas",
+   "start": 0.945,
+   "end": 1.594,
+   "line": 1,
+   "punct": true
+  },
+  {
+   "word": "já",
+   "start": 1.934,
+   "end": 2.127,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "encontraram",
+   "start": 2.139,
+   "end": 2.656,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "mel",
+   "start": 2.668,
+   "end": 2.884,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "com",
+   "start": 2.896,
+   "end": 3.04,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "milhares",
+   "start": 3.052,
+   "end": 3.449,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 3.461,
+   "end": 3.557,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "anos",
+   "start": 3.569,
+   "end": 3.869,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "que",
+   "start": 3.882,
+   "end": 3.966,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "ainda",
+   "start": 3.978,
+   "end": 4.29,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "podia",
+   "start": 4.302,
+   "end": 4.603,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "ser",
+   "start": 4.615,
+   "end": 4.783,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "comido",
+   "start": 4.795,
+   "end": 5.264,
+   "line": 1,
+   "punct": true
+  }
+ ]
+}

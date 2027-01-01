@@ -1,0 +1,1663 @@
+{
+ "duration": 72.504,
+ "shots": [
+  {
+   "line": 1,
+   "start": 0.25,
+   "end": 7.918,
+   "text": "O mar está mais quente do que o normal bem longe daqui, e isso pode mexer com a chuva e o calor na sua cidade. É o El Niño."
+  },
+  {
+   "line": 2,
+   "start": 7.918,
+   "end": 13.731,
+   "text": "Para entender, o Zé foi de barco até o Oceano Pacífico, perto da linha que divide a Terra ao meio."
+  },
+  {
+   "line": 3,
+   "start": 13.731,
+   "end": 20.256,
+   "text": "Normalmente, os ventos empurram a água quente do mar para longe da América do Sul, na direção da Ásia."
+  },
+  {
+   "line": 4,
+   "start": 20.256,
+   "end": 27.549,
+   "text": "No El Niño, esses ventos enfraquecem, a água quente volta, e as nuvens de chuva mudam de lugar junto com ela."
+  },
+  {
+   "line": 5,
+   "start": 27.549,
+   "end": 34.606,
+   "text": "O nome quer dizer O Menino, porque pescadores viam a água esquentar perto do Natal, e lembravam do Menino Jesus."
+  },
+  {
+   "line": 6,
+   "start": 34.606,
+   "end": 40.708,
+   "text": "No Sul do Brasil, aumenta a chance de chover mais do que o normal, o que pode causar enchentes."
+  },
+  {
+   "line": 7,
+   "start": 40.708,
+   "end": 46.149,
+   "text": "Já na parte de cima do Norte e do Nordeste, aumenta o risco de seca e de queimadas."
+  },
+  {
+   "line": 8,
+   "start": 46.149,
+   "end": 52.867,
+   "text": "E o calor? Em anos de El Niño, as ondas de calor no Brasil costumam ser mais frequentes e durar mais."
+  },
+  {
+   "line": 9,
+   "start": 52.867,
+   "end": 63.083,
+   "text": "Nada disso é certeza, porque cada El Niño é diferente. O de agora é forte, e a previsão de dezembro de 2026 é que enfraqueça no outono de 2027."
+  },
+  {
+   "line": 10,
+   "start": 63.083,
+   "end": 72.504,
+   "text": "Já pensou que um vento fraco lá no meio do mar pode mexer até com o calor da sua casa? Me conta como está o tempo aí, e me segue pra mais curiosidades!"
+  }
+ ],
+ "words": [
+  {
+   "word": "O",
+   "start": 0.218,
+   "end": 0.326,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "mar",
+   "start": 0.338,
+   "end": 0.554,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "está",
+   "start": 0.566,
+   "end": 0.783,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "mais",
+   "start": 0.795,
+   "end": 1.047,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "quente",
+   "start": 1.059,
+   "end": 1.348,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "do",
+   "start": 1.36,
+   "end": 1.48,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "que",
+   "start": 1.492,
+   "end": 1.588,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "o",
+   "start": 1.6,
+   "end": 1.624,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "normal",
+   "start": 1.636,
+   "end": 2.033,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "bem",
+   "start": 2.045,
+   "end": 2.249,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "longe",
+   "start": 2.261,
+   "end": 2.61,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "daqui",
+   "start": 2.622,
+   "end": 2.946,
+   "line": 1,
+   "punct": true
+  },
+  {
+   "word": "e",
+   "start": 3.286,
+   "end": 3.382,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "isso",
+   "start": 3.394,
+   "end": 3.61,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "pode",
+   "start": 3.622,
+   "end": 3.851,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "mexer",
+   "start": 3.863,
+   "end": 4.187,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "com",
+   "start": 4.199,
+   "end": 4.379,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "a",
+   "start": 4.391,
+   "end": 4.427,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "chuva",
+   "start": 4.439,
+   "end": 4.92,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "e",
+   "start": 4.932,
+   "end": 4.992,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "o",
+   "start": 5.004,
+   "end": 5.064,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "calor",
+   "start": 5.077,
+   "end": 5.437,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "na",
+   "start": 5.449,
+   "end": 5.557,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "sua",
+   "start": 5.569,
+   "end": 5.786,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "cidade",
+   "start": 5.798,
+   "end": 6.314,
+   "line": 1,
+   "punct": true
+  },
+  {
+   "word": "É",
+   "start": 6.654,
+   "end": 6.81,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "o",
+   "start": 6.822,
+   "end": 6.906,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "El",
+   "start": 6.918,
+   "end": 7.014,
+   "line": 1,
+   "punct": false
+  },
+  {
+   "word": "Niño",
+   "start": 7.027,
+   "end": 7.399,
+   "line": 1,
+   "punct": true
+  },
+  {
+   "word": "Para",
+   "start": 7.879,
+   "end": 8.047,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "entender",
+   "start": 8.059,
+   "end": 8.552,
+   "line": 2,
+   "punct": true
+  },
+  {
+   "word": "o",
+   "start": 8.892,
+   "end": 8.941,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "Zé",
+   "start": 8.953,
+   "end": 9.073,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "foi",
+   "start": 9.085,
+   "end": 9.265,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 9.277,
+   "end": 9.361,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "barco",
+   "start": 9.373,
+   "end": 9.722,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "até",
+   "start": 9.734,
+   "end": 9.914,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "o",
+   "start": 9.926,
+   "end": 9.938,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "Oceano",
+   "start": 9.95,
+   "end": 10.359,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "Pacífico",
+   "start": 10.371,
+   "end": 10.972,
+   "line": 2,
+   "punct": true
+  },
+  {
+   "word": "perto",
+   "start": 11.312,
+   "end": 11.613,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "da",
+   "start": 11.625,
+   "end": 11.697,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "linha",
+   "start": 11.709,
+   "end": 11.997,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "que",
+   "start": 12.009,
+   "end": 12.105,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "divide",
+   "start": 12.117,
+   "end": 12.49,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "a",
+   "start": 12.502,
+   "end": 12.562,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "Terra",
+   "start": 12.574,
+   "end": 12.803,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "ao",
+   "start": 12.815,
+   "end": 12.899,
+   "line": 2,
+   "punct": false
+  },
+  {
+   "word": "meio",
+   "start": 12.911,
+   "end": 13.223,
+   "line": 2,
+   "punct": true
+  },
+  {
+   "word": "Normalmente",
+   "start": 13.703,
+   "end": 14.484,
+   "line": 3,
+   "punct": true
+  },
+  {
+   "word": "os",
+   "start": 14.824,
+   "end": 14.98,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "ventos",
+   "start": 14.992,
+   "end": 15.317,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "empurram",
+   "start": 15.329,
+   "end": 15.858,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "a",
+   "start": 15.87,
+   "end": 15.906,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "água",
+   "start": 15.918,
+   "end": 16.23,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "quente",
+   "start": 16.242,
+   "end": 16.543,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "do",
+   "start": 16.555,
+   "end": 16.639,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "mar",
+   "start": 16.651,
+   "end": 16.843,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "para",
+   "start": 16.855,
+   "end": 17.048,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "longe",
+   "start": 17.06,
+   "end": 17.468,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "da",
+   "start": 17.48,
+   "end": 17.553,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "América",
+   "start": 17.565,
+   "end": 17.973,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "do",
+   "start": 17.985,
+   "end": 18.081,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "Sul",
+   "start": 18.093,
+   "end": 18.37,
+   "line": 3,
+   "punct": true
+  },
+  {
+   "word": "na",
+   "start": 18.71,
+   "end": 18.83,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "direção",
+   "start": 18.842,
+   "end": 19.275,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "da",
+   "start": 19.287,
+   "end": 19.395,
+   "line": 3,
+   "punct": false
+  },
+  {
+   "word": "Ásia",
+   "start": 19.407,
+   "end": 19.756,
+   "line": 3,
+   "punct": true
+  },
+  {
+   "word": "No",
+   "start": 20.236,
+   "end": 20.392,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "El",
+   "start": 20.404,
+   "end": 20.512,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "Niño",
+   "start": 20.524,
+   "end": 20.861,
+   "line": 4,
+   "punct": true
+  },
+  {
+   "word": "esses",
+   "start": 21.201,
+   "end": 21.513,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "ventos",
+   "start": 21.525,
+   "end": 21.814,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "enfraquecem",
+   "start": 21.826,
+   "end": 22.559,
+   "line": 4,
+   "punct": true
+  },
+  {
+   "word": "a",
+   "start": 22.899,
+   "end": 22.995,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "água",
+   "start": 23.007,
+   "end": 23.307,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "quente",
+   "start": 23.319,
+   "end": 23.608,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "volta",
+   "start": 23.62,
+   "end": 24.004,
+   "line": 4,
+   "punct": true
+  },
+  {
+   "word": "e",
+   "start": 24.344,
+   "end": 24.428,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "as",
+   "start": 24.44,
+   "end": 24.596,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "nuvens",
+   "start": 24.608,
+   "end": 24.981,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 24.993,
+   "end": 25.089,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "chuva",
+   "start": 25.101,
+   "end": 25.462,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "mudam",
+   "start": 25.474,
+   "end": 25.798,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 25.81,
+   "end": 25.894,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "lugar",
+   "start": 25.906,
+   "end": 26.243,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "junto",
+   "start": 26.255,
+   "end": 26.555,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "com",
+   "start": 26.567,
+   "end": 26.748,
+   "line": 4,
+   "punct": false
+  },
+  {
+   "word": "ela",
+   "start": 26.76,
+   "end": 27.036,
+   "line": 4,
+   "punct": true
+  },
+  {
+   "word": "O",
+   "start": 27.516,
+   "end": 27.624,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "nome",
+   "start": 27.636,
+   "end": 27.924,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "quer",
+   "start": 27.936,
+   "end": 28.105,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "dizer",
+   "start": 28.117,
+   "end": 28.369,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "O",
+   "start": 28.381,
+   "end": 28.417,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "Menino",
+   "start": 28.429,
+   "end": 28.802,
+   "line": 5,
+   "punct": true
+  },
+  {
+   "word": "porque",
+   "start": 29.142,
+   "end": 29.443,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "pescadores",
+   "start": 29.455,
+   "end": 30.128,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "viam",
+   "start": 30.14,
+   "end": 30.428,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "a",
+   "start": 30.44,
+   "end": 30.488,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "água",
+   "start": 30.5,
+   "end": 30.765,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "esquentar",
+   "start": 30.777,
+   "end": 31.27,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "perto",
+   "start": 31.282,
+   "end": 31.606,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "do",
+   "start": 31.618,
+   "end": 31.69,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "Natal",
+   "start": 31.702,
+   "end": 32.123,
+   "line": 5,
+   "punct": true
+  },
+  {
+   "word": "e",
+   "start": 32.463,
+   "end": 32.547,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "lembravam",
+   "start": 32.559,
+   "end": 33.064,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "do",
+   "start": 33.076,
+   "end": 33.16,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "Menino",
+   "start": 33.172,
+   "end": 33.508,
+   "line": 5,
+   "punct": false
+  },
+  {
+   "word": "Jesus",
+   "start": 33.52,
+   "end": 34.097,
+   "line": 5,
+   "punct": true
+  },
+  {
+   "word": "No",
+   "start": 34.577,
+   "end": 34.758,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "Sul",
+   "start": 34.77,
+   "end": 35.01,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "do",
+   "start": 35.022,
+   "end": 35.118,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "Brasil",
+   "start": 35.13,
+   "end": 35.635,
+   "line": 6,
+   "punct": true
+  },
+  {
+   "word": "aumenta",
+   "start": 35.931,
+   "end": 36.376,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "a",
+   "start": 36.388,
+   "end": 36.412,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "chance",
+   "start": 36.424,
+   "end": 36.809,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 36.821,
+   "end": 36.893,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "chover",
+   "start": 36.905,
+   "end": 37.241,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "mais",
+   "start": 37.253,
+   "end": 37.518,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "do",
+   "start": 37.53,
+   "end": 37.65,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "que",
+   "start": 37.662,
+   "end": 37.746,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "o",
+   "start": 37.758,
+   "end": 37.782,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "normal",
+   "start": 37.794,
+   "end": 38.275,
+   "line": 6,
+   "punct": true
+  },
+  {
+   "word": "o",
+   "start": 38.615,
+   "end": 38.687,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "que",
+   "start": 38.699,
+   "end": 38.867,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "pode",
+   "start": 38.879,
+   "end": 39.179,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "causar",
+   "start": 39.191,
+   "end": 39.552,
+   "line": 6,
+   "punct": false
+  },
+  {
+   "word": "enchentes",
+   "start": 39.564,
+   "end": 40.213,
+   "line": 6,
+   "punct": true
+  },
+  {
+   "word": "Já",
+   "start": 40.693,
+   "end": 40.897,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "na",
+   "start": 40.909,
+   "end": 41.041,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "parte",
+   "start": 41.053,
+   "end": 41.402,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 41.414,
+   "end": 41.51,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "cima",
+   "start": 41.522,
+   "end": 41.835,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "do",
+   "start": 41.847,
+   "end": 41.943,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "Norte",
+   "start": 41.955,
+   "end": 42.327,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "e",
+   "start": 42.339,
+   "end": 42.363,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "do",
+   "start": 42.375,
+   "end": 42.46,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "Nordeste",
+   "start": 42.472,
+   "end": 43.073,
+   "line": 7,
+   "punct": true
+  },
+  {
+   "word": "aumenta",
+   "start": 43.413,
+   "end": 43.822,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "o",
+   "start": 43.834,
+   "end": 43.858,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "risco",
+   "start": 43.87,
+   "end": 44.23,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 44.242,
+   "end": 44.35,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "seca",
+   "start": 44.362,
+   "end": 44.771,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "e",
+   "start": 44.783,
+   "end": 44.843,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 44.855,
+   "end": 44.963,
+   "line": 7,
+   "punct": false
+  },
+  {
+   "word": "queimadas",
+   "start": 44.975,
+   "end": 45.648,
+   "line": 7,
+   "punct": true
+  },
+  {
+   "word": "E",
+   "start": 46.128,
+   "end": 46.26,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "o",
+   "start": 46.272,
+   "end": 46.321,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "calor",
+   "start": 46.333,
+   "end": 46.765,
+   "line": 8,
+   "punct": true
+  },
+  {
+   "word": "Em",
+   "start": 47.105,
+   "end": 47.309,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "anos",
+   "start": 47.321,
+   "end": 47.597,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 47.609,
+   "end": 47.682,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "El",
+   "start": 47.694,
+   "end": 47.79,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "Niño",
+   "start": 47.802,
+   "end": 48.126,
+   "line": 8,
+   "punct": true
+  },
+  {
+   "word": "as",
+   "start": 48.466,
+   "end": 48.586,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "ondas",
+   "start": 48.598,
+   "end": 49.006,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 49.018,
+   "end": 49.091,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "calor",
+   "start": 49.103,
+   "end": 49.439,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "no",
+   "start": 49.451,
+   "end": 49.535,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "Brasil",
+   "start": 49.547,
+   "end": 49.968,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "costumam",
+   "start": 49.98,
+   "end": 50.461,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "ser",
+   "start": 50.473,
+   "end": 50.677,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "mais",
+   "start": 50.689,
+   "end": 50.966,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "frequentes",
+   "start": 50.978,
+   "end": 51.482,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "e",
+   "start": 51.494,
+   "end": 51.603,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "durar",
+   "start": 51.615,
+   "end": 51.891,
+   "line": 8,
+   "punct": false
+  },
+  {
+   "word": "mais",
+   "start": 51.903,
+   "end": 52.36,
+   "line": 8,
+   "punct": true
+  },
+  {
+   "word": "Nada",
+   "start": 52.84,
+   "end": 53.189,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "disso",
+   "start": 53.201,
+   "end": 53.513,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "é",
+   "start": 53.525,
+   "end": 53.549,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "certeza",
+   "start": 53.561,
+   "end": 54.102,
+   "line": 9,
+   "punct": true
+  },
+  {
+   "word": "porque",
+   "start": 54.442,
+   "end": 54.778,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "cada",
+   "start": 54.79,
+   "end": 55.006,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "El",
+   "start": 55.018,
+   "end": 55.103,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "Niño",
+   "start": 55.115,
+   "end": 55.391,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "é",
+   "start": 55.403,
+   "end": 55.463,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "diferente",
+   "start": 55.475,
+   "end": 56.1,
+   "line": 9,
+   "punct": true
+  },
+  {
+   "word": "O",
+   "start": 56.44,
+   "end": 56.548,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 56.56,
+   "end": 56.644,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "agora",
+   "start": 56.656,
+   "end": 56.932,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "é",
+   "start": 56.944,
+   "end": 56.968,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "forte",
+   "start": 56.98,
+   "end": 57.485,
+   "line": 9,
+   "punct": true
+  },
+  {
+   "word": "e",
+   "start": 57.825,
+   "end": 57.897,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "a",
+   "start": 57.909,
+   "end": 57.981,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "previsão",
+   "start": 57.993,
+   "end": 58.45,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 58.462,
+   "end": 58.546,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "dezembro",
+   "start": 58.558,
+   "end": 59.002,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 59.015,
+   "end": 59.087,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "2026 é",
+   "start": 59.099,
+   "end": 60.108,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "que",
+   "start": 60.12,
+   "end": 60.228,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "enfraqueça",
+   "start": 60.24,
+   "end": 60.841,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "no",
+   "start": 60.853,
+   "end": 60.914,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "outono",
+   "start": 60.926,
+   "end": 61.358,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "de",
+   "start": 61.37,
+   "end": 61.442,
+   "line": 9,
+   "punct": false
+  },
+  {
+   "word": "2027",
+   "start": 61.454,
+   "end": 62.584,
+   "line": 9,
+   "punct": true
+  },
+  {
+   "word": "Já",
+   "start": 63.064,
+   "end": 63.256,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "pensou",
+   "start": 63.268,
+   "end": 63.713,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "que",
+   "start": 63.725,
+   "end": 63.845,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "um",
+   "start": 63.857,
+   "end": 63.965,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "vento",
+   "start": 63.977,
+   "end": 64.242,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "fraco",
+   "start": 64.254,
+   "end": 64.614,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "lá",
+   "start": 64.626,
+   "end": 64.783,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "no",
+   "start": 64.795,
+   "end": 64.891,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "meio",
+   "start": 64.903,
+   "end": 65.155,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "do",
+   "start": 65.167,
+   "end": 65.263,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "mar",
+   "start": 65.275,
+   "end": 65.456,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "pode",
+   "start": 65.468,
+   "end": 65.72,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "mexer",
+   "start": 65.732,
+   "end": 66.045,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "até",
+   "start": 66.057,
+   "end": 66.273,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "com",
+   "start": 66.285,
+   "end": 66.417,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "o",
+   "start": 66.429,
+   "end": 66.465,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "calor",
+   "start": 66.477,
+   "end": 66.814,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "da",
+   "start": 66.826,
+   "end": 66.91,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "sua",
+   "start": 66.922,
+   "end": 67.162,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "casa",
+   "start": 67.174,
+   "end": 67.595,
+   "line": 10,
+   "punct": true
+  },
+  {
+   "word": "Me",
+   "start": 67.935,
+   "end": 68.127,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "conta",
+   "start": 68.139,
+   "end": 68.487,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "como",
+   "start": 68.499,
+   "end": 68.668,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "está",
+   "start": 68.68,
+   "end": 68.896,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "o",
+   "start": 68.908,
+   "end": 68.98,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "tempo",
+   "start": 68.992,
+   "end": 69.293,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "aí",
+   "start": 69.305,
+   "end": 69.557,
+   "line": 10,
+   "punct": true
+  },
+  {
+   "word": "e",
+   "start": 69.897,
+   "end": 69.969,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "me",
+   "start": 69.981,
+   "end": 70.089,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "segue",
+   "start": 70.101,
+   "end": 70.462,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "pra",
+   "start": 70.474,
+   "end": 70.618,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "mais",
+   "start": 70.63,
+   "end": 70.954,
+   "line": 10,
+   "punct": false
+  },
+  {
+   "word": "curiosidades",
+   "start": 70.966,
+   "end": 71.94,
+   "line": 10,
+   "punct": true
+  }
+ ]
+}

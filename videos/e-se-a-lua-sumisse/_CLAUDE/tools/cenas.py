@@ -47,7 +47,7 @@ def s1(c, t, u, d):
         guy(c, 290, 1055, .7, t, mouth='o' if u > some else 'smile', eye=1.35 if u > some else 1.0, brow=1.0 if u > some else 0, look=(1, -1), hr=(140, -330))
     letreiro(c, 'E SE A LUA', 360, 160, u+.2, 104, 0xffffff)
     letreiro(c, 'DESAPARECESSE?', 360, 280, u-Q(1, 'desaparecesse')+.2, 88)
-    selo(c, 'MUDA MUITA COISA', 360, 1000, u-Q(1, 'mas')+.1, tam=52)
+    selo(c, 'MUDA MUITA COISA', 360, 420, u-Q(1, 'mas')+.1, tam=52)
 
 def s2(c, t, u, d):
     esc = ease(u/(Q(2, 'escuridão')+.6))
@@ -129,7 +129,7 @@ def s6(c, t, u, d):
     selo(c, 'COMO UM PIÃO', 360, 1045, u-Q(6, 'pião')+.4, tam=52)
 
 def s7(c, t, u, d):
-    incl = Q(7, 'inclinação'); clima = Q(7, 'clima')
+    incl = Q(7, 'inclinação'); clima = Q(7, 'milhões')
     amp = ease(u/(incl+.8))
     fase = int(u*.9) % 2
     with cam(c, 1.0+.07*ease(u/d), 360, 700):
@@ -142,8 +142,8 @@ def s7(c, t, u, d):
             c.drawLine(-60, 930, W+60, 930, P(INK, stroke=7))
         globo_piao(c, t, 23+math.sin(u*2.4)*42*amp, cy=650)
     letreiro(c, 'SEM A LUA...', 360, 140, u-.1, 90, 0xffffff)
-    letreiro(c, 'A TERRA BAMBEIA', 360, 250, u-incl+.3, 76, 0xff5a3d)
-    selo(c, 'EM MILHÕES DE ANOS', 360, 1000, u-Q(7, 'milhões')+.1, tam=46)
+    letreiro(c, 'PODE BAMBEAR MAIS', 360, 250, u-incl+.3, 76, 0xff5a3d)
+    selo(c, 'QUANTO? AINDA SE DISCUTE', 360, 1000, u-Q(7, 'discutem')+.3, tam=42)
 
 def s8(c, t, u, d):
     afas = Q(8, 'afastando')
@@ -165,14 +165,14 @@ def s9(c, t, u, d):
         campo(c, t)
         lua(c, 570, 600, 62)
         guy(c, 340, 1055, .7, t, mouth='happy', look=(.6, -.5), hr=(140, -340+math.sin(t*7)*20))
-    pergunta(c, t, u, ['VOCÊ IA SENTIR', 'FALTA DELA?'], Q(9, 'segue'), 475)
+    pergunta(c, t, u, ['VOCÊ IA SENTIR', 'FALTA DELA?'], Q(9, 'segue'), 525)
 
 SCENES = [(0.0, s1)] + [(L(n)-.1, f) for n, f in enumerate((s2, s3, s4, s5, s6, s7, s8, s9), start=2)]
 
 def SONS():
     return [('baque', W_(1, 'desaparecesse')+.4), ('pop', W_(1, 'mas')), ('baque', W_(2, 'escuridão')), ('pop', W_(2, 'longe')),
             (784, W_(3, 'tartarugas')), ('pop', W_(3, 'mar')), (520, W_(4, 'marés')), ('pop', W_(5, 'Sol')), (390, W_(5, 'terço')),
-            (587, W_(6, 'pião')), ('baque', W_(7, 'inclinação')), (330, W_(7, 'clima')), (660, W_(8, 'Calma')), ('pop', W_(8, 'quase'))] + final()
+            (587, W_(6, 'pião')), ('baque', W_(7, 'inclinação')), (330, W_(7, 'discutem')), (660, W_(8, 'Calma')), ('pop', W_(8, 'quase'))] + final()
 
 def titulos(c, a, b, tag):
     letreiro(c, a, 360, 240, 1.0, 110, 0xffffff)

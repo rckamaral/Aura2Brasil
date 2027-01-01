@@ -69,5 +69,5 @@ def CAPA(c):
     abelha(c, 560, 490, 1.0, .1, 0, -1)
     guy(c, 190, 930, .9, .4, mouth='o', eye=1.45, brow=1.0, look=(1, -.3), hl=(-130, -250), hr=(150, -270))
     letreiro(c, 'MEL DE', 360, 240, 1.0, 120, 0xffffff)
-    letreiro(c, '3.000 ANOS?', 360, 385, 1.0, 130)
+    letreiro(c, 'MILHARES DE ANOS?', 360, 385, 1.0, 92)
     letreiro(c, 'AINDA PRESTA?', 360, 1030, 1.0, 84, 0xff5a3d)
